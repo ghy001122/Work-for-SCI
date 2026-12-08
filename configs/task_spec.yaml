@@ -1,0 +1,45 @@
+protocol: strict-specimen-v1
+decision_date: "2026-12-02"
+spectrogen_s0: configs/spectrogen_s0_v32.yaml
+task:
+  domain: mineral_vibrational_spectra
+  input: measured_IR
+  target: relative_measured_Raman
+  nominal_target: high_resolution_oriented_Raman
+  target_condition: "作者 S1 高分辨定向数据；主队列取文件名标记 514 nm、0°、Processed。0° 为仪器设置，晶体学方向依样本而异。"
+  inference_channels: [source_intensity, source_valid_mask, wavenumber_coordinate]
+  excluded_inference_features: [target_Raman, mineral_species, specimen_id, crystal_structure, true_point_group, true_modes]
+  metadata_policy: "身份字段仅用于配对、分组、统计。额外可观测条件须另设实验。"
+cohort:
+  source: "SpectroGen Supplemental Data S1–S4"
+  join_key: RRUFFID
+  require_exactly_one_original_observation_per_modality: true
+  require_same_species_and_specimen: true
+  require_processed_files: true
+  require_raman_angle_deg: 0
+  require_raman_laser_nm: 514
+  repeated_or_conflicting_records: retain_in_manifest_outside_strict_pairs
+  parent_group: canonical_mineral_species
+  group_seed: 20261120
+  split_group_fractions: {train: 0.70, validation: 0.15, test: 0.15}
+  test_policy: "旧19测试种已揭盲，仅限原比较或注明探索。新种先核验别名和数据接触史，冻结两套权重和推理后首次配对确认。"
+preprocessing:
+  units: "cm^-1"
+  input_range_cm: [374, 4000]
+  target_range_cm: [180, 1428]
+  step_cm: 2
+  signal: "保留作者提供的 IR 信号与处理状态。无元数据支持时不假定绝对吸光度或作透射率换算。"
+  missing_band: "先在观测侧遮挡，再按剩余可见值缩放，或使用训练侧固定尺度。域外不外推。"
+evaluation:
+  primary: per_spectrum_normalized_Raman_RMSE_then_equal_species_mean
+  key_secondary: "真实 cm^-1 坐标上的一对一峰匹配 F1；另报漏峰、假峰及可定义的峰位误差"
+  additional: [MAE, Pearson_r, parameter_count, inference_cost]
+  comparator: "S0 主基线 B 在同折自训 150 轮、严格重载并换新 Adam 续训 50 轮。B_G 同协议连续 200 轮；两个分支均冻结折外预测及全量权重。原论文与 PLS2 各自留作参照。"
+  probabilistic: {draws: 32, point_prediction: sample_mean, example_spectrum: sample_medoid, inference: conditional_prior}
+  confirmation: "预定至少3个训练种子；同一种先取种子平均配对差，按种配对重抽10000次。RMSE差95%区间上限<0支撑整谱改善，联合主张另需F1差区间下限>0。"
+  peaks: {prominence: 0.10, min_distance_cm: 8, match_tolerance_cm: 8, pooling: sum_counts_within_species, all_zero_species_f1: 1}
+  additional_peak_outputs: [species_recall, false_peaks_per_spectrum, no_peak_species]
+conditions:
+  paired_fraction: [0.10, 0.25, 0.50, 1.0]
+  missing_band_fraction: [0, 0.10, 0.25, 0.40]
+  priority: "先完成完整观测下的开发基线，再做嵌套训练预算和连续缺失波段。"

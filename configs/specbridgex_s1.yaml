@@ -1,0 +1,65 @@
+protocol: specbridgex-sprint1-v2
+bundle_env: SBX_BUNDLE
+seed: 2026
+folds: [0, 1, 2, 3]
+flagships:
+  F1: {candidate_pool: learned_top3, normalization: entmax15, shift: shared, birth: none}
+  F2: {candidate_pool: full, normalization: entmax15, shift: shared, birth: none}
+  F3: {candidate_pool: full, normalization: entmax15, shift: conditional, birth: coupled_nmf}
+  F4: {candidate_pool: full, normalization: entmax15, shift: conditional, birth: fine_anchor}
+axes: {ir_points: 1814, raman_points: 625, step_cm: 2}
+ir: {band_edges: [374,1428,1600,4000], token_counts: [24,4,12], sg_window: 9, sg_degree: 2, hidden: 32, conv_kernels: [3,9,17]}
+ir_token_block:
+  class: specbridgex.shared.DualIREncoder
+  position: physical_wavenumber
+  self_attention: {layers: 1, heads: 4, dim: 32, pre_norm: true, ffn_dim: 64, dropout: 0.0}
+raman_band_edges: [180,270,374,500,650,800,1000,1200,1428]
+attention: {dim: 32, alpha: 1.5, temperature: 1.0, null_logit_init: 0, min_donor_observed: 0.5}
+graph: {max_peaks_per_donor: 32, neighbors: 4, heads: 4, layers: 1, max_shift_cm: 8, proposal_prominence: 0.035}
+active_donor_graph:
+  arms: [F2, F3, F4]
+  default: exact_nonzero_union
+  approximate_option: {mode: top_mass, ranking: band_weight_sum, max_donors_per_query: 12, dropped_mass_to: null_donor}
+  shift_kernel_class: specbridgex.shared.ShiftKernelHead
+router: {lowpass_sigma_cm: 24, mask_mean_detail_in_confident_regions: true, null_blind_cut: 0.5}
+harmonic: {target_min_cm: 800, observed_high_min_cm: 1600, top_ir_anchors: 3, kernel_sigma_cm: 8}
+birth: {rank_primary: 16, rank_sensitivity: 24, components_per_atom: 3, n_anchor_bins: 78, slots_per_bin: 2, anchor_spacing_cm: 16}
+birth_adapt: {arms: [F3,F4], init: 1.0, bounds: [0.2,1.5], shrink_target: 1.0, shrink_weight: 0.005}
+loss: {masked_mse: 1.0, keep_bce: 0.10, shift: 0.05, birth_event: 0.10, birth_shape: 0.05, utility: 0.05, swap: 0.15, cosine_nce: 0.05, route_shrink: 0.01, nce_temp: 0.10, swap_margin: 0.05}
+geometry:
+  max_avg: {weight: 0.10, kernel_equals_stride: true, strides: [2,4,8], max_fraction: 0.5, scale_reduction: mean, split_at_mask_gaps: true}
+  first_difference: {weight: 0.05, denominator_cm: 2, valid_adjacent_only: true}
+gradient_smoke: {reference: masked_mse, weighted: true, pre_clip_fp32: true, parameter_scope: shared_encoder, min_swap_ratio: 0.15, min_nce_ratio: 0.15}
+train: {batch_queries: 8, inner_species_folds: 3, learning_rate: 0.0003, weight_decay: 0.001, editor_steps: 400, joint_steps: 400, dropout_draft: 0.20, adapt_steps: 120, adapt_lr: 0.01}
+lmm_mixup: {enabled: false, arms: [F3,F4,pure1d], source: outer_train_66, mask: intersection, alpha: 0.4, probability: 0.25}
+publish: {prob_cut: 0.50, peak_prominence: 0.10, min_peak_spacing_cm: 8, match_cm: 8, raw_release_grid_step: 0.05}
+operating_points:
+  audit: {name: raw050, threshold: 0.50}
+  co_primary: {fp100: 1.0, fp130: 1.3}
+  threshold_fit: {source: adapt11_species_crossfit, folds: 3, grid_start: 0.0, grid_end: 1.0, include_all_off: true}
+  feasible_order: [highest_macro_recall, lowest_actual_fp, strictest_threshold]
+  infeasible_order: [lowest_actual_fp, highest_macro_recall, strictest_threshold]
+targets: {rmse_development: 0.1204, top1_entry: 0.35, top1_target: 0.38}
+physics: {seed: 2026, ir_historical_window: [374,1400], delta_logmass: 0.005, endpoint_noise: 0.002, profile_sigma_cm: 8, pcgrad: ["off","on"], pseudo_repeats: 3}
+teacher_grid: {arms: [none,raw,schur,shuffled], skip: [{arm: none, pcgrad: "on"}], shared_strict_load: true}
+observation: {missing_fractions: [0.0,0.10,0.25,0.40], new_window_points: 8, fold_pair_budgets: [14,40,80,120], full_pair_budgets: [14,40,80,160]}
+surgery:
+  arms: [hygiene,physevo,pure1d]
+  seed: 2026
+  batch: 8
+  warm_epochs: 50
+  hygiene_lr: 0.00001
+  physevo: {freeze_backbone: true, unfrozen_base_lr: 0.00001, new_lr: 0.0005, mix_gate_logit_init: -2.2}
+  pure1d: {new_lr: 0.0005}
+  new_schedule: {warmup_steps: 50, after: cosine, min_lr: 0.0}
+  max_avg_arms: [physevo,pure1d]
+queue:
+  p0_flagships: [F1,F2,F3,F4]
+  p0_anchors: [legacy,matched]
+  p0_physics: teacher_grid
+  p0_observation: [theory_window,measured_window]
+  p0_surgery: [hygiene,physevo,pure1d]
+  p0_cohort: metadata
+  p1_after: P0_READY
+  p1_f3_variants: [shared_kernel,birth_off,free_residual,nmf24]
+  sprint3_only: [pair_budget]

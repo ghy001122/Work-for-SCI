@@ -1,0 +1,28 @@
+protocol: spectrogen-s0-v32
+parent_protocol: strict-specimen-v1
+train: train_with_source_params.npz
+fit: {specimens: 160, species: 88, folds: 4, specimen_per_fold: 40, species_per_fold: 22}
+development: {archive: dev_ir_with_source_params.npz, specimens: 32, species: 19, use: "源侧推理与锁定后的工作点校准"}
+codec: stripe
+source_commit: "74869bf8c0db0a0178c769650efff4640b17b198"
+long_ir: "单条长 IR 的原列保留 3734 点再补一个零；159 件敏感性留作单列。"
+seed: 2026
+additional_seeds_for_confirmation: [2027, 2028]
+execution: {precision: FP32, batch: 8, learning_rate: 0.00001}
+B: {epoch_blocks: [150, 50], strict_reload: true, fresh_adam_each_block: true}
+B_G: {kit_variant: BG, epoch_blocks: [200], fresh_adam_each_block: true}
+stages: [preflight, oof, score, full, dev]
+score:
+  rmse: "在真值有效格点计逐谱 RMSE，种内平均，再按种等权。"
+  peak_f1: "种内汇总 TP/FP/FN 后计算，再按种等权。空峰种记 1，另列剔除后的值。"
+  prominence: 0.10
+  min_distance_cm: 8
+  match_tolerance_cm: 8
+  peak_matching: "有效连续段内先最大一对一命中数，再最小总峰位差。"
+double_miss:
+  drafts: [B, ir_nearest]
+  donor_policy: "同一原折的训练库中异种 IR Top1，复用开工包已核验的全 IR 草图及身份。缺口沿用折内均值填充。"
+  weak_prominence: 0.035
+  fixed_denominator: "所有正式真峰中 B、Top1 供体均未一对一命中的峰。"
+  strata: [weak_1to1, neighbor_competition, no_neighbor]
+  primary_analysis: "逐峰保留身份、来源和分层；报告无弱峰分配数供旧代理比较，与严格无邻峰数分开。"

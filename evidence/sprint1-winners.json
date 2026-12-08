@@ -1,0 +1,35 @@
+{
+  "seed": 2026,
+  "by_point": {
+    "fp100": {
+      "winner": null,
+      "qualified": [],
+      "pareto": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "unrestricted_diagnostic_pareto": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    "fp130": {
+      "winner": null,
+      "qualified": [],
+      "pareto": [
+        "F1",
+        "F3"
+      ],
+      "unrestricted_diagnostic_pareto": [
+        "F1",
+        "F3"
+      ]
+    }
+  },
+  "co_primary_common_qualifiers": [],
+  "recommended": null
+}
