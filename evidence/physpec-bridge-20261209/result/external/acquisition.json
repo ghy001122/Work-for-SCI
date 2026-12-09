@@ -1,0 +1,18 @@
+{
+  "cache_manifest": true,
+  "network_attempted": true,
+  "requests": [
+    {
+      "url": "https://rruff.info/zipped_data_files/infrared/RAW.zip",
+      "attempt": 1,
+      "status": 403
+    },
+    {
+      "url": "https://www.rruff.net/about/download-data/",
+      "attempt": 1,
+      "status": 403
+    }
+  ],
+  "blind_state": "sealed",
+  "raman_values_read": false
+}

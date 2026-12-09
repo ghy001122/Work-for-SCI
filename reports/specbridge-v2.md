@@ -1,5 +1,7 @@
 # SpecBridge-V2 研究结果
 
+本页保存 PhySpec-Bridge 之前的 V2 阶段结果。接续的局部动作、双代表三种子和外部预检见 [PhySpec-Bridge 报告](physpec-bridge.md)，跨阶段状态见[研究进程](../docs/progress.md)。
+
 2026-12-09，运行 `sbv2-next-20261209`。正式实验已在单张 Tesla V100 上完成，CPU 同时完成评分、同检索强对照、CRD、补窗、风险和元数据审查。任务停止于可复算研究结果。原工作区归档为 `sbv2-next-20261209-evaluation-r2.zip`，本仓库发布其中的核心结果、逐标本预测及评分代码。[任务与裁定](../docs/specbridge-v2/README.md) · [产物范围](../evidence/specbridge-v2-20261209/README.md)
 
 ## 研究问题与判据

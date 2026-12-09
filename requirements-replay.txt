@@ -1,5 +1,6 @@
-# CPU-only reproduction of the four primary paired confidence intervals.
+# CPU replay of the V2 and PhySpec-Bridge frozen numerical evidence.
 # The published snapshot was checked with Python 3.12.4 and these versions.
 numpy==1.26.4
 pandas==2.2.2
 scipy==1.13.1
+filelock==3.13.1

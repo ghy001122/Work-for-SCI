@@ -1,0 +1,5 @@
+score_half,point,threshold_slot,tau,adaptation_fp,feasible,adaptation_species,calibration_groups
+0,fp130,21,inf,0.7984848484848485,True,Beryl|Boleite|Calcite|Celestine|Dravite|Fluorite|Kyanite|Leucophanite|Montebrasite|Staurolite|Titanite,Beryl|Celestine|Kyanite|Staurolite;Boleite|Dravite|Leucophanite|Titanite;Calcite|Fluorite|Montebrasite
+0,fp100,21,inf,0.7984848484848485,True,Beryl|Boleite|Calcite|Celestine|Dravite|Fluorite|Kyanite|Leucophanite|Montebrasite|Staurolite|Titanite,Beryl|Celestine|Kyanite|Staurolite;Boleite|Dravite|Leucophanite|Titanite;Calcite|Fluorite|Montebrasite
+1,fp130,21,inf,2.272727272727273,False,Aragonite|Atacamite|Clinochlore|Danburite|Edenite|Hausmannite|Mesolite|Phenakite|Riebeckite|Sulphur|Vanadinite,Aragonite|Danburite|Mesolite|Sulphur;Atacamite|Edenite|Phenakite|Vanadinite;Clinochlore|Hausmannite|Riebeckite
+1,fp100,21,inf,2.272727272727273,False,Aragonite|Atacamite|Clinochlore|Danburite|Edenite|Hausmannite|Mesolite|Phenakite|Riebeckite|Sulphur|Vanadinite,Aragonite|Danburite|Mesolite|Sulphur;Atacamite|Edenite|Phenakite|Vanadinite;Clinochlore|Hausmannite|Riebeckite

@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "run": "physpec-final-11",
+  "method_seed_workpoints": 113,
+  "calibration_directions": 432,
+  "confirmation_contrasts": 164,
+  "primary_intervals": 4,
+  "mechanism_holm": 4,
+  "absolute_tolerance": 1e-10,
+  "target_species": 88,
+  "specimens": 160,
+  "replayed": [
+    "625-bin main and paired spectra",
+    "species and macro endpoints",
+    "unrounded budget decisions",
+    "11/11 calibration",
+    "Q selection",
+    "shape and SI tables",
+    "fixed-spectrum FROC",
+    "paired bootstrap and Holm"
+  ],
+  "archived_diagnostics": [
+    "event-re-render FROC",
+    "K1/K2",
+    "Gaussian replay",
+    "rawU0"
+  ]
+}

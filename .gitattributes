@@ -3,4 +3,6 @@
 *.yaml text eol=lf
 *.txt text eol=lf
 evidence/specbridge-v2-20261209/** -text -whitespace
+evidence/physpec-bridge-20261209/** -text -whitespace
+docs/physpec-bridge/0*.md -text -whitespace
 *.npz binary

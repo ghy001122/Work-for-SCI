@@ -1,0 +1,38 @@
+{
+  "package": "physpec-final-11-evaluation.zip",
+  "extracted_verification": true,
+  "numerical": {
+    "verified": true,
+    "replayed_workpoints": 113,
+    "intervals": 4,
+    "mechanism_holm": 4,
+    "calibration_directions": 432,
+    "absolute_tolerance": 1e-10,
+    "sources": "four full outer folds and archived 625-bin spectra"
+  },
+  "original_scorer": {
+    "checked_method_seed_points": 113,
+    "primary_inputs": "625-bin published arrays",
+    "agreement": "all recorded method points and both available matched contrasts",
+    "absolute_tolerance": 1e-10,
+    "confirmation_lock_present": true
+  },
+  "anchors": {
+    "passed": true,
+    "numeric_tolerance": 1e-12,
+    "n_points": 4,
+    "exact_checks": [
+      "sample_id",
+      "species",
+      "fold",
+      "rank",
+      "top1",
+      "n",
+      "tp",
+      "fp",
+      "fn"
+    ]
+  },
+  "deployment_roles": 10,
+  "external_blind_state": "remain_sealed"
+}

@@ -1,0 +1,12 @@
+fold,scope,step,point,n,n_changed,max_abs_spectrum_change
+1,inner_0,250,fp130,39,0,0.0
+1,inner_0,500,fp130,39,0,0.0
+1,inner_0,750,fp130,39,0,0.0
+1,inner_1,250,fp130,48,0,0.0
+1,inner_1,500,fp130,48,0,0.0
+1,inner_1,750,fp130,48,0,0.0
+1,inner_2,250,fp130,33,0,0.0
+1,inner_2,500,fp130,33,0,0.0
+1,inner_2,750,fp130,33,0,0.0
+1,outer,250,fp130,40,0,0.0
+1,outer,250,fp100,40,0,0.0

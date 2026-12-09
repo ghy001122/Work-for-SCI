@@ -1,0 +1,9 @@
+{
+  "arm": "PhyPeak-Net_S0p_B10_full",
+  "seed": 2026,
+  "fold": 3,
+  "n": 40,
+  "steps": 250,
+  "background_inner": "inner_proxy",
+  "n_trainable": 8643
+}

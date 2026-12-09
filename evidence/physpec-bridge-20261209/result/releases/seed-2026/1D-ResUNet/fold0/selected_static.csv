@@ -1,0 +1,5 @@
+score_half,point,threshold_slot,tau,adaptation_fp,feasible,adaptation_species,calibration_groups
+0,fp130,21,inf,0.7575757575757575,True,Andalusite|Ankerite|Barysilite|Cassiterite|Datolite|Fluorapatite|Gmelinite-Na|Heulandite-Ca|Marialite|Orthoclase|Pyrite,Andalusite|Cassiterite|Gmelinite-Na|Orthoclase;Ankerite|Datolite|Heulandite-Ca|Pyrite;Barysilite|Fluorapatite|Marialite
+0,fp100,21,inf,0.7575757575757575,True,Andalusite|Ankerite|Barysilite|Cassiterite|Datolite|Fluorapatite|Gmelinite-Na|Heulandite-Ca|Marialite|Orthoclase|Pyrite,Andalusite|Cassiterite|Gmelinite-Na|Orthoclase;Ankerite|Datolite|Heulandite-Ca|Pyrite;Barysilite|Fluorapatite|Marialite
+1,fp130,7,0.35,1.006060606060606,True,Actinolite|Arsenopyrite|Braunite|Chrysoberyl|Corundum|Jadeite|Lazulite|Mimetite|Rhodizite|Spodumene|Triplite,Actinolite|Chrysoberyl|Lazulite|Spodumene;Arsenopyrite|Corundum|Mimetite|Triplite;Braunite|Jadeite|Rhodizite
+1,fp100,7,0.35,1.006060606060606,False,Actinolite|Arsenopyrite|Braunite|Chrysoberyl|Corundum|Jadeite|Lazulite|Mimetite|Rhodizite|Spodumene|Triplite,Actinolite|Chrysoberyl|Lazulite|Spodumene;Arsenopyrite|Corundum|Mimetite|Triplite;Braunite|Jadeite|Rhodizite

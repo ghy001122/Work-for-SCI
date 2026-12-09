@@ -1,0 +1,72 @@
+{
+  "status": "same_selection",
+  "retraining_steps": 0,
+  "cpu_only": true,
+  "inputs": "2026 inner training holdouts only; per-fold outer scoring excluded",
+  "repair": "original",
+  "formal_repair": "original",
+  "repair_exact_gains": [
+    "0",
+    "0",
+    "0"
+  ],
+  "formal_repair_condition_flags": [
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      false
+    ]
+  ],
+  "replayed_repair_condition_flags": [
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      false
+    ]
+  ],
+  "max_abs_repair_scalar_difference": 0.0,
+  "selected_fold_checkpoints": 40,
+  "changed_checkpoints": 0,
+  "inner_holdout_step_records": 312,
+  "representatives": {
+    "neural": {
+      "formal_arm": "PhyPeak-Net_S4_B10_full",
+      "replayed_arm": "PhyPeak-Net_S4_B10_full",
+      "formal_Q": -7.710217049000166,
+      "replayed_Q": -7.710217049000166
+    },
+    "simple": {
+      "formal_arm": "S4_B10",
+      "replayed_arm": "S4_B10",
+      "formal_Q": -7.399446332536426,
+      "replayed_Q": -7.399446332536426
+    }
+  },
+  "per_fold_representatives_match": true,
+  "fields_compared": [
+    "Q",
+    "rmse",
+    "macro_f1",
+    "actual_fp",
+    "top1",
+    "recall",
+    "trainable_params"
+  ],
+  "max_abs_selection_field_difference": 0.0,
+  "max_abs_selection_Q_difference": 0.0,
+  "inner_B10_and_LP10_scope": "identical training-only low-pass background when inner B unavailable; registered arm name breaks exact tie"
+}

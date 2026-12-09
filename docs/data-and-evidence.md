@@ -29,6 +29,14 @@ Sprint 1的公开表保留其原评估口径。[Sprint 1 完整汇总](../report
 
 V2机器可读规则为[原配置](../configs/specbridge_v2_next.yaml)与[增量覆盖配置](../configs/specbridge_v2_overrides.yaml)，执行原规格与裁定见[规格入口](specbridge-v2/README.md)。结果适用边界及当前缺项在[本轮报告](../reports/specbridge-v2.md)逐项说明。
 
+## PhySpec-Bridge 公开证据
+
+[本轮公开快照](../evidence/physpec-bridge-20261209/README.md)提供 113 个方法、种子和工作点的主表、164 项配对比较、逐物种评分、主/换 IR/双无动作参照的 625 点谱、432 个标定方向、形状/SI、两类 FROC、机制回放、效率、图源及实际项目源码。评分输入和历史冻结谱复用已有 V2 快照，补充历史换 IR 谱保存在本轮 archive 目录。数组保留范围和复制来源逐项登记。[产物清单](../evidence/physpec-bridge-20261209/artifact_manifest.csv) · [CPU 复算](../tools/replay_physpec.py)
+
+为控制公开快照体量，事件重渲染、K1/K2、Gaussian 和 rawU0 的诊断谱数组随完整评审包保管，公开其源表与原解压核验收据。完整训练权重、部署库和运行日志在维护者保存的本轮评审归档中。公开数值复算覆盖主谱、配对统计、合法标定、固定谱 FROC 和形状/SI。
+
+本轮审查 274 件外部候选元数据，Tier‑1、Tier‑2 合格新种均为 0。十角色全量部署已拟合，外部预测封存角色为 0，揭盲次数为 0。代表和部署配方属于开发后锁定，后续独立新种效果等待准入与一次性盲测。[最新名册](../evidence/physpec-bridge-20261209/result/external_registry.csv) · [盲态](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
+
 ## 来源与代码归属
 
 科学数据来源为Zhu与Tadesse的SpectroGen补充材料和其中引用的RRUFF谱库。本仓库的160件评分输入是按已说明配对、划分与有效域规则生成的研究输入，标本身份、原始波数及掩码随文件保存。上游模型参照为`allthingsraman/Raman-generation`的固定版本`74869bf8c0db0a0178c769650efff4640b17b198`，上游声明MIT许可。V2代码与评分适配的实际版本随本轮证据保留。[SpectroGen论文](https://doi.org/10.1016/j.matt.2025.102434) · [上游固定版本](https://github.com/allthingsraman/Raman-generation/tree/74869bf8c0db0a0178c769650efff4640b17b198) · [RRUFF](https://www.rruff.net/about/)

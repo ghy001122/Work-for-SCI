@@ -6,3 +6,4 @@ __pycache__/
 .DS_Store
 replayed_confirmation.csv
 replay-mpl/
+replayed_physpec/

@@ -1,0 +1,270 @@
+# PhySpec-Bridge 最终运行契约。外部盲测的名单状态独立于开发完成状态。
+schema_version: "1.1"
+project: PhySpec-Bridge
+protocol:
+  base: docs/study-protocol.md
+  evidence_root: evidence/specbridge-v2-20261209
+  development_seed: 2026
+  confirmation_seeds: [2026, 2027, 2028]
+  deploy_seed: 2026
+  outer_folds: 4
+  specimens: 160
+  species: 88
+  outer_train: {specimens: 120, species: 66, group_validation_folds: 3}
+  outer_holdout: {specimens: 40, species: 22, adaptation_species: 11, score_species: 11, bidirectional: true}
+  axes_cm1:
+    ir: {start: 374, stop_inclusive: 4000, step: 2, length: 1814}
+    raman: {start: 180, stop_inclusive: 1428, step: 2, length: 625}
+  legal_inference_inputs: [query_ir, query_ir_mask, training_library, permitted_acquisition_metadata]
+  exclude_query_species_from_training_assets: true
+  inner_missing_legal_B: same_scale_training_lowpass_background
+  inner_missing_legal_B_area: inner_training_species_equal_mean_raman_area
+  never_retrain_frozen_2d_baselines: true
+foundations:
+  default: S0p_B10
+  second: S4_B10
+  donor_weight: 0.90
+  background_weight: 0.10
+  formula: "0.90 * c_base * g * D + 0.10 * B"
+  D: positive_amplitude_donor_spectrum
+  donor_gain_fit: registered_V2_species_heldout
+  g_reference_c_base: 1.00
+  fit_g_once_per_foundation_budget_fit_split_then_share_across_c_and_w: true
+  scale_background_by_c_base: false
+  S4_reranker_fit: inner_training_species_only
+  lowpass_background: {sigma_cm1: 24, training_mean: equal_species_on_valid_points, area_match: adaptation_species_equal_mean_B_area}
+  controls: [B, B_G, B200plus50_when_available, S0, S0p, S4_neural_legacy, S0p_B10, S4_B10, S0p_LP10, S4_LP10, matched_M3, matched_equal, matched_pure_donor]
+  check_base_replay_at_c1_seed2026_fp130:
+    S0p_B10: {rmse: 0.124251, f1: 0.174317, actual_fp: 1.224432, top1_fraction: 0.421053}
+    S4_B10: {rmse: 0.124358, f1: 0.182876, actual_fp: 1.188447, top1_fraction: 0.434211}
+candidates:
+  sources: [primary_donor, coupled_dictionary, other_species_donors]
+  dictionary_factors: 16
+  other_donor_species_ranks: [2, 3, 4, 5]
+  deduplicate_species_and_exclude_primary: true
+  prominence_strong: 0.10
+  prominence_weak: 0.035
+  merge_radius_cm1: 8
+  merging: nearest_priority_representative_without_transitive_chaining
+  priority: [released_parent, independent_support_species_desc, training_component_prior_desc, original_prominence_desc, center_asc, stable_id_asc]
+  centers_max: 20
+  max_adjust_centers: 5
+  other_source_reserved_slots_if_available: {weak: 1, dictionary: 1, other_species: 1}
+actions:
+  adjust: {parent: released_nonnegative_donor_component, multiplier: [0.0, 0.35, 0.70, 1.35], domain_cm1: [180, 1428]}
+  revive: {parent: weak_primary_donor_component, positive_increment_only: true, height_quantiles: [0.25, 0.50, 0.75], domain_cm1: [374, 1428]}
+  insert: {parent: unoccupied_center, distance_to_released_peaks_exclusive_cm1: 8, height_quantiles: [0.25, 0.50, 0.75], domain_cm1: [374, 1428]}
+  one_action_type_per_center: true
+  max_atoms: 65
+  abstain: exact_foundation
+  single_action_labels: [delta_tp, delta_fp, delta_mse]
+  delta_sign: action_minus_foundation
+  recompute_per_foundation_and_c: [decomposition, candidates_if_dependent, local_features, atomic_rendered_spectra, labels]
+  training_c_variants_share_model_and_total_query_weight: true
+  training_budget_variants: [fp100, fp130]
+  nominal_variant_weight: 0.25
+  identical_variants: merge_and_sum_weights
+  sampled_variants_per_query: 1
+  label_mse: mean_squared_error_on_original_target_valid_points
+  real_combination_labels: rerender_and_redetect_on_full_spectrum
+  use_score_side_target_mask_only_after_release: true
+render:
+  inserted_profile: pseudo_voigt
+  eta_lorentzian: 0.4
+  fwhm_symbol: w
+  fwhm_estimate: training_component_median_fwhm
+  fwhm_fallback: [training_band_median, training_global_median]
+  min_fwhm_observations: 5
+  center: nearest_deployment_grid_point
+  Gaussian: "exp(-4*ln(2)*(d/w)^2)"
+  Lorentzian: "1/(1+4*(d/w)^2)"
+  pseudo_voigt: "(1-eta)*Gaussian + eta*Lorentzian"
+  taper: {flat_until_abs_d_over_w: 2.0, cosine_zero_at_abs_d_over_w: 3.0}
+  height_normalization: unit_peak_on_admissible_grid
+  no_cross_gap: true
+  gaussian_ablation: {eta: 0.0, freeze: [weights, actions, levels, centers, widths, calibration, support_rule], retrain: false}
+  renormalize_whole_spectrum_between_actions: false
+  adjust_and_revive_preserve_parent_lineshape: true
+  center_shift_training: frozen
+features:
+  dimension: 64
+  index_ranges_half_open:
+    action_and_source: [0, 12]
+    local_foundation: [12, 20]
+    delta_ir_and_coverage: [20, 28]
+    sg_correlations_and_validity: [28, 32]
+    masked_ir_unmixing: [32, 48]
+    harmonic_windows_and_validity: [48, 62]
+    band_and_local_coverage: [62, 64]
+  ir_bands_cm1: [374, 800, 1200, 1600, 4000]
+  raman_bands_cm1: [180, 374, 550, 800, 1000, 1200, 1428]
+  sg: {length: 9, polynomial_order: 2, derivative: 1, no_cross_gap: true}
+  harmonic: {min_raman_cm1: 800, sigma_cm1: 8, top_ir_peaks: 3, windows: 7, centers: [double_raman, mother_plus_raman, signed_mother_minus_raman], observed_ir_cm1: [374,4000], invalid_value_and_flag: 0}
+models:
+  PhyPeak-Net: {foundations: [S0p_B10, S4_B10], hidden: 32, gated_residual_blocks: 2, outputs: 3, trainable_cap_exclusive: 15000}
+  PeakAct-Attn: {foundations: [S0p_B10], kernels: [3, 9, 17], channels_per_kernel: 8, embedding: 16, heads: 4, tokens_per_ir: 40, outputs: 3}
+  variants_per_registered_model_foundation: [full_query, no_direct_query_same_capacity]
+  foundation_specific_weights: true
+  controls_per_foundation: [identity, training_prior, linear_l2, fixed_amplitude_query_swap, same_weights_actions_off]
+  no_query: preserve_mask_and_frozen_retrieval_remove_all_direct_query_intensity_and_derived_channels
+action_training:
+  train_unit: single_atom
+  query_weight: equal_species_then_equal_specimen_then_equal_c_variant
+  outputs: species_crossfit_prior_plus_signed_residual
+  prior_pseudocount: 5
+  cross_dictionary_alignment_band_cm1: 16
+  mse_scale: median_nonzero_abs_delta_mse_on_inner_training
+  mse_scale_floor: 1.0e-6
+  regression: {name: huber, delta: 1.0}
+  training_utility: "delta_tp - delta_fp - 0.25 * delta_mse / mse_scale"
+  within_query_rank_weight: 0.25
+  cross_species_component_rank_weight: 0.25
+  rank_pairs_per_query_per_family_max: 16
+  min_rank_gap: 0.1
+  optimizer: {name: AdamW, lr_peak: 5.0e-4, weight_decay: 0.01, warmup_steps: 50, decay: cosine}
+  query_batch_size: 8
+  checkpoints: [250, 500, 750]
+  max_updates: 750
+  linear_control_l2: 0.01
+search:
+  primary_max_k: 3
+  same_weights_same_calibration_max_k: [1, 2, 3]
+  exact_through_k: 2
+  max_legal_pair_trials: 2080
+  beam_width_pairs_for_triplet_extension: 32
+  retain_best_each_lower_cardinality: true
+  include_abstain: true
+  min_center_separation_exclusive_cm1: 16
+  conflicts: [same_parent, same_center, intersecting_nonzero_render_support, peak_dedup_conflict]
+  # A level is mutually exclusive only with another level of the same parent/center.
+  conflict_level_scope: same_center
+  score: "sum(U_i) - k*tau"
+  tie_order: [fewer_actions, lower_predicted_delta_fp, stable_action_ids]
+  incremental_pruning_on_single_net_gain: false
+  cache_by: [implementation, model_checkpoint, seed, fold, split_id, budget, foundation, c_base, g, w_mse, specimen_id, action_set, profile]
+calibration:
+  folds_within_adaptation_species: 3
+  budgets: {fp130: 1.30, fp100: 1.00}
+  primary: fp130
+  c_base: [0.92, 1.00]
+  w_mse: [0.25, 0.75]
+  deployment_utility: "delta_tp - delta_fp - w_mse * delta_mse / mse_scale"
+  tau_grid:
+    count: 24
+    endpoints: [0.0, .inf]
+    positive_u_quantiles: [0.50, 0.60, 0.70, 0.75, 0.80, 0.825, 0.85, 0.875, 0.90, 0.91, 0.92, 0.93, 0.94, 0.95, 0.96, 0.97, 0.975, 0.98, 0.985, 0.99, 0.995, 0.999]
+    source: adaptation_species_out_of_fold_positive_U_per_c_and_w
+    weighting: equal_species_then_equal_positive_specimens_then_equal_positive_atoms
+    weighted_quantile: inverse_weighted_empirical_cdf
+    no_positive_utilities: abstain_and_log_grid_degeneracy
+    duplicate_thresholds: retain_slot_ids_deduplicate_evaluation
+    serialize_infinity: ALL_OFF
+  nominal_combinations_per_budget: 96
+  fitting: crossfit_g_on_other_adaptation_groups_score_all_11_from_oof
+  freeze_before_opposite_half: [c_base, w_mse, absolute_tau]
+  refit_after_freeze_on_all_11: [g]
+  feasible_order: [Q_desc, macro_recall_desc, actual_fp_asc, mean_actions_asc, tau_desc, c_base_1_first, w_mse_0_25_first, stable_id]
+  budget_test: unrounded_macro_fp_less_than_or_equal
+  calibration_max_k: 3
+  infeasible: smallest_actual_fp_then_feasible_order_flag_infeasible
+  double_score_side_budget_check: true
+  raw050_without_native_probabilities: NA
+  raw_ungated_utility_audit: rawU0
+  grid_empty_finite_quantile_slots: ALL_OFF
+selection:
+  main_point: fp130
+  composite_Q: "(macro_f1 - 0.18) / 0.02 + (0.122 - macro_rmse) / 0.002"
+  model_selection_source: species_equal_training_inner_holdouts_only
+  rank_order: [budget_feasible_first, Q_desc, actual_fp_asc, top1_desc_if_available_for_all, trainable_parameters_asc, stable_id]
+  simultaneous_pairwise_win_required_for_lock: false
+  if_all_infeasible: lowest_actual_fp_then_Q_report_no_budget_compliant_winner
+  shared_rank_scale: true
+  lock_neural_and_simple_separately: true
+  simple_candidates: [S0, S0p, S0p_B10, S4_B10, S0p_LP10, S4_LP10]
+  science_repair_max: 1
+  repair_options: [increase_other_species_reserved_slots_within_20, increase_cross_species_rank_weight_to_0_50]
+  repair_gate:
+    source: {seed: 2026, fold: 0, model: PhyPeak-Net, foundation: S0p_B10, query: full, point: fp130, partition: three_training_heldout_groups}
+    first: {minimum_improved_groups: 2, metric: species_equal_fraction_specimens_having_positive_tp_nonpositive_fp_atom, reserved_other_species_slots: [1, 2], centers_max: 20}
+    otherwise: {minimum_groups: 2, majority: strictly_over_half_eligible_specimens_top1_same_component, top1_mean_true_utility: not_better_than_training_prior, cross_rank_weight: [0.25, 0.50]}
+    apply_to: [PhyPeak-Net_S0p_B10, PhyPeak-Net_S4_B10]
+    keep_original: true
+  score_labels_for_repair: false
+  engineering_targets: {rmse_max: 0.122, macro_f1_min: 0.195, actual_fp_max: 1.30, top1_min: 0.3684}
+baselines:
+  PLS2: {component_candidates: [2, 4, 8, 12, 16], fit_scope: training_species, fill_ir: observed_training_species_equal_mean, missing_y_refits: 5}
+  1D-CNN-Bridge: {channels: [32, 64, 96], kernels: [7, 5, 3], stride: 2, pooled_positions: 16, hidden: 128}
+  1D-VAE: {latent_dim: 16, kl_weight: 0.001, kl_warmup_steps: 150, inference: ir_prior, inference_draws: 32}
+  1D-ResUNet: {channels: [16, 32, 64], kernels: [7, 5, 3], skip_mapping: physical_wavenumbers_and_mask}
+  dl_training:
+    max_updates: 1000
+    checkpoints: [250, 500, 750, 1000]
+    checkpoint_select: prespecified_inner_group_min_rmse_then_max_f1
+    save_curves_and_endpoint_slope: true
+    curve_interval_steps: 50
+    cosine_schedule_total_updates: 1000
+    tag_improving_at_last_checkpoint: budget_limited
+    optimizer: {name: AdamW, lr_peak: 3.0e-4, weight_decay: 0.01, warmup_steps: 50, decay: cosine}
+    batch_size: 8
+    loss: {masked_mse_weight: 1.0, max_avg_weight: 0.10, max_avg_strides: [2, 4, 8]}
+    final_fit: refit_all_outer_training_species_at_selected_step
+evaluation:
+  peak_detection: {prominence: 0.10, min_distance_cm1: 8, matching_radius_cm1: 8, assignment: one_to_one_within_valid_segments}
+  six_metrics: [macro_rmse, macro_f1, actual_fp, hard341_hits, raman_only_top1, query_swap_delta_f1]
+  retrieval: {queries: 72, species: 38}
+  shape_audit: [matched_appd_and_coverage, peak_height_js_divergence, fwhm_js_divergence, pearson_r, sam_rad, valid_segment_derivative_r, contrast_ratio]
+  contrast_ratio: {definition: std_prediction_over_std_truth_on_common_valid_domain, zero_truth_variance: NA, report_valid_specimens_and_species: true}
+  spectrogen_si_side_table: {height: 0.05, prominence: 0.02, endpoints: [peak_height, peak_width]}
+  action_contrasts: [actions_minus_no_action_same_c_g, released_minus_no_action_c1_same_g]
+  efficiency: {dtype: fp32, batch_size: 1, warmup: 30, timed_repeats: 200, timing: [end_to_end_p50, end_to_end_p95, cached_foundation, action_head], peak_memory: true}
+  froc: [fixed_spectrum_prominence_scan, event_rerender_fixed_prominence]
+statistics:
+  unit: species
+  average_seed_paired_differences_before_resampling: true
+  species_bootstrap: {strata: outer_fold, replicates: 10000}
+  primary: {candidate: locked_neural, references: [B, B_G], endpoints: [macro_rmse, macro_f1], hypotheses: 4, method: bonferroni, individual_two_sided_ci: 0.9875}
+  mechanism:
+    candidate: locked_neural
+    endpoints: [macro_rmse, macro_f1]
+    references: [no_action_same_foundation, no_query_same_capacity]
+    no_action_same_foundation: inherit_champion_donor_c_g_B_disable_every_action
+    no_query_same_capacity: independent_equal_rights_adaptation_calibration
+    hypotheses: 4
+    method: holm
+    alpha: 0.05
+    raw_p: two_sided_species_paired_sign_flip
+    permutations: 10000
+  panorama: {method: species_paired_bootstrap, two_sided_ci: 0.95, simultaneous_claims: false, include_simple_champion: true}
+  repeat_for_confirmation: [locked_neural, locked_simple, matched_B, matched_B_G, same_foundation_no_action, same_capacity_no_direct_query]
+  total_gain_reference: {c_base: 1.0, g: same_as_champion, donor: same_as_champion, actions: off, paired_ci: 0.95, family: descriptive}
+  harmonic_ablation: {seed: 2026, folds: 4, matched_retrain: true, neutralize_half_open: [48,62], calibration: independent, lock_eligible: false}
+external:
+  source: RRUFF
+  fetch: {priority: [legal_local_cache, public_mirror, official], connect_timeout_s: 5, read_idle_timeout_s: 15, max_transient_timeout_retries: 1, stop_endpoint_on_403: true}
+  freeze_roles: [locked_neural, locked_simple, B, B_G, no_action_same_c_g, no_query_same_capacity, PLS2, 1D-CNN-Bridge, 1D-VAE, 1D-ResUNet]
+  exclude_original_species_and_aliases: 126
+  exclude_training_donor_teacher_historical_contacts: true
+  identity_requirement: same_specimen_measured_IR_and_Raman_verified_species
+  target_new_species: "30-60+"
+  wavelength_nm: [532, 780, 785]
+  tier1: {ir: strictly_comparable_mode, raman: unoriented, confirm_min_distinct_species: 10}
+  tier2: {auto_if_tier1_below: 10, eligibility: documented_cross_mode_IR_or_multidirectional_Raman, mutually_exclusive_species_tier1_first: true, role: descriptive_stress}
+  blind_release:
+    prerequisites: [metadata_only_protocol_locked, models_and_calibrations_locked, pure_ir_predictions_sealed, correction_predictions_sealed]
+    max_unblind_count: 1
+    tier1_at_least_10: formal_tier1
+    tier1_below_10_tier2_nonempty: descriptive_tier2_and_separate_descriptive_tier1_if_present
+    tier1_below_10_tier2_empty: remain_sealed_deliver_metadata
+    both_empty: remain_sealed
+    combine_tier_species_to_reach_10: false
+    count_unique_species_across_wavelengths_within_tier: true
+  placzek: {source_nm: 514, target_nm: [780, 785], factor: "((1e7/lambda_target - shift_cm1)/(1e7/514 - shift_cm1))^4", normalize: preserve_predicted_area_over_625_bins, zero_spectrum: preserve_zero}
+execution:
+  gpus: 1
+  device: "cuda:0"
+  hardware: V100_32GB
+  frozen_results: [Pure-1D-Phys, B-PhysEvo-V2, CRD34, five_window_policies, risk_AURC, paired_learning_curve_14_to_120]
+  cpu_parallel: [label_and_render_cache, geometry, retrieval, PLS2, metadata_only_registry, scoring]
+  lock_file: lock_physpec.json
+  output_root_windows: 'F:\Work for SCI\temp\PhySpec-Bridge-final'
+  resume_only_matching_scientific_configuration: true

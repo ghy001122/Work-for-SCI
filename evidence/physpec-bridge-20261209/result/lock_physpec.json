@@ -1,0 +1,77 @@
+{
+  "schema": "physp-1.1",
+  "run_id": "physpec-final-11",
+  "seed": 2026,
+  "primary": "fp130",
+  "secondary": "fp100",
+  "selection_scope": "three training-side holdouts per outer fold, averaged per species",
+  "scientific_repair": "original",
+  "neural_arm": "PhyPeak-Net_S4_B10_full",
+  "simple_arm": "S4_B10",
+  "neural": {
+    "arm": "PhyPeak-Net_S4_B10_full",
+    "family": "neural",
+    "model": "PhyPeak-Net",
+    "foundation": "S4_B10",
+    "repair": "original",
+    "trainable_params": 8643,
+    "rmse": 0.12894303634389093,
+    "macro_f1": 0.09522602245890596,
+    "actual_fp": 0.9265782828282828,
+    "top1": 0.1469298245614035,
+    "recall": 0.07112018043002441,
+    "Q": -7.710217049000166,
+    "feasible": true
+  },
+  "simple": {
+    "arm": "S4_B10",
+    "family": "simple",
+    "model": "S4_B10",
+    "foundation": "S4_B10",
+    "repair": "original",
+    "trainable_params": 0,
+    "rmse": 0.12880030651363883,
+    "macro_f1": 0.10001413848565979,
+    "actual_fp": 0.8775252525252525,
+    "top1": 0.1469298245614035,
+    "recall": 0.0735557421952525,
+    "Q": -7.399446332536426,
+    "feasible": true
+  },
+  "deployment": {
+    "arm": "PhyPeak-Net_S4_B10_full",
+    "model": "PhyPeak-Net",
+    "foundation": "S4_B10",
+    "repair": "original",
+    "seed": 2026,
+    "fit_species": 88,
+    "external_adaptation": false,
+    "lock": "post-development"
+  },
+  "no_query_arm": "PhyPeak-Net_S4_B10_none",
+  "matched_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "families": {
+    "primary": [
+      "RMSE vs B",
+      "F1 vs B",
+      "RMSE vs B_G",
+      "F1 vs B_G"
+    ],
+    "holm": [
+      "RMSE vs same c,g off",
+      "F1 vs same c,g off",
+      "RMSE vs no query",
+      "F1 vs no query"
+    ],
+    "descriptive": [
+      "c=1 same g",
+      "simple",
+      "harmonic ablation",
+      "panorama"
+    ]
+  }
+}

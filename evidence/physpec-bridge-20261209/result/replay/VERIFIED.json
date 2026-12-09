@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "replayed_workpoints": 113,
+  "intervals": 4,
+  "mechanism_holm": 4,
+  "calibration_directions": 432,
+  "absolute_tolerance": 1e-10,
+  "sources": "four full outer folds and archived 625-bin spectra"
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "seed2026/fold0/S0p/full/fp130",
+  "selected_step": 250,
+  "repair": "original",
+  "groups": [
+    {
+      "group": 0,
+      "n": 35,
+      "species": 22,
+      "qualified": 35,
+      "reachable_reserve1": 0.837121212121212,
+      "reachable_reserve2": 0.837121212121212,
+      "improved": false,
+      "mode_share_of_qualified": 0.11428571428571428,
+      "first_utility": -0.0858364821469292,
+      "prior_utility": 0.06357796163296654,
+      "collapsed": false
+    },
+    {
+      "group": 1,
+      "n": 45,
+      "species": 22,
+      "qualified": 45,
+      "reachable_reserve1": 0.8401515151515152,
+      "reachable_reserve2": 0.8401515151515152,
+      "improved": false,
+      "mode_share_of_qualified": 0.2,
+      "first_utility": 0.04676433488834709,
+      "prior_utility": 0.21275354444915726,
+      "collapsed": false
+    },
+    {
+      "group": 2,
+      "n": 40,
+      "species": 22,
+      "qualified": 40,
+      "reachable_reserve1": 0.7128787878787879,
+      "reachable_reserve2": 0.7128787878787879,
+      "improved": false,
+      "mode_share_of_qualified": 0.25,
+      "first_utility": -0.09699819386883708,
+      "prior_utility": -0.13972283381623427,
+      "collapsed": false
+    }
+  ],
+  "changes": 0,
+  "applies_to": [],
+  "other_folds_interpretation": "registered"
+}

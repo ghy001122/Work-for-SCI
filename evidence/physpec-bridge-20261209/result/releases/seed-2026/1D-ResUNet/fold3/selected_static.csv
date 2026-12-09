@@ -1,0 +1,5 @@
+score_half,point,threshold_slot,tau,adaptation_fp,feasible,adaptation_species,calibration_groups
+0,fp130,2,0.1,0.9818181818181819,True,Andradite|Azurite|Carrollite|Colemanite|Cuprite|Diopside|Forsterite|Hubnerite|Lawsonite|Thomsonite-Ca|Witherite,Andradite|Colemanite|Forsterite|Thomsonite-Ca;Azurite|Cuprite|Hubnerite|Witherite;Carrollite|Diopside|Lawsonite
+0,fp100,2,0.1,0.9818181818181819,True,Andradite|Azurite|Carrollite|Colemanite|Cuprite|Diopside|Forsterite|Hubnerite|Lawsonite|Thomsonite-Ca|Witherite,Andradite|Colemanite|Forsterite|Thomsonite-Ca;Azurite|Cuprite|Hubnerite|Witherite;Carrollite|Diopside|Lawsonite
+1,fp130,3,0.15,0.5227272727272727,True,Baryte|Chalcopyrite|Epidote|Fluoro-richterite|Ilvaite|Magnesite|Nepheline|Pectolite|Pyromorphite|Spessartine|Zircon,Baryte|Fluoro-richterite|Nepheline|Spessartine;Chalcopyrite|Ilvaite|Pectolite|Zircon;Epidote|Magnesite|Pyromorphite
+1,fp100,3,0.15,0.5227272727272727,True,Baryte|Chalcopyrite|Epidote|Fluoro-richterite|Ilvaite|Magnesite|Nepheline|Pectolite|Pyromorphite|Spessartine|Zircon,Baryte|Fluoro-richterite|Nepheline|Spessartine;Chalcopyrite|Ilvaite|Pectolite|Zircon;Epidote|Magnesite|Pyromorphite

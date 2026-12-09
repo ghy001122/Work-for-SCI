@@ -1,0 +1,9 @@
+{
+  "fold": 3,
+  "n_threshold_comparisons": 2112,
+  "archived_matches_neither": 0,
+  "n_changed_thresholds": 0,
+  "old_step": 250,
+  "corrected_step": 250,
+  "score_side_used_for_selection": false
+}

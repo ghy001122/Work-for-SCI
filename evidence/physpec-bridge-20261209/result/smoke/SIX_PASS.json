@@ -1,0 +1,172 @@
+{
+  "device": "Tesla V100-PCIE-32GB",
+  "passed": true,
+  "checks": {
+    "1_workpoints_and_score_side_isolation": {
+      "S0p_B10": {
+        "fp130": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 20,
+          "adapt_fp": 1.2909090909090908,
+          "selected_Q": -1.627911972654743
+        },
+        "fp100": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 23,
+          "adapt_fp": 1.0,
+          "selected_Q": -3.691962991507505
+        }
+      },
+      "S4_B10": {
+        "fp130": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 23,
+          "adapt_fp": 1.1393939393939394,
+          "selected_Q": -2.564060037387794
+        },
+        "fp100": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 23,
+          "adapt_fp": 0.9090909090909091,
+          "selected_Q": -3.385288074468891
+        }
+      }
+    },
+    "2_adjust_and_identity": 0.0,
+    "3_legal_full_spectrum_combinations": [
+      1.0,
+      3.0,
+      0.026353113166507073
+    ],
+    "4_features_and_gradients": {
+      "models": {
+        "PhyPeak-Net": {
+          "params": 8643,
+          "ranking_gradient_l1": 26.524951162107754,
+          "within_pairs": 128,
+          "cross_species_pairs": 128,
+          "max_real_atoms": 65,
+          "no_query_identical": true,
+          "output_shape": [
+            8,
+            65,
+            3
+          ]
+        },
+        "PeakAct-Attn": {
+          "params": 8739,
+          "ranking_gradient_l1": 23.243364412530354,
+          "within_pairs": 128,
+          "cross_species_pairs": 128,
+          "max_real_atoms": 65,
+          "no_query_identical": true,
+          "output_shape": [
+            8,
+            65,
+            3
+          ]
+        }
+      },
+      "S0p_B10": {
+        "fp130": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 20,
+          "adapt_fp": 1.2909090909090908,
+          "selected_Q": -1.627911972654743
+        },
+        "fp100": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 23,
+          "adapt_fp": 1.0,
+          "selected_Q": -3.691962991507505
+        }
+      },
+      "S4_B10": {
+        "fp130": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 23,
+          "adapt_fp": 1.1393939393939394,
+          "selected_Q": -2.564060037387794
+        },
+        "fp100": {
+          "held_labels_invariant": true,
+          "slots": 96,
+          "selected_slot": 23,
+          "adapt_fp": 0.9090909090909091,
+          "selected_Q": -3.385288074468891
+        }
+      },
+      "unrounded_q_first": true,
+      "device": "cuda:0"
+    },
+    "5_profiles_classics_and_timing": {
+      "geometry": {
+        "passed": true,
+        "fold": 0,
+        "fit_species": 66,
+        "checked_specimens": 1,
+        "atom_types": [
+          "Adjust",
+          "Insert",
+          "Revive"
+        ],
+        "adjust_level_checks": 4,
+        "adjust_max_abs_error": 0.0,
+        "official_full_render_triple_counts_mse": [
+          1.0,
+          3.0,
+          0.026353113166507073
+        ],
+        "swap_changed_feature_sets": 1,
+        "off_and_fixed_amplitude_identity": true,
+        "gaussian_and_pseudovoigt_halfheight": true,
+        "signed_harmonic_1400_valid": true,
+        "signed_harmonic_negative400_invalid": true
+      },
+      "classics": {
+        "pls_rank": 2,
+        "missing_y_updates": 5,
+        "networks": {
+          "1D-CNN-Bridge": {
+            "parameters": 307057,
+            "finite": true,
+            "masked_loss": 0.03496041148900986,
+            "smoke_elapsed_s": 0.1053246259689331
+          },
+          "1D-VAE": {
+            "parameters": 564401,
+            "finite": true,
+            "masked_loss": 0.018540453165769577,
+            "smoke_elapsed_s": 0.039281249046325684
+          },
+          "1D-ResUNet": {
+            "parameters": 109425,
+            "finite": true,
+            "masked_loss": 0.0217435359954834,
+            "smoke_elapsed_s": 0.09960272908210754
+          }
+        },
+        "vae_prior_draws": 32,
+        "cnn_and_resunet_prediction_channels": 625,
+        "last_lr": 0.0,
+        "lr_750": 4.840776425613886e-05
+      }
+    },
+    "6_external_blind_and_placzek": {
+      "seal_paths": 3,
+      "wavelengths": [
+        514,
+        780,
+        785
+      ],
+      "target_values_read": false
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "unit": "species",
+  "average_seed_paired_differences_before_resampling": true,
+  "species_bootstrap": {
+    "strata": "outer_fold",
+    "replicates": 10000
+  },
+  "primary": {
+    "candidate": "locked_neural",
+    "references": [
+      "B",
+      "B_G"
+    ],
+    "endpoints": [
+      "macro_rmse",
+      "macro_f1"
+    ],
+    "hypotheses": 4,
+    "method": "bonferroni",
+    "individual_two_sided_ci": 0.9875
+  },
+  "mechanism": {
+    "candidate": "locked_neural",
+    "endpoints": [
+      "macro_rmse",
+      "macro_f1"
+    ],
+    "references": [
+      "no_action_same_foundation",
+      "no_query_same_capacity"
+    ],
+    "no_action_same_foundation": "inherit_champion_donor_c_g_B_disable_every_action",
+    "no_query_same_capacity": "independent_equal_rights_adaptation_calibration",
+    "hypotheses": 4,
+    "method": "holm",
+    "alpha": 0.05,
+    "raw_p": "two_sided_species_paired_sign_flip",
+    "permutations": 10000
+  },
+  "panorama": {
+    "method": "species_paired_bootstrap",
+    "two_sided_ci": 0.95,
+    "simultaneous_claims": false,
+    "include_simple_champion": true
+  },
+  "repeat_for_confirmation": [
+    "locked_neural",
+    "locked_simple",
+    "matched_B",
+    "matched_B_G",
+    "same_foundation_no_action",
+    "same_capacity_no_direct_query"
+  ],
+  "total_gain_reference": {
+    "c_base": 1.0,
+    "g": "same_as_champion",
+    "donor": "same_as_champion",
+    "actions": false,
+    "paired_ci": 0.95,
+    "family": "descriptive"
+  },
+  "harmonic_ablation": {
+    "seed": 2026,
+    "folds": 4,
+    "matched_retrain": true,
+    "neutralize_half_open": [
+      48,
+      62
+    ],
+    "calibration": "independent",
+    "lock_eligible": false
+  }
+}

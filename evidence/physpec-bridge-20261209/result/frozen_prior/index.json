@@ -1,0 +1,62 @@
+[
+  {
+    "result": "Pure-1D-Phys_and_B-PhysEvo-V2",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/surgery-points/surgery_endpoint_table.csv",
+    "path": "frozen_prior/Pure-1D-Phys_and_B-PhysEvo-V2/surgery_endpoint_table.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "Pure-1D-Phys_and_B-PhysEvo-V2",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/surgery-points/surgery_hard_events.csv",
+    "path": "frozen_prior/Pure-1D-Phys_and_B-PhysEvo-V2/surgery_hard_events.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "Pure-1D-Phys_and_B-PhysEvo-V2",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/surgery-points/surgery_retrieval_ranks.csv",
+    "path": "frozen_prior/Pure-1D-Phys_and_B-PhysEvo-V2/surgery_retrieval_ranks.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "grouped_CRD34",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/theory/crd_groups.csv",
+    "path": "frozen_prior/grouped_CRD34/crd_groups.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "grouped_CRD34",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/theory/normalization.csv",
+    "path": "frozen_prior/grouped_CRD34/normalization.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "window_policies",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/observations/window_paired.csv",
+    "path": "frozen_prior/window_policies/window_paired.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "window_policies",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/cost-final/cost_phase.csv",
+    "path": "frozen_prior/window_policies/cost_phase.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "risk_AURC",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/observations/risk_aurc.csv",
+    "path": "frozen_prior/risk_AURC/risk_aurc.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "risk_AURC",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/observations/risk_coverage.csv",
+    "path": "frozen_prior/risk_AURC/risk_coverage.csv",
+    "use": "previous frozen experiment"
+  },
+  {
+    "result": "paired_14_to_120",
+    "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/reports/paired_data_curve.csv",
+    "path": "frozen_prior/paired_14_to_120/paired_data_curve.csv",
+    "use": "previous frozen experiment"
+  }
+]

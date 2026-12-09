@@ -1,0 +1,5 @@
+score_half,point,threshold_slot,tau,adaptation_fp,feasible,adaptation_species
+0,fp130,4,0.2,0.9090909090909091,True,Andalusite|Ankerite|Barysilite|Cassiterite|Datolite|Fluorapatite|Gmelinite-Na|Heulandite-Ca|Marialite|Orthoclase|Pyrite
+0,fp100,4,0.2,0.9090909090909091,True,Andalusite|Ankerite|Barysilite|Cassiterite|Datolite|Fluorapatite|Gmelinite-Na|Heulandite-Ca|Marialite|Orthoclase|Pyrite
+1,fp130,21,inf,1.5272727272727273,False,Actinolite|Arsenopyrite|Braunite|Chrysoberyl|Corundum|Jadeite|Lazulite|Mimetite|Rhodizite|Spodumene|Triplite
+1,fp100,21,inf,1.5272727272727273,False,Actinolite|Arsenopyrite|Braunite|Chrysoberyl|Corundum|Jadeite|Lazulite|Mimetite|Rhodizite|Spodumene|Triplite

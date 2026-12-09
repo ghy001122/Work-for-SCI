@@ -1,0 +1,5 @@
+arm,fold,fit_species,fit_specimens,checkpoint,tensor_parameters,seed,codec,state,source_commit
+B,full88,88,160,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/B_full/full/epoch_200/model.pth,405267203,2026,historical-gray-rows/project-uniform-axis-v1,verified_checkpoint_roster_and_shape,74869bf8c0db0a0178c769650efff4640b17b198
+BG,full88,88,160,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/BG_full/full/epoch_200/model.pth,404216065,2026,historical-gray-rows/project-uniform-axis-v1,verified_checkpoint_roster_and_shape,74869bf8c0db0a0178c769650efff4640b17b198
+B,0,66,120,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/B/fold_0/epoch_200/model.pth,405267203,2026,historical-gray-rows/project-uniform-axis-v1,verified_checkpoint_roster_and_shape,74869bf8c0db0a0178c769650efff4640b17b198
+BG,0,66,120,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/BG/fold_0/epoch_200/model.pth,404216065,2026,historical-gray-rows/project-uniform-axis-v1,verified_checkpoint_roster_and_shape,74869bf8c0db0a0178c769650efff4640b17b198

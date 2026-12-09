@@ -1,0 +1,5 @@
+score_half,point,threshold_slot,tau,adaptation_fp,feasible,adaptation_species
+0,fp130,3,0.15,0.8181818181818182,True,Augelite|Bustamite|Cerussite|Clinozoisite|Columbite-(Fe)|Grossular|Magnesio-hastingsite|Natrolite|Siderite|Trilithionite|Weloganite
+0,fp100,3,0.15,0.8181818181818182,True,Augelite|Bustamite|Cerussite|Clinozoisite|Columbite-(Fe)|Grossular|Magnesio-hastingsite|Natrolite|Siderite|Trilithionite|Weloganite
+1,fp130,1,0.05,1.25,True,Baddeleyite|Brazilianite|Dolomite|Elbaite|Eudialyte|Fluorapophyllite-(K)|Hauyne|Laumontite|Monazite-(Ce)|Phillipsite-Ca|Stilbite-Ca
+1,fp100,3,0.15,0.18181818181818182,True,Baddeleyite|Brazilianite|Dolomite|Elbaite|Eudialyte|Fluorapophyllite-(K)|Hauyne|Laumontite|Monazite-(Ce)|Phillipsite-Ca|Stilbite-Ca
