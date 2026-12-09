@@ -1,0 +1,9 @@
+{
+  "seed": 2026,
+  "anchor_rows": 8,
+  "metrics": 6,
+  "scored_specimens": 160,
+  "changed_donors": 47,
+  "historic_band_delta_fp": 0.4128787878787879,
+  "fixed_amp_control": "same frozen donor and amplitude; exact zero diff"
+}

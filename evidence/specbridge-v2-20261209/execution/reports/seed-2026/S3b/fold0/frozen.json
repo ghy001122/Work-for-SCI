@@ -1,0 +1,226 @@
+{
+  "decisions": {
+    "0": {
+      "fp130": {
+        "td": 0.1,
+        "tb": 0.15,
+        "feasible": true,
+        "strategy": "dual",
+        "adapt_fp": 0.9090909090909091,
+        "adapt_recall": 0.11471861471861472,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.1,
+        "tb": 0.15,
+        "feasible": true,
+        "strategy": "dual",
+        "adapt_fp": 0.9090909090909091,
+        "adapt_recall": 0.11471861471861472,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": 0.5,
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    },
+    "1": {
+      "fp130": {
+        "td": 0.1,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.5575757575757575,
+        "adapt_recall": 0.05611181747545384,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.1,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.5575757575757575,
+        "adapt_recall": 0.05611181747545384,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": 0.5,
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    }
+  },
+  "light_fits": [
+    {
+      "score_half": 0,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Ankerite",
+            "Barysilite",
+            "Datolite",
+            "Fluorapatite",
+            "Heulandite-Ca",
+            "Marialite",
+            "Pyrite"
+          ],
+          "held_species": [
+            "Andalusite",
+            "Cassiterite",
+            "Gmelinite-Na",
+            "Orthoclase"
+          ],
+          "bias": [
+            0.19918957701941284,
+            -0.048335601278419175
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Andalusite",
+            "Barysilite",
+            "Cassiterite",
+            "Fluorapatite",
+            "Gmelinite-Na",
+            "Marialite",
+            "Orthoclase"
+          ],
+          "held_species": [
+            "Ankerite",
+            "Datolite",
+            "Heulandite-Ca",
+            "Pyrite"
+          ],
+          "bias": [
+            -0.30595910566762385,
+            0.030370759786107527
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Andalusite",
+            "Ankerite",
+            "Cassiterite",
+            "Datolite",
+            "Gmelinite-Na",
+            "Heulandite-Ca",
+            "Orthoclase",
+            "Pyrite"
+          ],
+          "held_species": [
+            "Barysilite",
+            "Fluorapatite",
+            "Marialite"
+          ],
+          "bias": [
+            0.2255116758075021,
+            -0.05870328319837833
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        0.04840920457463154,
+        -0.03421730266237124
+      ]
+    },
+    {
+      "score_half": 1,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Arsenopyrite",
+            "Braunite",
+            "Corundum",
+            "Jadeite",
+            "Mimetite",
+            "Rhodizite",
+            "Triplite"
+          ],
+          "held_species": [
+            "Actinolite",
+            "Chrysoberyl",
+            "Lazulite",
+            "Spodumene"
+          ],
+          "bias": [
+            -0.13354207256589914,
+            -0.10001203259286766
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Actinolite",
+            "Braunite",
+            "Chrysoberyl",
+            "Jadeite",
+            "Lazulite",
+            "Rhodizite",
+            "Spodumene"
+          ],
+          "held_species": [
+            "Arsenopyrite",
+            "Corundum",
+            "Mimetite",
+            "Triplite"
+          ],
+          "bias": [
+            -0.2502605284297673,
+            0.04063393867703526
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Actinolite",
+            "Arsenopyrite",
+            "Chrysoberyl",
+            "Corundum",
+            "Lazulite",
+            "Mimetite",
+            "Spodumene",
+            "Triplite"
+          ],
+          "held_species": [
+            "Braunite",
+            "Jadeite",
+            "Rhodizite"
+          ],
+          "bias": [
+            0.06935676792821385,
+            -0.014571813481198036
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        -0.12709232838444204,
+        -0.030273243527621674
+      ]
+    }
+  ]
+}

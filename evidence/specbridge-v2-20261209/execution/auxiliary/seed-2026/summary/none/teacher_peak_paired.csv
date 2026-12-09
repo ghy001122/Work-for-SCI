@@ -1,0 +1,7 @@
+arm,point,readout,common,ref_support,common_species,gained,lost,missing,coverage_common,common_delta_macro,common_lo,common_hi,capped_delta_macro,capped_lo,capped_hi
+none,fp130,full,58,794,24,0,0,736,0.07304785894206549,0.0,0.0,0.0,0.0,0.0,0.0
+none,fp130,kernel_only,58,794,24,0,0,736,0.07304785894206549,0.0,0.0,0.0,0.0,0.0,0.0
+none,fp100,full,58,794,24,0,0,736,0.07304785894206549,0.0,0.0,0.0,0.0,0.0,0.0
+none,fp100,kernel_only,58,794,24,0,0,736,0.07304785894206549,0.0,0.0,0.0,0.0,0.0,0.0
+none,raw050,full,14,794,8,0,0,780,0.017632241813602016,0.0,0.0,0.0,0.0,0.0,0.0
+none,raw050,kernel_only,14,794,8,0,0,780,0.017632241813602016,0.0,0.0,0.0,0.0,0.0,0.0

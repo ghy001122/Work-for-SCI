@@ -1,0 +1,9 @@
+{
+  "seed": 2028,
+  "baseline": "/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-oof-seed2028-20261202/stripe/seed-2028/B/b_oof.npz",
+  "methods": [
+    "S0",
+    "S0p"
+  ],
+  "limit": null
+}

@@ -4,7 +4,7 @@
 
 科学数据源为 Zhu 与 Tadesse 的 SpectroGen 补充数据 S1–S4。S1、S2 为 Raman 与 IR 数值谱，S3、S4 为文件名。两份清单各有 319 项，逐行比较只有 105 行的 RRUFFID 相同，本项目据标本号重建配对。复核得到 224 件合格同标本双模态观测，覆盖 126 个归档矿物种。配对能确认到标本，仪器照射位置缺少跨模态对应标签。原始 IR 纵轴物理单位不能从文件名普遍确定，预处理保留源信号约定。 [SpectroGen 论文及补充材料入口](https://doi.org/10.1016/j.matt.2025.102434) · [RRUFF 项目](https://www.rruff.net/about/)
 
-历史 19 个测试种已有揭盲记录。严格的新独立队列仍无合格记录，另有 19 件／18 个归档种进入备选元数据预筛，待核验别名、采集条件和接触史。Sprint 1 独立队列只做元数据登记。 [研究进程](progress.md)
+历史 19 个测试种已有揭盲记录。2026-12-09的V2复核中，19件／18个归档种完成备选元数据预筛，严格独立准入为0，别名、近结构及供体/教师/调参接触史仍缺完整证明。新队列Raman保持封存。[研究进程](progress.md) · [本轮队列回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json)
 
 ## 仓库里的证据
 
@@ -19,4 +19,18 @@
 
 CSV 中 `fp_per_spectrum` 为实际假峰数，`top1` 为 0–1 比例，`delta_peak_f1` 在旗舰汇总中指正确查询减固定草图换 IR 后的值。配对汇总中的差值按列出的参照计算。B 线同预算诊断在冻结谱上扫检峰阈值，旗舰工作点改变的是峰发布阈值。两者各自保留适用口径。
 
-公开快照可用于核对指标、已完成工作、负结果和主张边界。完整重跑另需原始谱和逐标本划分、实验代码、冻结权重及运行环境。逐标本预测、模型权重、运行日志、独立真值和内部实验归档保留在研究工作区。 [Sprint 1 完整汇总](../reports/specbridgex-sprint1.md)
+Sprint 1的公开表保留其原评估口径。[Sprint 1 完整汇总](../reports/specbridgex-sprint1.md)
+
+## SpecBridge-V2 公开证据
+
+本轮在原四折160件／88种上训练，当前结果属于开发后配置锁定与三种子稳定性复核。历史v2.0原型与本轮SpecBridge-V2是不同阶段，数据协议和预算以对应报告为准。
+
+[V2核心快照](../evidence/specbridge-v2-20261209/README.md)包含两张主表、逐标本谱、三种子冻结B/B_G预测、逐峰变动及未匹配预测峰中心、11/11阈值、教师/补窗/风险、消融、少配对、图源和必要评分输入。CPU确认区间复算可以直接使用仓库中的发布谱和原评分器。每个复制文件的原归档条目列于[来源清单](../evidence/specbridge-v2-20261209/artifact_manifest.csv)。完整权重与全部运行日志位于按轮次保存的研究工作区归档。
+
+V2机器可读规则为[原配置](../configs/specbridge_v2_next.yaml)与[增量覆盖配置](../configs/specbridge_v2_overrides.yaml)，执行原规格与裁定见[规格入口](specbridge-v2/README.md)。结果适用边界及当前缺项在[本轮报告](../reports/specbridge-v2.md)逐项说明。
+
+## 来源与代码归属
+
+科学数据来源为Zhu与Tadesse的SpectroGen补充材料和其中引用的RRUFF谱库。本仓库的160件评分输入是按已说明配对、划分与有效域规则生成的研究输入，标本身份、原始波数及掩码随文件保存。上游模型参照为`allthingsraman/Raman-generation`的固定版本`74869bf8c0db0a0178c769650efff4640b17b198`，上游声明MIT许可。V2代码与评分适配的实际版本随本轮证据保留。[SpectroGen论文](https://doi.org/10.1016/j.matt.2025.102434) · [上游固定版本](https://github.com/allthingsraman/Raman-generation/tree/74869bf8c0db0a0178c769650efff4640b17b198) · [RRUFF](https://www.rruff.net/about/)
+
+物理教师的CRD分析在本轮发布实际分组、教师结果及归一化核验表，结构映射尚有限，理论留出只有两个体系组。每种证据的可复算范围在快照入口中标注。[教师完整配对](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/paired-teachers-final/README.md)

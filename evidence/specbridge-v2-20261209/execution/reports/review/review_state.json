@@ -1,0 +1,12 @@
+{
+  "protocol": "specbridge-v2-next",
+  "run": "sbv2-next-20261209",
+  "verified_spectra": true,
+  "ready_for_evaluation": true,
+  "complete": true,
+  "pending": [],
+  "explicitly_unavailable": [
+    "T7 同种子 B200+50 2027",
+    "T7 同种子 B200+50 2028"
+  ]
+}

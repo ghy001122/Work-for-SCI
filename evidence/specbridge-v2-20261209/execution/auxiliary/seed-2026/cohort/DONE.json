@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "cohort",
+    "--bundle",
+    "/root/autodl-tmp/Work_for_SCI/contexts/context-20261208-083543-7e074bb5/work/specbridgex_s1_inputs",
+    "--out",
+    "/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209",
+    "--seed",
+    "2026"
+  ],
+  "result": {
+    "metadata_only": true,
+    "target_access": false,
+    "prescreen_specimens": 19,
+    "prescreen_species": 18,
+    "eligible_species": 0,
+    "required_species": 10,
+    "prediction_freeze_required": true,
+    "blind_state": "sealed"
+  }
+}

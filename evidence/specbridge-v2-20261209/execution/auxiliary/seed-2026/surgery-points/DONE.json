@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "surgery-points",
+    "--seed",
+    "2026",
+    "--bundle",
+    "work/specbridgex_s1_inputs",
+    "--out",
+    "temp/SpecBridge-V2-next/sbv2-next-20261209"
+  ],
+  "result": {
+    "readout": "original spectrum, fixed detector",
+    "arms": [
+      "Pure-1D-Phys",
+      "B-PhysEvo-V2",
+      "B",
+      "B_G",
+      "B200plus50"
+    ],
+    "reference_hard_peaks": 341
+  }
+}

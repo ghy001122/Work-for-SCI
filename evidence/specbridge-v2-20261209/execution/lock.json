@@ -1,0 +1,33 @@
+{
+  "protocol": "specbridge-v2-next",
+  "selection": "post-development, training-side only; equal species across repeated inner holdouts",
+  "scopes_excluded": [
+    "outer scoring outcomes",
+    "hard341 roster",
+    "external labels"
+  ],
+  "neural_arm": "S1a",
+  "neural_variant": "registered",
+  "diagnostic_over_budget": false,
+  "simple_arm": "S0",
+  "deployment": {
+    "arm": "S0",
+    "variant": "registered",
+    "seed": 2026,
+    "point": "fp130",
+    "fusion": 0.0,
+    "amplitude_policy": "seven-feature positive ridge on 88 species, gain calibrated on distinct OOF predictions before external labels"
+  },
+  "primary": "fp130",
+  "family_neural_vs_B_BG": [
+    "RMSE/B",
+    "F1/B",
+    "RMSE/B_G",
+    "F1/B_G"
+  ],
+  "holm_neural_vs_simple": [
+    "RMSE",
+    "F1"
+  ],
+  "labels_allowed_for_selection": "66-species inner groups only; branches needing unavailable legal inner B not selected by scoring halves"
+}

@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "risk-refresh",
+    "--bundle",
+    "/root/autodl-tmp/Work_for_SCI/contexts/context-20261208-083543-7e074bb5/work/specbridgex_s1_inputs",
+    "--out",
+    "/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209",
+    "--seed",
+    "2026"
+  ],
+  "result": {
+    "folds": 4,
+    "window_choices_reused": true,
+    "reveals_replayed": 0,
+    "event_entropy_when_unavailable": 0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "archive": "sbv2-next-20261209-evaluation-r2.zip",
+  "verified": true,
+  "neural_arm": "S1a",
+  "variant": "registered",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "primary": "fp130",
+  "species": 88,
+  "portable_baseline_index": "execution/provenance/frozen_baselines/index.csv",
+  "portable_baselines": {
+    "2026/B": "execution/provenance/frozen_baselines/seed-2026/b.npz",
+    "2026/B_G": "execution/provenance/frozen_baselines/seed-2026/bg.npz",
+    "2027/B": "execution/provenance/frozen_baselines/seed-2027/b.npz",
+    "2027/B_G": "execution/provenance/frozen_baselines/seed-2027/bg.npz",
+    "2028/B": "execution/provenance/frozen_baselines/seed-2028/b.npz",
+    "2028/B_G": "execution/provenance/frozen_baselines/seed-2028/bg.npz"
+  },
+  "confidence_level": 0.9875,
+  "contrasts": 4,
+  "observed_maximum_absolute_discrepancy": {
+    "delta": 0.0,
+    "lower": 0.0,
+    "upper": 0.0
+  },
+  "fixed_development_cohort": true,
+  "external_targets_accessed": false,
+  "packaged_scorer_output": "Replayed four confidence intervals from three seeds and two matched baselines."
+}

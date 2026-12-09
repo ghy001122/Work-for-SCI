@@ -1,0 +1,9 @@
+{
+  "arm": "S3b",
+  "seed": 2026,
+  "parameter_updates": 0,
+  "refits": 0,
+  "folds": 4,
+  "only_change": "tb=ALL_OFF on original correct component cache",
+  "correct_release_replay_exact": true
+}

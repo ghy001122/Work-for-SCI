@@ -1,0 +1,226 @@
+{
+  "decisions": {
+    "0": {
+      "fp130": {
+        "td": 0.05,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.5,
+        "adapt_recall": 0.06526806526806526,
+        "donor_full_td": 0.05,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.05,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.05,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.5,
+        "adapt_recall": 0.06526806526806526,
+        "donor_full_td": 0.05,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.05,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": 0.5,
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    },
+    "1": {
+      "fp130": {
+        "td": 0.1,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.18181818181818182,
+        "adapt_recall": 0.07754010695187166,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.1,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.18181818181818182,
+        "adapt_recall": 0.07754010695187166,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": 0.5,
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    }
+  },
+  "light_fits": [
+    {
+      "score_half": 0,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Bustamite",
+            "Cerussite",
+            "Columbite-(Fe)",
+            "Grossular",
+            "Natrolite",
+            "Siderite",
+            "Weloganite"
+          ],
+          "held_species": [
+            "Augelite",
+            "Clinozoisite",
+            "Magnesio-hastingsite",
+            "Trilithionite"
+          ],
+          "bias": [
+            0.6752318468395592,
+            -0.1253975089567581
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Augelite",
+            "Cerussite",
+            "Clinozoisite",
+            "Grossular",
+            "Magnesio-hastingsite",
+            "Siderite",
+            "Trilithionite"
+          ],
+          "held_species": [
+            "Bustamite",
+            "Columbite-(Fe)",
+            "Natrolite",
+            "Weloganite"
+          ],
+          "bias": [
+            0.632191251323569,
+            -0.03801905398812355
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Augelite",
+            "Bustamite",
+            "Clinozoisite",
+            "Columbite-(Fe)",
+            "Magnesio-hastingsite",
+            "Natrolite",
+            "Trilithionite",
+            "Weloganite"
+          ],
+          "held_species": [
+            "Cerussite",
+            "Grossular",
+            "Siderite"
+          ],
+          "bias": [
+            0.30269357236766153,
+            -0.0805807869572028
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        0.6732669614749499,
+        -0.10349735888662526
+      ]
+    },
+    {
+      "score_half": 1,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Brazilianite",
+            "Dolomite",
+            "Eudialyte",
+            "Fluorapophyllite-(K)",
+            "Laumontite",
+            "Monazite-(Ce)",
+            "Stilbite-Ca"
+          ],
+          "held_species": [
+            "Baddeleyite",
+            "Elbaite",
+            "Hauyne",
+            "Phillipsite-Ca"
+          ],
+          "bias": [
+            0.3972288464351462,
+            -0.03730599759167335
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Baddeleyite",
+            "Dolomite",
+            "Elbaite",
+            "Fluorapophyllite-(K)",
+            "Hauyne",
+            "Monazite-(Ce)",
+            "Phillipsite-Ca"
+          ],
+          "held_species": [
+            "Brazilianite",
+            "Eudialyte",
+            "Laumontite",
+            "Stilbite-Ca"
+          ],
+          "bias": [
+            -0.1176904633986766,
+            -0.025143901616737793
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Baddeleyite",
+            "Brazilianite",
+            "Elbaite",
+            "Eudialyte",
+            "Hauyne",
+            "Laumontite",
+            "Phillipsite-Ca",
+            "Stilbite-Ca"
+          ],
+          "held_species": [
+            "Dolomite",
+            "Fluorapophyllite-(K)",
+            "Monazite-(Ce)"
+          ],
+          "bias": [
+            0.0509115725297794,
+            -0.0715512299714346
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        0.12543677830463612,
+        -0.05844774285874915
+      ]
+    }
+  ]
+}

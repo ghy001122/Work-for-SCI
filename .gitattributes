@@ -1,0 +1,6 @@
+*.md text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
+evidence/specbridge-v2-20261209/** -text -whitespace
+*.npz binary

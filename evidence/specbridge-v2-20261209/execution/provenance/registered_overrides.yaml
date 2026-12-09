@@ -1,0 +1,48 @@
+protocol: specbridge-v2-next
+base: kit/configs/v2_next.yaml
+phase: approved development and matched-seed study
+neural_start:
+  fixed_across_folds: S1b
+  downstream: [S2, birth-off, S3a, S3b]
+  selection_date_scope: before seeing current S1a/S1b scores
+  B_fusion: 0.05
+editor:
+  from_first_step_of: [S1a,S1b]
+  angle_to_truth_weight: 0.05
+  angle_to_positive_donor_weight: 0.02
+  allow_donor_angle_deviation: 0.05
+  invalid_angle: skip_and_record
+  intervention: swap_common_visible_query_values_recompute_query_messages_and_readouts
+  held_fixed: [model, donor_identity, donor_spectrum, amplitude, mask, draft, external_routing, graph_topology, release_thresholds]
+  controls: [identity, gain_only, equal_total_area_zero_shift, full_edit, full_budget_donor_only]
+  empty_selected_peak_set_for_area_pair: revert_unedited_and_count
+score:
+  width: 625
+  half_open_band: [800,1200]
+  log_1200_separately: true
+  fp_band_assignment: unmatched_predicted_center_after_segmentwise_global_matching
+  tp_fn_band_assignment: matched_or_missed_truth_center
+  hard341: truth_only_net_hits_with_full_spectrum_FP
+  denominator: all_160_specimens_then_equal_species
+teacher_cells_per_fold: [none, raw, raw_pseudo_1, raw_pseudo_2, raw_pseudo_3, schur, schur_pseudo_1, schur_pseudo_2, schur_pseudo_3]
+teacher_controls: same_fold_M2_checkpoint_same_optimizer_policy_and_measured_batch_order
+teacher_updates: 400
+repair:
+  maximum_scientific_changes: 1
+  only_decision_source: outer_fold_0_training_species
+  required_inner_groups: 2
+  ordered_triggers:
+    - if_near_identity_fraction_ge_0_95_and_no_fp_decline: verify_effective_gradient_then_change_event_BCE_from_0_10_to_0_20
+    - if_RMSE_improves_and_legal_Top1_declines_at_least_0_02: change_donor_angle_weight_from_0_02_to_0_04
+    - if_birth_net_TP_positive_and_actual_FP_exceeds_budget: require_greater_than_within_fit_positive_utility_median
+  empty_utility_set: donor_only
+  other_three_folds_and_pool_if_repaired: exploratory
+confirmation:
+  representatives: [neural, strong_simple]
+  unique_deployment: true
+  neural_if_no_budget_eligible_model: S1b_diagnostic
+  fp130_neural_vs_B_and_BG: four_98_75_percent_intervals
+  fp130_neural_vs_simple: Holm_RMSE_and_F1
+  independent_scores_only_after_unique_freeze_and_all_IR_only_predictions_sealed: true
+  external_minimum_distinct_independent_species: 10
+paper_draft: false

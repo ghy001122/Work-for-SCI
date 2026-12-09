@@ -1,0 +1,7 @@
+fold,score_half,point,td,tb,feasible,strategy,adapt_fp,adapt_recall,donor_full_td,donor_full_feasible,partial_feasible,partial_td,utility_floor
+0,0,fp130,0.1,0.15,True,dual,0.8636363636363636,0.11471861471861472,0.1,True,True,0.1,0.0
+0,0,fp100,0.1,0.15,True,dual,0.8636363636363636,0.11471861471861472,0.1,True,True,0.1,0.0
+0,0,raw050,0.5,0.5,,raw,,,,,,,0.0
+0,1,fp130,0.1,inf,True,donor_only,0.5575757575757575,0.05611181747545384,0.1,True,True,0.1,0.0
+0,1,fp100,0.1,inf,True,donor_only,0.5575757575757575,0.05611181747545384,0.1,True,True,0.1,0.0
+0,1,raw050,0.5,0.5,,raw,,,,,,,0.0

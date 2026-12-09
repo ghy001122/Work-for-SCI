@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "registered_missing": [],
+  "surgery_baselines": [
+    "b",
+    "b200plus50",
+    "bg"
+  ],
+  "target_access": false,
+  "surgery_comparisons": 24,
+  "teacher_peak_comparisons": 54
+}

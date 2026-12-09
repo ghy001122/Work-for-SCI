@@ -1,0 +1,95 @@
+# Codex 将此配置接入 V2 新入口；旧 Sprint 1 launcher 不读取此协议。
+protocol: specbridge-v2-next
+seed_development: 2026
+seeds_after_freeze: [2027, 2028]
+outer_folds: [0, 1, 2, 3]
+selection: per_outer_fold_train_species_only
+training_species: 66
+species_crossfit_groups: 3
+adaptation_species_per_direction: 11
+score_species_per_direction: 11
+release:
+  primary: fp130
+  secondary: fp100
+  audit: raw050
+  budgets: {fp100: 1.0, fp130: 1.3}
+  donor_budget_fraction: 0.8
+  include_full_budget_donor_only: true
+  threshold_grid: {start: 0, stop: 1, step: 0.05, include_all_off: true}
+  objective: species_macro_recall
+  ties: [lower_actual_fp, stricter_threshold, simpler_strategy]
+  max_birth_exchanges_per_spectrum: 1
+  peak_prominence: 0.10
+  peak_tolerance_cm: 8
+arms:
+  anchors: [S0, S0p, S0_B10, S0p_B05]
+  neural: [S1a, S1b, S2, S3a, S3b, S4]
+  surgery: [Pure-1D-Phys, B-PhysEvo-V2]
+retrieval:
+  shortlist_specimens: 10
+  density_neighbor_species: 5
+  select_per_query: 1
+  score: minus_twice_common_ir_distance_plus_mean_foreign_neighbor_distance
+  tie_break: archived_specimen_id
+  learned_residual_max_local_span_fraction: 0.25
+editor:
+  encoder: DualIREncoder
+  kernel: ShiftKernelHead
+  mode: conditional
+  gain_limits: [0, 1.5]
+  gain_init: 1.0
+  offsets_cm: [-8, -6, -4, -2, 0, 2, 4, 6, 8]
+  masked_boundary: return_blocked_mass_to_source_bin
+  losses: {masked_mse: 1.0, max_avg: 0.10, segment_diff: 0.05, event_bce: 0.10}
+  # 新实验同预算默认，所有命中比较均用相同初始化和更新数；已有入口只复用逻辑。
+  update_budgets: {shared_edit: 400, stage2_joint: 400}
+  batch_queries: 8
+  optimizer: AdamW
+  peak_lr: 0.0005
+fusion:
+  default_B: 0.05
+  max_B: 0.10
+  added_global_mean_weight: 0.0
+  lowpass_B_sigma_cm: 24
+  angle_target_weight: 0.05
+  angle_donor_weight: 0.02
+  angle_donor_margin: 0.05
+birth:
+  models: [Birth-NMF, Birth-LISTA]
+  latent_factors: 16
+  lista_tied_steps: 4
+  render: height_times_kernel_divided_by_max
+  use_probability_as_height_multiplier: false
+  open_birth_cm_inclusive: [374, 1428]
+  prespecified_report_cm: [800, 1200]
+  separate_low_frequency_stress_cm_halfopen: [180, 374]
+surgery:
+  steps_per_fold: 750
+  aux_2d_weight: 0.0
+  lr_peak: 0.0005
+  warmup_steps: 50
+  peak_temperature: 0.20
+  peak_weight_bounds: [0.5, 3.0]
+  signed_residual_alpha_init: 0.10
+  pure_mixup_default: false
+physics:
+  nominal_crystals: 43
+  previous_rank_deficient: 26
+  normalize: visible_minmax
+  measured_updates: 400
+  teacher_interval: 4
+  teacher_weight: 0.025
+  pseudo_teacher_replicates: 3
+  pcgrad: asymmetric
+observation:
+  masked_fractions: [0, 0.10, 0.25, 0.40]
+  candidate_window_grid_points: 8
+  distinct_donor_species: 5
+  min_distinct_donor_species: 3
+  historical_cost_schedules: 9
+  risk_curve_coverage_percent: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+confirmation:
+  max_development_retunes: 1
+  paired_curve_within_fold_specimens: [14, 40, 80, 120]
+  min_eligible_species_for_multidirectional_unblind: 10
+  manuscript_this_run: false

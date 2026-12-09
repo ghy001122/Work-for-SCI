@@ -1,0 +1,5 @@
+arm,fold,parent,optimizer,measured_updates,guided_updates,first_measured_loss,strict_centroid_max,kernel_recomposition_error,maximum_direction_norm_error,projected_count
+schur-pseudo3,0,/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209/main/seed-2026/S1b/fold0/model.pt,fresh AdamW shared across all nine,400,100,0.0875962302088737,4.76837158203125e-07,0.0,1.1368683772161605e-13,55
+schur-pseudo3,1,/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209/main/seed-2026/S1b/fold1/model.pt,fresh AdamW shared across all nine,400,100,0.0850941687822341,9.5367431640625e-07,0.0,1.1368683772161605e-13,50
+schur-pseudo3,2,/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209/main/seed-2026/S1b/fold2/model.pt,fresh AdamW shared across all nine,400,100,0.0918165296316146,4.76837158203125e-07,0.0,1.1368683772161605e-13,43
+schur-pseudo3,3,/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209/main/seed-2026/S1b/fold3/model.pt,fresh AdamW shared across all nine,400,100,0.0885688289999961,9.5367431640625e-07,0.0,1.1368683772161605e-13,51

@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "theory-check",
+    "--seed",
+    "2026",
+    "--bundle",
+    "work/specbridgex_s1_inputs",
+    "--out",
+    "temp/SpecBridge-V2-next/sbv2-next-20261209"
+  ],
+  "result": {
+    "materials": 34,
+    "max_zero_effect": 0.0,
+    "max_replay_difference": 1.3518729247152805e-08
+  }
+}

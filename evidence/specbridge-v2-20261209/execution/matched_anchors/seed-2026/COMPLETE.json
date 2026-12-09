@@ -1,0 +1,9 @@
+{
+  "seed": 2026,
+  "baseline": "work\\specbridgex_s1_inputs\\dec07audit\\runs\\autodl\\s0-v32-seed2026-20261202-oof\\b_oof.npz",
+  "methods": [
+    "S0",
+    "S0p"
+  ],
+  "limit": null
+}

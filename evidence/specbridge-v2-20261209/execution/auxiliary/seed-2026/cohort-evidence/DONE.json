@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "cohort-evidence",
+    "--seed",
+    "2026",
+    "--bundle",
+    "work/specbridgex_s1_inputs",
+    "--out",
+    "temp/SpecBridge-V2-next/sbv2-next-20261209"
+  ],
+  "result": {
+    "metadata_only": true,
+    "targets_accessed": false,
+    "eligible_species": 0,
+    "reviewed_specimens": 22,
+    "historic_specimens": 224,
+    "historic_archived_species": 126,
+    "historic_partitions": [
+      "test",
+      "train",
+      "validation"
+    ],
+    "pending": "authoritative synonym, near-isostructural and donor/teacher/tuning contact adjudication",
+    "external_threshold": 10,
+    "all_methods_predictions_sealed": false
+  }
+}

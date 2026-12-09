@@ -1,0 +1,27 @@
+{
+  "python": "3.8.10 (default, Jun  4 2021, 15:09:15) \n[GCC 7.5.0]",
+  "executable": "/root/miniconda3/bin/python",
+  "versions": {
+    "numpy": "1.24.2",
+    "pandas": "1.5.3",
+    "scipy": "1.10.1",
+    "torch": "2.0.0+cu118",
+    "pytz": "2024.2"
+  },
+  "isolated_dependency_dir": "/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209/deps",
+  "install_if_missing": [
+    "/root/miniconda3/bin/python",
+    "-m",
+    "pip",
+    "install",
+    "--no-input",
+    "--no-deps",
+    "--target",
+    "/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209/deps",
+    "pandas==1.5.3",
+    "pytz==2024.2",
+    "python-dateutil==2.9.0.post0",
+    "six==1.16.0"
+  ],
+  "cuda_gpu": "Tesla V100-PCIE-32GB, 535.54.03"
+}

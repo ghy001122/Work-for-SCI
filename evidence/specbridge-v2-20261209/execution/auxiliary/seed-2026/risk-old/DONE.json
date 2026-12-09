@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "risk-old",
+    "--bundle",
+    "/root/autodl-tmp/Work_for_SCI/contexts/context-20261208-083543-7e074bb5/work/specbridgex_s1_inputs",
+    "--out",
+    "/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209",
+    "--seed",
+    "2026"
+  ],
+  "result": {
+    "missing_fractions": 4,
+    "fits": 0,
+    "permutations": 2000
+  }
+}

@@ -1,0 +1,5 @@
+# CPU-only reproduction of the four primary paired confidence intervals.
+# The published snapshot was checked with Python 3.12.4 and these versions.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1

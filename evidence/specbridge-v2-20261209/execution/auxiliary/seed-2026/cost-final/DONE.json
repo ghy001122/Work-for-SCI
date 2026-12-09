@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "cost-final",
+    "--seed",
+    "2026",
+    "--bundle",
+    "work/specbridgex_s1_inputs",
+    "--out",
+    "temp/SpecBridge-V2-next/sbv2-next-20261209"
+  ],
+  "result": {
+    "historical_cost_cells": 9,
+    "relative_cost_cells": 36,
+    "calibration": "fold-specific inner training risk scale",
+    "frozen_predictions_reused": true,
+    "measured_reveals": 0
+  }
+}

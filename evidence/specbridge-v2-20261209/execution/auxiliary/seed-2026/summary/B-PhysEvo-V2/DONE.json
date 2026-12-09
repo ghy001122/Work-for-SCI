@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "summary",
+    "--arm",
+    "B-PhysEvo-V2",
+    "--seed",
+    "2026",
+    "--bundle",
+    "work/specbridgex_s1_inputs",
+    "--out",
+    "temp/SpecBridge-V2-next/sbv2-next-20261209"
+  ],
+  "result": {
+    "seed": 2026,
+    "registered_missing": [],
+    "surgery_baselines": [
+      "b",
+      "b200plus50",
+      "bg"
+    ],
+    "target_access": false,
+    "surgery_comparisons": 12,
+    "teacher_peak_comparisons": 0
+  }
+}

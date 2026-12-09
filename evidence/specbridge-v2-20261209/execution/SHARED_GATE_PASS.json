@@ -1,0 +1,6 @@
+{
+  "anchors": "ANCHORS_PASS.json",
+  "identities": "asset_gate.json",
+  "gpu_smoke": "main/seed-2026/smoke/fold0/smoke.json",
+  "utc": "2026-12-08T17:41:23.032223+00:00"
+}

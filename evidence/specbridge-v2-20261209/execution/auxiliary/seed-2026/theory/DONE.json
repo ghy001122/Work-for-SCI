@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "theory",
+    "--bundle",
+    "/root/autodl-tmp/Work_for_SCI/contexts/context-20261208-083543-7e074bb5/work/specbridgex_s1_inputs",
+    "--out",
+    "/root/autodl-tmp/Work_for_SCI/runs/autodl/sbv2-next-20261209",
+    "--seed",
+    "2026"
+  ],
+  "result": {
+    "historical_cases": 43,
+    "historical_deficient": 26,
+    "accepted": 34,
+    "fit": 18,
+    "hold": 16,
+    "families_joined_structure_groups": 9,
+    "empirical_with_structure_id": 0,
+    "protected_chemistry": [
+      "borate",
+      "carbon_oxide",
+      "phosphate",
+      "silicate",
+      "sulfur_oxide"
+    ],
+    "structure_rule": "8 nearest normalized periodic distances, 10/50/90th site percentiles, L-infinity <= .08; same broad family linked",
+    "scope": "metadata grouped frequency-only teacher; protected unresolved matching broad families excluded; no universal empirical structural independence claim"
+  }
+}

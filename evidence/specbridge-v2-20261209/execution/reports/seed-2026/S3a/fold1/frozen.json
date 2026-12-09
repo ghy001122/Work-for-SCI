@@ -1,0 +1,226 @@
+{
+  "decisions": {
+    "0": {
+      "fp130": {
+        "td": 0.05,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.4469696969696969,
+        "adapt_recall": 0.09090909090909091,
+        "donor_full_td": 0.05,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.05,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.05,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.4469696969696969,
+        "adapt_recall": 0.09090909090909091,
+        "donor_full_td": 0.05,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.05,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": 0.5,
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    },
+    "1": {
+      "fp130": {
+        "td": 0.1,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.45454545454545453,
+        "adapt_recall": 0.03623649078194533,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.1,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.45454545454545453,
+        "adapt_recall": 0.03623649078194533,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.1,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": 0.5,
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    }
+  },
+  "light_fits": [
+    {
+      "score_half": 0,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Boleite",
+            "Calcite",
+            "Dravite",
+            "Fluorite",
+            "Leucophanite",
+            "Montebrasite",
+            "Titanite"
+          ],
+          "held_species": [
+            "Beryl",
+            "Celestine",
+            "Kyanite",
+            "Staurolite"
+          ],
+          "bias": [
+            0.0073775014274369746,
+            0.018777852394566485
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Beryl",
+            "Calcite",
+            "Celestine",
+            "Fluorite",
+            "Kyanite",
+            "Montebrasite",
+            "Staurolite"
+          ],
+          "held_species": [
+            "Boleite",
+            "Dravite",
+            "Leucophanite",
+            "Titanite"
+          ],
+          "bias": [
+            -0.015263248604563606,
+            -0.05219904498538124
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Beryl",
+            "Boleite",
+            "Celestine",
+            "Dravite",
+            "Kyanite",
+            "Leucophanite",
+            "Staurolite",
+            "Titanite"
+          ],
+          "held_species": [
+            "Calcite",
+            "Fluorite",
+            "Montebrasite"
+          ],
+          "bias": [
+            -0.3407997412492865,
+            -0.03193197130430714
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        -0.14735715316494516,
+        -0.028297665331775426
+      ]
+    },
+    {
+      "score_half": 1,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Atacamite",
+            "Clinochlore",
+            "Edenite",
+            "Hausmannite",
+            "Phenakite",
+            "Riebeckite",
+            "Vanadinite"
+          ],
+          "held_species": [
+            "Aragonite",
+            "Danburite",
+            "Mesolite",
+            "Sulphur"
+          ],
+          "bias": [
+            -0.31826864365108615,
+            -0.07033955103511959
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Aragonite",
+            "Clinochlore",
+            "Danburite",
+            "Hausmannite",
+            "Mesolite",
+            "Riebeckite",
+            "Sulphur"
+          ],
+          "held_species": [
+            "Atacamite",
+            "Edenite",
+            "Phenakite",
+            "Vanadinite"
+          ],
+          "bias": [
+            -0.1101028950045271,
+            -0.06144241777670363
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Aragonite",
+            "Atacamite",
+            "Danburite",
+            "Edenite",
+            "Mesolite",
+            "Phenakite",
+            "Sulphur",
+            "Vanadinite"
+          ],
+          "held_species": [
+            "Clinochlore",
+            "Hausmannite",
+            "Riebeckite"
+          ],
+          "bias": [
+            -0.2786231531440518,
+            -0.14135077046999397
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        -0.2952747683792315,
+        -0.11827708724139853
+      ]
+    }
+  ]
+}

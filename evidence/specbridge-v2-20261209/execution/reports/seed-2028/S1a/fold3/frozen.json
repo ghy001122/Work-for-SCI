@@ -1,0 +1,226 @@
+{
+  "decisions": {
+    "0": {
+      "fp130": {
+        "td": 0.0,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 1.0696969696969696,
+        "adapt_recall": 0.10673209366391184,
+        "donor_full_td": 0.0,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.05,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.1,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.8696969696969696,
+        "adapt_recall": 0.0700068870523416,
+        "donor_full_td": 0.1,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.25,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": "ALL_OFF",
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    },
+    "1": {
+      "fp130": {
+        "td": 0.25,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.6969696969696969,
+        "adapt_recall": 0.06557059961315281,
+        "donor_full_td": 0.25,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.25,
+        "utility_floor": 0.0
+      },
+      "fp100": {
+        "td": 0.25,
+        "tb": "ALL_OFF",
+        "feasible": true,
+        "strategy": "donor_only",
+        "adapt_fp": 0.6969696969696969,
+        "adapt_recall": 0.06557059961315281,
+        "donor_full_td": 0.25,
+        "donor_full_feasible": true,
+        "partial_feasible": true,
+        "partial_td": 0.25,
+        "utility_floor": 0.0
+      },
+      "raw050": {
+        "td": 0.5,
+        "tb": "ALL_OFF",
+        "strategy": "raw",
+        "feasible": null,
+        "utility_floor": 0.0
+      }
+    }
+  },
+  "light_fits": [
+    {
+      "score_half": 0,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Azurite",
+            "Carrollite",
+            "Cuprite",
+            "Diopside",
+            "Hubnerite",
+            "Lawsonite",
+            "Witherite"
+          ],
+          "held_species": [
+            "Andradite",
+            "Colemanite",
+            "Forsterite",
+            "Thomsonite-Ca"
+          ],
+          "bias": [
+            -0.5997250069770234,
+            0.0
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Andradite",
+            "Carrollite",
+            "Colemanite",
+            "Diopside",
+            "Forsterite",
+            "Lawsonite",
+            "Thomsonite-Ca"
+          ],
+          "held_species": [
+            "Azurite",
+            "Cuprite",
+            "Hubnerite",
+            "Witherite"
+          ],
+          "bias": [
+            -0.1174948900283159,
+            0.0
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Andradite",
+            "Azurite",
+            "Colemanite",
+            "Cuprite",
+            "Forsterite",
+            "Hubnerite",
+            "Thomsonite-Ca",
+            "Witherite"
+          ],
+          "held_species": [
+            "Carrollite",
+            "Diopside",
+            "Lawsonite"
+          ],
+          "bias": [
+            -0.5478929422288145,
+            0.0
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        -0.5304478286245502,
+        0.0
+      ]
+    },
+    {
+      "score_half": 1,
+      "groups": [
+        {
+          "group": 0,
+          "fit_species": [
+            "Chalcopyrite",
+            "Epidote",
+            "Ilvaite",
+            "Magnesite",
+            "Pectolite",
+            "Pyromorphite",
+            "Zircon"
+          ],
+          "held_species": [
+            "Baryte",
+            "Fluoro-richterite",
+            "Nepheline",
+            "Spessartine"
+          ],
+          "bias": [
+            -0.12382315818543728,
+            0.0
+          ]
+        },
+        {
+          "group": 1,
+          "fit_species": [
+            "Baryte",
+            "Epidote",
+            "Fluoro-richterite",
+            "Magnesite",
+            "Nepheline",
+            "Pyromorphite",
+            "Spessartine"
+          ],
+          "held_species": [
+            "Chalcopyrite",
+            "Ilvaite",
+            "Pectolite",
+            "Zircon"
+          ],
+          "bias": [
+            -0.009702167488170519,
+            0.0
+          ]
+        },
+        {
+          "group": 2,
+          "fit_species": [
+            "Baryte",
+            "Chalcopyrite",
+            "Fluoro-richterite",
+            "Ilvaite",
+            "Nepheline",
+            "Pectolite",
+            "Spessartine",
+            "Zircon"
+          ],
+          "held_species": [
+            "Epidote",
+            "Magnesite",
+            "Pyromorphite"
+          ],
+          "bias": [
+            -0.30895587656110807,
+            0.0
+          ]
+        }
+      ],
+      "light_refit_bias": [
+        -0.17794391999263337,
+        0.0
+      ]
+    }
+  ]
+}

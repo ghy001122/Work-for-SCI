@@ -1,0 +1,19 @@
+{
+  "protocol": "specbridge-v2-next",
+  "run_id": "sbv2-next-20261209",
+  "controls": "frozen species-isolated B,B_G; additional B200+50 if matching seed exists",
+  "fixed_backbone": "S1b in every fold; S1a comparison retained",
+  "main": "fp130",
+  "secondary": "fp100",
+  "audit": "raw050",
+  "selection": "fold-local inner species only; full 88 selection explicitly post-development",
+  "repair": "single scientific change, only outer fold 0 inner groups determine trigger; registered version kept",
+  "representatives": "both neural and strong simple retained for matched seeds, one deployment",
+  "roc": {
+    "fixed_spectrum": "fixed fp130 or fp100 spectrum; vary only prediction prominence over 0.02:0.01:0.30 plus actual 0.10, keep truth peaks fixed",
+    "rerender": "k=0..63; per half-fold with its frozen operating point, k=0..21 donor ALL_OFF down to frozen donor threshold, births off; k=22..42 birth ALL_OFF down to frozen birth threshold while donor fixed; k=43..63 continue birth down to 0 when model supports birth. Hold at reached endpoints; no score-label-dependent choice; mark k=42 as published point; separately mark full-budget donor-only. Preserve order and actual FP reversals."
+  },
+  "statistical_family": "fp130 RMSE and F1 of neural vs B and B_G, four 98.75% two-sided species bootstrap intervals stratified by fold. Direct neural vs simple fp130 RMSE and F1 paired two-sided permutation tests (Holm family).",
+  "external": "Only after eligibility >=10 independent multidirectional species, frozen deployment trained on 88 species, and all methods' IR-only predictions sealed.",
+  "historical_comparison": "2026 historical F3 regression is not a V2 neural result"
+}

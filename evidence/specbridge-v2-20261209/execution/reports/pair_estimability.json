@@ -1,0 +1,42 @@
+{
+  "14": {
+    "estimable_folds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "four_fold_estimable": true,
+    "reasons": {}
+  },
+  "40": {
+    "estimable_folds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "four_fold_estimable": true,
+    "reasons": {}
+  },
+  "80": {
+    "estimable_folds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "four_fold_estimable": true,
+    "reasons": {}
+  },
+  "120": {
+    "estimable_folds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "four_fold_estimable": true,
+    "reuse": "queue/pairs/reuse-120.json"
+  }
+}

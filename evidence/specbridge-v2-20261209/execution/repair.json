@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "seed": 2026,
+  "fold": 0,
+  "point": "fp130",
+  "source": "66 training species / 3 inner groups",
+  "triggered": false,
+  "variant": null,
+  "arm": null,
+  "proof": [
+    {
+      "arm": "S1b",
+      "inner": 0,
+      "near_identity": 0.061068702290076333,
+      "fp_delta": -0.5,
+      "rmse_delta": 0.00011859584151732716,
+      "rank_delta": -0.16666666666666666,
+      "effective_event_gradient": 0.16952796280384064
+    },
+    {
+      "arm": "S1b",
+      "inner": 1,
+      "near_identity": 0.03291139240506329,
+      "fp_delta": -0.20833333333333326,
+      "rmse_delta": -0.0009222436712943288,
+      "rank_delta": -0.08333333333333334,
+      "effective_event_gradient": 0.23257046937942505
+    },
+    {
+      "arm": "S1b",
+      "inner": 2,
+      "near_identity": 0.020477815699658702,
+      "fp_delta": -0.790909090909091,
+      "rmse_delta": 0.0010156381240925827,
+      "rank_delta": 0.0,
+      "effective_event_gradient": 0.22108443081378937
+    },
+    {
+      "arm": "S3a",
+      "inner": 0,
+      "net_tp_vs_equal_step_off": -1.0,
+      "actual_fp": 1.1590909090909092,
+      "over_budget": false
+    },
+    {
+      "arm": "S3a",
+      "inner": 1,
+      "net_tp_vs_equal_step_off": -7.0,
+      "actual_fp": 1.106818181818182,
+      "over_budget": false
+    },
+    {
+      "arm": "S3a",
+      "inner": 2,
+      "net_tp_vs_equal_step_off": 2.0,
+      "actual_fp": 1.1946969696969696,
+      "over_budget": false
+    },
+    {
+      "arm": "S3b",
+      "inner": 0,
+      "net_tp_vs_equal_step_off": -1.0,
+      "actual_fp": 1.1590909090909092,
+      "over_budget": false
+    },
+    {
+      "arm": "S3b",
+      "inner": 1,
+      "net_tp_vs_equal_step_off": -7.0,
+      "actual_fp": 1.106818181818182,
+      "over_budget": false
+    },
+    {
+      "arm": "S3b",
+      "inner": 2,
+      "net_tp_vs_equal_step_off": 2.0,
+      "actual_fp": 1.1946969696969696,
+      "over_budget": false
+    }
+  ],
+  "action": "registered configuration retained",
+  "preserves_registered": true,
+  "max_scientific_changes": 1
+}

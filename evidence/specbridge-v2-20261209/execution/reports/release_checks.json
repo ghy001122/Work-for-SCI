@@ -1,0 +1,7 @@
+{
+  "equal_area_total_difference": 8.881784197001252e-16,
+  "nonuniform_shape_peak_abs": 0.33193548387096783,
+  "empty_mask_reverts_both": true,
+  "exchange_max_one": true,
+  "all_484_threshold_pairs_pass_frozen_point": true
+}

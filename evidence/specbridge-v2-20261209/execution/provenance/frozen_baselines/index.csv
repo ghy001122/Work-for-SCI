@@ -1,0 +1,10 @@
+seed,method,state,path,instance_source
+2026,b,available,provenance/frozen_baselines/seed-2026/b.npz,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/B/b_oof.npz
+2026,bg,available,provenance/frozen_baselines/seed-2026/bg.npz,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/BG/bg_oof.npz
+2026,b200plus50,available,provenance/frozen_baselines/seed-2026/b200plus50.npz,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-b200plus50-20261207/stripe/seed-2026/B200plus50/b200plus50_oof.npz
+2027,b,available,provenance/frozen_baselines/seed-2027/b.npz,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-oof-seed2027-20261202/stripe/seed-2027/B/b_oof.npz
+2027,bg,available,provenance/frozen_baselines/seed-2027/bg.npz,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-oof-seed2027-20261202/stripe/seed-2027/BG/bg_oof.npz
+2027,b200plus50,same_seed_missing,,
+2028,b,available,provenance/frozen_baselines/seed-2028/b.npz,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-oof-seed2028-20261202/stripe/seed-2028/B/b_oof.npz
+2028,bg,available,provenance/frozen_baselines/seed-2028/bg.npz,/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-oof-seed2028-20261202/stripe/seed-2028/BG/bg_oof.npz
+2028,b200plus50,same_seed_missing,,
