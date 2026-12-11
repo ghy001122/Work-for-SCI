@@ -1,0 +1,29 @@
+{
+  "event_id": "f86e4575-f300-4bb8-b6db-b9ac3db37aef",
+  "unblind_events": 1,
+  "grade": "A",
+  "primary_prediction_seals": 10,
+  "role_point_files": 20,
+  "registered_species": 305,
+  "registered_specimens": 394,
+  "registered_observations": 736,
+  "complete_prediction_species": 303,
+  "complete_prediction_specimens": 392,
+  "complete_prediction_observations": 734,
+  "deployment_failure_specimens": [
+    "R250003",
+    "R250132"
+  ],
+  "deployment_failure_roles": [
+    "B",
+    "locked_neural",
+    "locked_simple",
+    "no_action_same_c_g",
+    "no_query_same_capacity"
+  ],
+  "status": "scored",
+  "scored_utc": "2026-12-11T03:33:03.724544+00:00",
+  "unscorable_target_ids": [],
+  "scorable_targets": 736,
+  "metric_ledger_rows": 21820
+}

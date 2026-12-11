@@ -1,0 +1,39 @@
+{
+  "grade": "A",
+  "total": 160,
+  "assessable": 160,
+  "hard_anomalies": 0,
+  "good": 160,
+  "quantitative": {
+    "r": {
+      "n": 160,
+      "P10": 0.9999999999999998,
+      "median": 1.0,
+      "P90": 1.0
+    },
+    "e": {
+      "n": 160,
+      "P10": 0.0,
+      "median": 0.0,
+      "P90": 0.0
+    },
+    "J": {
+      "n": 160,
+      "P10": 1.0,
+      "median": 1.0,
+      "P90": 1.0
+    },
+    "d": {
+      "n": 160,
+      "P10": 0.9999999999999999,
+      "median": 1.0,
+      "P90": 1.0
+    }
+  },
+  "started_utc": "2026-12-10T15:44:13.120478+00:00",
+  "completed_utc": "2026-12-10T15:44:14.518728+00:00",
+  "protocol_sha256": "db7bf2f40908316b46da0912a3a545ea113d72860b7e16aa5a65cd948662004d",
+  "audit_sha256": "3e8987ffc3920e46e084a356d7d46803056fae6241516d8f3321fe8b97455e9e",
+  "external_ir_read_at_audit": false,
+  "external_raman_read": false
+}
