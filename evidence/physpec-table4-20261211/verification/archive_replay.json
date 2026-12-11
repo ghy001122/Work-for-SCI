@@ -1,0 +1,42 @@
+{
+  "file": "PhySpec-Bridge_Table4_external_final_20261211.zip",
+  "bytes": 136383257,
+  "sha256": "96ec16696dc7793f199363e72a6cde46aaccd78f0d75d8d406f1cf4d36a3d397",
+  "manifest_members": 1732,
+  "clean_extraction_verified": true,
+  "historical_ir": {
+    "grade": "A",
+    "paired": 160,
+    "identical_native_numeric_pairs": 160,
+    "max_abs_replay_difference": 4.440892098500626e-16,
+    "assessable": 160,
+    "good": 160,
+    "hard_anomalies": 0
+  },
+  "table4": {
+    "event_id": "f86e4575-f300-4bb8-b6db-b9ac3db37aef",
+    "unblind_events": 1,
+    "frozen_scoring_sources": 8,
+    "raw_members": 736,
+    "scorable_targets": 736,
+    "quarantine_regrids": 736,
+    "verified_prediction_files": 20,
+    "observation_role_point_readouts": 21820,
+    "observation_max_absolute_difference": 2.842170943040401e-14,
+    "tables": {
+      "Table4A": {
+        "rows": 240,
+        "max_absolute_difference": 2.1316282072803006e-14
+      },
+      "Table4A_paired": {
+        "rows": 16,
+        "max_absolute_difference": 2.7755575615628914e-17
+      },
+      "Table4B": {
+        "rows": 120,
+        "max_absolute_difference": 2.220446049250313e-16
+      }
+    },
+    "verified": true
+  }
+}

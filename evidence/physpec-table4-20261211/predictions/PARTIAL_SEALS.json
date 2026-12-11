@@ -1,0 +1,155 @@
+{
+  "utc": "2026-12-10T15:54:05.168438+00:00",
+  "protocol_sha256": "db7bf2f40908316b46da0912a3a545ea113d72860b7e16aa5a65cd948662004d",
+  "historical_audit_sha256": "3e8987ffc3920e46e084a356d7d46803056fae6241516d8f3321fe8b97455e9e",
+  "ir_input_sha256": {
+    "ir_grid_all.npz": "836068da26484e5c80076c212fef51691e60ec956e2d1420fef78fc5d748cbc5",
+    "ir_with_native_params.npz": "592304c743f27ac5d2c1a6416f7718bebdf613f8720267723d6f30f7f0e74bc7"
+  },
+  "observations_sha256": "9df3b2de82f6aaf1498531a3dd49845c961fa64a0f863dc000b2397cfd15dafb",
+  "roles": [
+    "locked_neural",
+    "locked_simple",
+    "B",
+    "B_G",
+    "no_action_same_c_g",
+    "no_query_same_capacity",
+    "PLS2",
+    "1D-CNN-Bridge",
+    "1D-VAE",
+    "1D-ResUNet"
+  ],
+  "points": [
+    "fp130",
+    "fp100"
+  ],
+  "files": {
+    "locked_neural/fp130.npz": {
+      "sha256": "18dc43a4b59d61e5b63a2affbff7f104bf6a7e44c9d6a9dc75a6d43f354a70c5",
+      "specimens": 392,
+      "species": 303
+    },
+    "locked_neural/fp100.npz": {
+      "sha256": "a6c24d905e98d882733dfb70825a954377324b90b8eacca1d8dc055706568e30",
+      "specimens": 392,
+      "species": 303
+    },
+    "locked_simple/fp130.npz": {
+      "sha256": "08848ae64bb813dc9e60d94e7736be3c2ab18d6e098af25ec969599f35ea8eb9",
+      "specimens": 392,
+      "species": 303
+    },
+    "locked_simple/fp100.npz": {
+      "sha256": "cda2ded1be7d6398644a03b2332abe239b75de054c40356644804e4a500484ac",
+      "specimens": 392,
+      "species": 303
+    },
+    "B/fp130.npz": {
+      "sha256": "3fb621a95784d35cff9edfc2e784416ac6e2eea554ac7eff83f5cc5e449d5748",
+      "specimens": 392,
+      "species": 303
+    },
+    "B/fp100.npz": {
+      "sha256": "3fb621a95784d35cff9edfc2e784416ac6e2eea554ac7eff83f5cc5e449d5748",
+      "specimens": 392,
+      "species": 303
+    },
+    "B_G/fp130.npz": {
+      "sha256": "e547d9e52b641a49cb898658c4f092fac7b8d958112f78ec1d3e30ff1d6e5764",
+      "specimens": 394,
+      "species": 305
+    },
+    "B_G/fp100.npz": {
+      "sha256": "e547d9e52b641a49cb898658c4f092fac7b8d958112f78ec1d3e30ff1d6e5764",
+      "specimens": 394,
+      "species": 305
+    },
+    "no_action_same_c_g/fp130.npz": {
+      "sha256": "ad6432c4dce36e8a9c56eecb3f41fd30d3974ecc2e8e358d26ccc7a3d01a421b",
+      "specimens": 392,
+      "species": 303
+    },
+    "no_action_same_c_g/fp100.npz": {
+      "sha256": "a02452ae460991e2ef359f53b47401a2893ea1aa8404c3f4858a8bf63a8789a4",
+      "specimens": 392,
+      "species": 303
+    },
+    "no_query_same_capacity/fp130.npz": {
+      "sha256": "2a158cff9914db4ec2766d12b1edc355e2b0dbd5c69ac33d0d289dd817809ffb",
+      "specimens": 392,
+      "species": 303
+    },
+    "no_query_same_capacity/fp100.npz": {
+      "sha256": "15e39fbcfba75cdfdcac32ee95fbf5cd40fadbaab1dfdef885c2f96430eb41a6",
+      "specimens": 392,
+      "species": 303
+    },
+    "PLS2/fp130.npz": {
+      "sha256": "cdf6009a7f9c42d3a93903166fb735adef6786a248ef2c156ff3f76e4eb0e4b1",
+      "specimens": 394,
+      "species": 305
+    },
+    "PLS2/fp100.npz": {
+      "sha256": "cdf6009a7f9c42d3a93903166fb735adef6786a248ef2c156ff3f76e4eb0e4b1",
+      "specimens": 394,
+      "species": 305
+    },
+    "1D-CNN-Bridge/fp130.npz": {
+      "sha256": "8fc7c7fdfa86838f6b557271dbaaf2656aba1c16d9a8623106b357c50b161839",
+      "specimens": 394,
+      "species": 305
+    },
+    "1D-CNN-Bridge/fp100.npz": {
+      "sha256": "8fc7c7fdfa86838f6b557271dbaaf2656aba1c16d9a8623106b357c50b161839",
+      "specimens": 394,
+      "species": 305
+    },
+    "1D-VAE/fp130.npz": {
+      "sha256": "1183f91150caf8f1e58b6c26bc39920dfe6b3a3d4e703451ff52ee5f3d23eac2",
+      "specimens": 394,
+      "species": 305
+    },
+    "1D-VAE/fp100.npz": {
+      "sha256": "1183f91150caf8f1e58b6c26bc39920dfe6b3a3d4e703451ff52ee5f3d23eac2",
+      "specimens": 394,
+      "species": 305
+    },
+    "1D-ResUNet/fp130.npz": {
+      "sha256": "eb596e3ad32aa9ccf395ad11a14deceb3877e04d4d8ddc44495e59cdb6981d42",
+      "specimens": 394,
+      "species": 305
+    },
+    "1D-ResUNet/fp100.npz": {
+      "sha256": "e59e0cc68fa570bcbf6f82d7053b4b1c1f8f332f0d1bb0f8d91cf950ef010c82",
+      "specimens": 394,
+      "species": 305
+    }
+  },
+  "registered_specimens": 394,
+  "all_ten_roles_specimens": 392,
+  "all_ten_roles_species": 303,
+  "complete_panel": false,
+  "omitted_native_ids": [
+    "R250003",
+    "R250132"
+  ],
+  "registered_observations": 736,
+  "readouts": {
+    "532": [
+      "pred"
+    ],
+    "780": [
+      "pred",
+      "corrected_780"
+    ],
+    "785": [
+      "pred",
+      "corrected_785"
+    ]
+  },
+  "requires_explicit_unblind_confirmation": true,
+  "target_values_accessed": false,
+  "unblind_events": 0,
+  "full_checkpoint_seed": 2026,
+  "grade": "A"
+}

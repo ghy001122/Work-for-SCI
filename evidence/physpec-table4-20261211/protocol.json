@@ -1,0 +1,244 @@
+{
+  "title": "PhySpec-Bridge 外部验证 Table 4A / 4B 揭盲前协议修订及固定名册",
+  "prior_registration": "physpec-final-11-external-preblind-20261210",
+  "frozen_model_run": "physpec-final-11",
+  "execution_locked_utc": "2026-12-10T15:42:02.847444+00:00",
+  "execution_locked_Asia_Shanghai": "2026-12-10T23:42:02.847444+08:00",
+  "prior_to_historical_spectrum_reads": true,
+  "amendment_scope": {
+    "A": "冻结输入表征经验可比的同档案未见物种主验证",
+    "B": "跨 IR 处理态及跨激发条件的描述性应力验证",
+    "C": "历史数值审计支持停止外部评分"
+  },
+  "cohort_definition": {
+    "rule": "步骤一名册中 disposition=pending 且原因码集合恰为以下五项，保留同标本同波长核实、去重、未取向的 Raman 观测。历史/CRD 存疑及命名待核记录沿用已定排除。",
+    "exact_reason_codes": [
+      "ir_acquisition_mode_undocumented",
+      "ir_ordinate_quantity_or_units_undocumented",
+      "ir_original_axis_units_undocumented",
+      "no_documented_frozen_ir_mapping",
+      "raw_to_frozen_processed_ir_equivalence_undocumented"
+    ],
+    "excellent_only": "先筛观测 quality_level=excellent，随后重算波长层、物种并集、配对分母。",
+    "strata": {
+      "all": {
+        "union": {
+          "species": 305,
+          "specimens": 394,
+          "observations": 736
+        },
+        "532": {
+          "species": 295,
+          "specimens": 381,
+          "observations": 381
+        },
+        "780": {
+          "species": 202,
+          "specimens": 245,
+          "observations": 245
+        },
+        "785": {
+          "species": 92,
+          "specimens": 110,
+          "observations": 110
+        }
+      },
+      "excellent_only": {
+        "union": {
+          "species": 277,
+          "specimens": 355,
+          "observations": 600
+        },
+        "532": {
+          "species": 248,
+          "specimens": 317,
+          "observations": 317
+        },
+        "780": {
+          "species": 159,
+          "specimens": 193,
+          "observations": 193
+        },
+        "785": {
+          "species": 76,
+          "specimens": 90,
+          "observations": 90
+        }
+      }
+    },
+    "processing_counts": {
+      "processed": 733,
+      "raw": 3
+    }
+  },
+  "historical_IR_audit": {
+    "source": "data/pairs.csv 中 split=train 的 160 件，按名册 ir_path 对应原开发 Processed IR。多 IR 依据预定记录号和波段配对，歧义记未配，不按数值相似度挑选。",
+    "grid_cm1": {
+      "start": 374,
+      "stop_inclusive": 4000,
+      "step": 2,
+      "n": 1814
+    },
+    "preprocessing": "复用冻结连续有效段与掩码，各谱在自己的有效域 min-max，再取两者交集比较。",
+    "per_specimen": {
+      "r": "共同有效域的 Pearson r",
+      "e": "共同有效域的归一化 RMSE",
+      "J": "有效掩码交集格点数 / 并集格点数",
+      "d": "对两谱在同一连续共同有效段内的 x(ν+4)−x(ν−4) 作 Pearson 相关，4 的单位为 cm⁻¹。"
+    },
+    "assessable": "无歧义配对 AND n_common>=100 AND isfinite(r) AND isfinite(d)",
+    "hard_anomaly": "明确的横轴单位不兼容 OR 两份实测谱在冻结网格零共同有效点 OR (r<=-0.80 AND d<=-0.50)。去重至标本，缺单位字段本身不计异常。",
+    "good_pair": "assessable AND r>=0.95 AND e<=0.05 AND J>=0.90 AND d>=0.50",
+    "decision_order": [
+      "C if n_assessable<80 or n_hard>=32",
+      "A if n_good>=144 and n_hard==0",
+      "B otherwise"
+    ],
+    "deliverable": "逐件 160 行，含可评性、硬异常、逐件四指标及原因。按可定义数值报中位数、P10、P90 与分母。C 的停止裁定建立在真实审计结果上。"
+  },
+  "inference_and_release": {
+    "roles": [
+      "locked_neural",
+      "locked_simple",
+      "B",
+      "B_G",
+      "no_action_same_c_g",
+      "no_query_same_capacity",
+      "PLS2",
+      "1D-CNN-Bridge",
+      "1D-VAE",
+      "1D-ResUNet"
+    ],
+    "deployment_seed": 2026,
+    "deployment_fit_species": 88,
+    "decision": "A/B 从历史 IR 审计直接进入 IR-only 预测，C 以实测审计结案。",
+    "input": "独立 IR-only 入口，1814 点网格、ir_mask 及 B/B_G 原始源端的 src_params_raw。所有身份字段仅用于配对与隔离。",
+    "points": [
+      "fp130",
+      "fp100"
+    ],
+    "main_point": "fp130",
+    "B_B_G": "原冻结读出",
+    "readouts": {
+      "532": [
+        "direct"
+      ],
+      "780": [
+        "direct",
+        "corrected_780"
+      ],
+      "785": [
+        "direct",
+        "corrected_785"
+      ]
+    },
+    "correction": "复用 corrected()。a(k)=((10^7/lambda−k)/(10^7/514−k))^4，按指定 780 或 785 nm。s_corr=a*s*sum(s)/sum(a*s)，使用完整 625 点预测网格，零谱输出零。"
+  },
+  "table_4A": {
+    "scopes": [
+      "532",
+      "780",
+      "785",
+      "species union",
+      "excellent-only sensitivity, observation-level"
+    ],
+    "endpoints": [
+      "macro_peak_F1",
+      "RMSE",
+      "false_peaks_per_spectrum",
+      "recall",
+      "Pearson_r",
+      "SAM_rad",
+      "SI_width_JS",
+      "mean_width_truth_cm-1",
+      "mean_width_prediction_cm-1",
+      "actual_evaluable_denominators"
+    ],
+    "aggregation": "同种同波长沿用冻结峰计数与零分母规则；种内各可用波长等权，物种等权。按实际可评分的观测、标本、种及指标分母报告。",
+    "shape": "共同有效域上的 Pearson r 与 SAM（弧度）。沿用冻结形态侧表的 SI 检峰、半突出度峰宽、按谱平均与以 2 为底的平方 Jensen–Shannon 距离。分箱参照内部开发记录；所有角色用同一参照。",
+    "primary": {
+      "candidate": "S4_B10",
+      "references": [
+        "B",
+        "B_G"
+      ],
+      "point": "fp130/original for B and B_G",
+      "endpoint": "macro_peak_F1",
+      "cohort": "all, species union",
+      "readout": "direct",
+      "difference": "candidate minus reference",
+      "A": "每项双侧 97.5% 物种成组配对 bootstrap 区间；两项下限均>0 才表述同时优于两基线。",
+      "B": "描述性双侧 95% 物种成组配对区间。"
+    },
+    "secondary": {
+      "cohort": "all, species union",
+      "point": "fp130，B/B_G 使用原读出",
+      "readout": "direct",
+      "ci": "描述性双侧 95% 物种配对区间",
+      "pairs": [
+        {
+          "candidate": "S4_B10",
+          "references": [
+            "B",
+            "B_G"
+          ],
+          "metrics": [
+            "RMSE"
+          ]
+        },
+        {
+          "candidate": "PhyPeak-Net_S4_B10_full",
+          "references": [
+            "S4_B10",
+            "no_action_same_c_g"
+          ],
+          "metrics": [
+            "macro_peak_F1",
+            "RMSE"
+          ]
+        },
+        {
+          "candidate": "S4_B10",
+          "references": [
+            "PLS2",
+            "1D-CNN-Bridge",
+            "1D-VAE",
+            "1D-ResUNet"
+          ],
+          "metrics": [
+            "macro_peak_F1",
+            "RMSE"
+          ]
+        }
+      ]
+    },
+    "resampling": {
+      "cluster": "mineral species",
+      "unit": "paired within-species contrast, all associated records and wavelengths kept together",
+      "bootstrap_replicates": 10000,
+      "rng_seed": 2026,
+      "interval": "percentile"
+    },
+    "top1_and_hard341": "缺独立检索库或对应历史困难峰定义，填 NA。"
+  },
+  "table_4B": {
+    "wavelengths_separately": [
+      780,
+      785
+    ],
+    "difference": "Placzek corrected minus direct, paired on the same measured observation",
+    "main_endpoint": "冻结相对峰高误差：只取两臂与真值共同匹配的同一批真峰，至少两峰，对局部突出度的成对对数比误差取中位绝对值，epsilon=1e-6。",
+    "additional_endpoints": [
+      "RMSE",
+      "macro_peak_F1"
+    ],
+    "denominators": "逐波长明示有效观测、标本和种数，配对差沿用冻结物种配对口径，保留正、零和负结果。"
+  },
+  "roster_sha256": {
+    "historical_ir_roster.csv": "a2a9cf65d00ed442813f9c789073b09be9cffcbee7969a6128a14bd07fba3058",
+    "external_ir_roster.csv": "ff80148becf8c733011b7961e00937866fa97578e1cb32ae5e559c1eace39948",
+    "external_observations_metadata.csv": "9df3b2de82f6aaf1498531a3dd49845c961fa64a0f863dc000b2397cfd15dafb"
+  },
+  "original_protocol_sha256": "db7bf2f40908316b46da0912a3a545ea113d72860b7e16aa5a65cd948662004d",
+  "scope": "Public extract of the registered scientific rules. The event records the hash of the original protocol."
+}

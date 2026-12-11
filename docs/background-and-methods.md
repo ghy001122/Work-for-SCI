@@ -42,7 +42,7 @@ flowchart LR
 | Raw / Schur | 理论投影教师的两种处理方式，各配三组投影秩和方向范数匹配的伪教师。 |
 | 困难 341 峰 | 历史开发诊断中，扩展供体提议后仍无邻近候选的固定真峰集合。 |
 
-S0 在某个训练外折检索时可取得另一物种的 Raman 谱，因此它使用的是训练库检索信息。全量部署方案、外折发布谱、神经代表和简单代表分别记录用途，后续独立泛化需要新物种数据。[任务协议](study-protocol.md) · [本轮结果](../reports/specbridge-v2.md)
+S0 在某个训练外折检索时可取得另一物种的 Raman 谱，因此它使用的是训练库检索信息。全量部署方案、外折发布谱、神经代表和简单代表分别记录用途，后续的新物种验证见文末的 Table 4。[任务协议](study-protocol.md) · [本轮结果](../reports/specbridge-v2.md)
 
 ## PhySpec-Bridge 接续阶段
 
@@ -72,3 +72,9 @@ flowchart LR
 | Adjust / Revive / Insert | 调整可分离已发布峰、增强有源弱峰、从候选中心注入新峰。 |
 
 本轮未更改旧移位模块，动作中心固定。真实 B 背景、谐波窗、K 上限和插峰线型分别有配对回放或等步数消融。[PhySpec-Bridge 结果](../reports/physpec-bridge.md) · [执行规格](physpec-bridge/README.md)
+
+## 从开发代表到外部验证
+
+Table 4 的 `locked_simple` 对应 S4_B10。在训练库内按 IR 检索并残差重排选出单供体，以冻结增益和幅度标定其 Raman 谱，再与 B 按 90%／10% 融合。`locked_neural` 对应 PhyPeak-Net_S4_B10_full。配对的 `no_action_same_c_g` 继承同一供体和标定参数，用于隔离动作贡献。B 和 B_G 是本机复现基线，PLS2、1D-CNN-Bridge、1D-VAE、1D-ResUNet 是四个经典对照。
+
+外部队列先比较直接迁移。780、785 nm 两层另将 514 nm 预测按 Stokes 四次方因子加权，在完整波数网格恢复原面积，比较同一实测观测上共同真峰的相对高度。此校正没有外部拟合参数。分层检验把激发条件对相对峰高的影响与直接预测的峰检出问题分开。[Table 4 报告](../reports/table4-external.md) · [协议](study-protocol.md)

@@ -1,0 +1,9 @@
+{
+  "grade": "A",
+  "paired": 160,
+  "identical_native_numeric_pairs": 160,
+  "max_abs_replay_difference": 4.440892098500626e-16,
+  "assessable": 160,
+  "good": 160,
+  "hard_anomalies": 0
+}

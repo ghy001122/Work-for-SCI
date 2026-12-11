@@ -1,0 +1,7 @@
+﻿endpoint,unavailable_reason,entries,distinct_observations,distinct_specimens,distinct_species
+all_prediction_endpoints,frozen_B_source_parameters_unavailable,20,2,2,2
+hard341,no_external_hard341_definition,1,0,0,0
+height_error,fewer_than_two_jointly_matched_truth_peaks,6729,355,353,274
+recall_per_observation,no_official_truth_peak,40,1,1,1
+si_pred_width,no_prediction_SI_peak,505,115,61,56
+top1,no_independent_Raman_retrieval_library,1,0,0,0

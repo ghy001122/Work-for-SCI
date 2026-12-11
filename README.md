@@ -4,20 +4,34 @@
 
 本研究以同标本的实测红外光谱（IR）为条件，预测规定采集条件下的相对 Raman 谱。目标是在训练未见的矿物种上，同时降低整谱 RMSE、提高峰匹配 F1，并量化找回真峰所需付出的假峰代价。推理使用 IR、观测掩码和波数坐标，供体方法同时访问当前训练库。物种名和标本身份用于配对、隔离与统计。
 
-**截至 2026-12-09，PhySpec-Bridge 的双底图开发、经典网络对照、三种子复核、机制消融、88 种部署拟合和独立数值复算均已完成。神经代表相对冻结 B、B_G 的峰 F1 增益得到支持，RMSE 的两项确认区间仍跨零。同供体强简单代表的 RMSE 和 F1 均优于神经代表。预定双指标目标尚未达到。** 外部两层队列均有 0 个合格新种，揭盲次数为 0。
+## 2026-12-11　外部验证完成
+
+**冻结的 S4_B10 在同一 RRUFF 档案的未见矿物种上取得更高的峰 F1。** 在主工作点 `fp130` 上，宏峰 F1 为 **0.10935**。相对本机复现的 SpectroGen B、B_G 分别提高 **0.05248** 和 **0.06856**，两项预登记的 97.5% 物种配对区间下限均大于零。两项比较都覆盖 303 种、392 件、734 条未取向 Raman 观测。[Table 4 外部结果](reports/table4-external.md) · [配对源表](evidence/physpec-table4-20261211/tables/Table4A_paired.csv)
+
+S4_B10 从训练库检索一条供体谱，经重排与幅度标定后与 10% 的冻结 B 预测融合。与 B 相比，召回从 3.93% 升至 8.72%，每谱假峰也由 0.794 个增至 1.497 个，超过开发标定目标 1.30。整谱 RMSE 比 B 高 0.00223。神经编辑相对 S4_B10 的外部峰 F1 增量为零。780 和 785 nm 下，Placzek 校正均未显示明确的相对峰高改善。[分层结果](evidence/physpec-table4-20261211/tables/Table4A.csv) · [波长校正](evidence/physpec-table4-20261211/tables/Table4B.csv)
+
+![S4_B10 在两个基线对比中的峰 F1 差和两个激发波长下的相对峰高误差差值](evidence/physpec-table4-20261211/paired_effects.png)
+
+图左为 S4_B10 减基线，正值表示峰 F1 提升。图右为校正减直接，负值表示峰高误差下降。两个波长分别只有 24 件和 15 件满足至少两个共同匹配真峰的条件。完整分母、两例部署失败及不可评分项可在证据页追溯。[外部验证证据与 CPU 复算](evidence/physpec-table4-20261211/README.md)
+
+## 阅读与复算
 
 | 阅读目的 | 入口 |
 |---|---|
-| 先了解本轮成果及其适用范围 | [PhySpec-Bridge 结果报告](reports/physpec-bridge.md) |
-| 看清研究怎样从基线演进到当前方法 | [研究进程](docs/progress.md) · [背景与方法名称](docs/background-and-methods.md) |
-| 理解物种隔离、11/11 标定、预算和统计检验 | [任务与评估协议](docs/study-protocol.md) |
-| 核对本轮获准规格和执行修订 | [PhySpec-Bridge 任务规格](docs/physpec-bridge/README.md) · [实际配置](configs/physpec_bridge_final.yaml) |
-| 查全部实际工作点及物种配对区间 | [113 个工作点](evidence/physpec-bridge-20261209/tables/workpoints.csv) · [164 项配对比较](evidence/physpec-bridge-20261209/tables/paired_contrasts.csv) |
-| 读取逐标本谱、逐峰得失、图源和复算命令 | [本轮公开证据](evidence/physpec-bridge-20261209/README.md) |
-| 追溯先前结果 | [SpectroGen v3.2](reports/spectrogen-v32.md) · [Sprint 1](reports/specbridgex-sprint1.md) · [SpecBridge-V2](reports/specbridge-v2.md) |
-| 核查数据来源、历史接触和研究规则 | [数据与证据](docs/data-and-evidence.md) · [研究规则](docs/research-rules.md) |
+| 核实 Table 4 的独立检验和分母 | [研究结论](reports/table4-external.md) · [登记协议摘录](evidence/physpec-table4-20261211/protocol.json) · [逐物种配对值](evidence/physpec-table4-20261211/external/paired_species.csv) |
+| 理解队列、供体与模型选择 | [研究进程](docs/progress.md) · [背景与方法](docs/background-and-methods.md) · [开发阶段报告](reports/physpec-bridge.md) |
+| 查明数据、采集条件、分折和评价规则 | [数据与证据](docs/data-and-evidence.md) · [评估协议](docs/study-protocol.md) · [研究规则](docs/research-rules.md) |
+| 复核开发期的 113 个工作点和 164 项配对 | [开发快照](evidence/physpec-bridge-20261209/README.md) · [任务规格](docs/physpec-bridge/README.md) · [开发配置](configs/physpec_bridge_final.yaml) |
+| 追溯早期基线与实验 | [SpectroGen v3.2](reports/spectrogen-v32.md) · [Sprint 1](reports/specbridgex-sprint1.md) · [SpecBridge-V2](reports/specbridge-v2.md) |
 
-## 本轮取得了什么
+在仓库根目录使用 Python 3.12 运行以下命令。从公开的 21,820 条逐观测读出即可在 CPU 上复算三张表共 376 行。若有对应 RRUFF 档案，也可从原始成员重新检峰和评分。已用两条路径核对结果。[评分记录复算](evidence/physpec-table4-20261211/verification/observation_ledger.json) · [原始成员复算](evidence/physpec-table4-20261211/verification/original_members.json)
+
+```bash
+python -m pip install -r requirements-replay.txt
+python -B tools/replay_table4.py --out replayed_table4
+```
+
+## 2026-12-09　开发阶段与代表选择
 
 PhySpec-Bridge 在可重绘的供体底图上生成 Adjust、Revive、Insert 三类局部动作，学习每个动作的预期真峰、假峰和整谱误差变化。在适配侧冻结工作点后，最多选择三个相容动作，并对同一条最终发布谱评分。完整模型分别使用 S0′ 与 S4 供体，配有同容量无查询、同幅度无动作、原幅度无动作、先验、线性与经典 1D 网络对照。[方法与归因](reports/physpec-bridge.md)
 
@@ -43,7 +57,7 @@ B、B_G 沿用冻结的原发布谱。两位代表独立执行预算标定。神
 
 图中差值均为神经代表减参照。B、B_G 使用主检验的 98.75% 区间，其他对照使用描述性 95% 区间，机制显著性另按四项 Holm 检验。打开峰动作后，相对同供体、同 c/g 的无动作底图，实际 FP/谱下降 .085480，峰 F1 同时下降 .029732，后者的 Holm p=.011999。当前证据暴露出真峰被误删的问题，尚未确认动作模块在强底图上的净收益。[逐峰得失与机制结果](reports/physpec-bridge.md)
 
-## 复算本轮公开结果
+### 复算开发阶段结果
 
 在仓库根目录安装 CPU 评分依赖后运行。命令以隔离 Python 进程读取仓库中的 625 点发布谱、固定名册和冻结基线，核对 113 个方法、种子与工作点组合、432 个标定方向、164 项配对比较，以及四个主区间和四项机制 Holm。
 
@@ -52,10 +66,8 @@ python -m pip install -r requirements-replay.txt
 python tools/replay_physpec.py --out replayed_physpec
 ```
 
-公开快照同时保留完整工作点表、逐物种结果、真实 FP 代价、两类 FROC 源表、物理侧表、图源和代码。事件重渲染、K 上限及线型诊断的完整谱数组随本轮完整评审包归档，其公开范围见证据说明。[公开复算与产物范围](evidence/physpec-bridge-20261209/README.md)
+开发快照同时保留完整工作点表、逐物种结果、真实 FP 代价、两类 FROC 源表、物理侧表、图源和代码。事件重渲染、K 上限及线型诊断的完整谱数组随本轮完整评审包归档，其公开范围见证据说明。[公开复算与产物范围](evidence/physpec-bridge-20261209/README.md)
 
-## 研究进程与结论范围
+## 从开发到外部验证
 
-研究已经完成同标本配对和冻结基线，随后依次检验输运与新生、Sprint 1 四旗舰、V2 的编辑与字典新生、PhySpec-Bridge 的局部动作。持续保留的结果包括峰 F1 相对冻结基线的增益，以及简单检索融合具有竞争力这一对照事实。各阶段的阴性结果、协议变化和待验证问题可从进程页追溯。[研究进程](docs/progress.md)
-
-当前三种子统计描述这组开发物种上的稳定性。四折训练物种相互重叠，全量 88 种的代表和部署配置属于开发后锁定。本轮登记的部署配方为神经代表，强简单代表同时保存。两层外部队列的身份和采集条件仍未达到准入要求，新种效果等待冻结预测后的一次性盲测。[数据与独立确认边界](docs/data-and-evidence.md)
+开发队列上的三种子结果描述同一组 88 个物种的稳定性。外部验证使用种子 2026 的全量已拟合部署，预先指定简单代表和主比较，预测封存后只揭盲一次。模型从训练档案检索供体，推理时新增输入限于外部标本 IR 及其支持信息。当前证据支持同档案新种的峰检出改善，整谱、假峰和物理校正结果各按实测值报告。[阶段演进与主张边界](docs/progress.md)

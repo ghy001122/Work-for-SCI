@@ -7,3 +7,7 @@ __pycache__/
 replayed_confirmation.csv
 replay-mpl/
 replayed_physpec/
+
+replayed_table4/
+replayed_table4_raw/
+/paired_effects.png

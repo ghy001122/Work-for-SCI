@@ -4,7 +4,25 @@
 
 科学数据源为 Zhu 与 Tadesse 的 SpectroGen 补充数据 S1–S4。S1、S2 为 Raman 与 IR 数值谱，S3、S4 为文件名。两份清单各有 319 项，逐行比较只有 105 行的 RRUFFID 相同，本项目据标本号重建配对。复核得到 224 件合格同标本双模态观测，覆盖 126 个归档矿物种。配对能确认到标本，仪器照射位置缺少跨模态对应标签。原始 IR 纵轴物理单位不能从文件名普遍确定，预处理保留源信号约定。 [SpectroGen 论文及补充材料入口](https://doi.org/10.1016/j.matt.2025.102434) · [RRUFF 项目](https://www.rruff.net/about/)
 
-历史 19 个测试种已有揭盲记录。2026-12-09的V2复核中，19件／18个归档种完成备选元数据预筛，严格独立准入为0，别名、近结构及供体/教师/调参接触史仍缺完整证明。新队列Raman保持封存。[研究进程](progress.md) · [本轮队列回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json)
+历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
+
+## Table 4 新种队列与证据
+
+12 月 10 日按 RRUFF 批量档案重新登记 IR 830 件、候选 Raman 2,937 条。身份判定保留原始标本号和采集后缀。同件、同波长、同方向的重复先取 Processed，再按有证据的名义覆盖和稳定文件名裁定。去重保留 1,476 条。已知历史接触、缺目标波长的同标本记录及接触或命名待核者均未入组。
+
+| 标本筛选 | 件数 | 依据 |
+|---|---:|---|
+| 已有历史标本或规范物种接触 | 343 | 原 224 件／126 种、训练与供体、历史模型及选模接触记录 |
+| 缺登记波长的同标本 Raman | 49 | 同矿物种的其他标本无法补配 |
+| 除 IR 证据外仍有接触、CRD 或命名疑点 | 44 | 按标本 ID 取疑点并集，多种原因可重叠 |
+| 仅有五项 IR 证据缺失 | 394 | 按修订后的历史 IR 审计判定能否启用 |
+| 合计 | 830 | [逐件筛选依据](../evidence/physpec-table4-20261211/screening.csv) |
+
+外部 IR 和原开发 IR 的谱头都缺少若干采集模式及单位字段。先以 160 对历史训练 IR 定量检验冻结输入表示，达到 A 档后，外部队列按锁定名册进入预测。历史配对的原生数值一致，物理单位与模式的证明范围仍取决于来源文档。这次验证使用单一档案中的未见矿种，采集条件和波长同时变化。[预登记的 A/B/C 判据](study-protocol.md) · [历史 IR 逐件结果](../evidence/physpec-table4-20261211/historical_ir_audit.csv)
+
+- **注册**　305 种／394 件／736 条未取向观测。按质量分为 excellent 600 条、fair 136 条，按处理状态有 733 条 Processed。激发波长为 532、780 和 785 nm。[IR 名册](../evidence/physpec-table4-20261211/external_ir_roster.csv) · [观测名册](../evidence/physpec-table4-20261211/external_observations_metadata.csv)
+- **预测**　B 及其四个依赖角色覆盖 392 件，B_G 和四个经典对照覆盖 394 件。两件降序 IR 的两个源端特征无法取得，均登记为部署失败，保留在原注册分母。[逐件覆盖](../evidence/physpec-table4-20261211/prediction_coverage_392.csv) · [冻结读出](../evidence/physpec-table4-20261211/predictions/index.json)
+- **评分**　736 条真值均可作整谱评分。两项主要比较的交集为 303 种／392 件／734 条。每项结果均报告其可评分母。全量复算可在本地提供对应版本的 RRUFF 档案后从实测成员重建，公开快照可独立从评分记录重建三张结果表。[Table 4 证据与复算](../evidence/physpec-table4-20261211/README.md)
 
 ## 仓库里的证据
 
@@ -35,7 +53,7 @@ V2机器可读规则为[原配置](../configs/specbridge_v2_next.yaml)与[增量
 
 为控制公开快照体量，事件重渲染、K1/K2、Gaussian 和 rawU0 的诊断谱数组随完整评审包保管，公开其源表与原解压核验收据。完整训练权重、部署库和运行日志在维护者保存的本轮评审归档中。公开数值复算覆盖主谱、配对统计、合法标定、固定谱 FROC 和形状/SI。
 
-本轮审查 274 件外部候选元数据，Tier‑1、Tier‑2 合格新种均为 0。十角色全量部署已拟合，外部预测封存角色为 0，揭盲次数为 0。代表和部署配方属于开发后锁定，后续独立新种效果等待准入与一次性盲测。[最新名册](../evidence/physpec-bridge-20261209/result/external_registry.csv) · [盲态](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
+上述开发快照中的 274 件外部候选保留当时的筛选状态。完整外部实验的结果和解释见 12 月 11 日的 Table 4。[12 月 9 日名册](../evidence/physpec-bridge-20261209/result/external_registry.csv) · [Table 4 最终报告](../reports/table4-external.md)
 
 ## 来源与代码归属
 

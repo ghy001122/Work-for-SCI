@@ -12,4 +12,4 @@
 
 唯一科学修复只读取种子 2026、外折 0、S0′ 完整臂的训练侧三组记录，当前实际门控保留原版。该门控和代表锁定均有独立训练侧复核。[修复记录](../../evidence/physpec-bridge-20261209/result/scientific_repair.json) · [锁定复核](../../evidence/physpec-bridge-20261209/result/engineering/lock_replay/lock_comparison.json)
 
-外部队列按 Tier‑1/Tier‑2 的身份、模式、接触史和一次揭盲规则执行。当前两层合格新种均为 0，按注册条件继续封存，内部结果独立交付。[外部状态](../../evidence/physpec-bridge-20261209/result/external/registration_status.json)
+2026-12-09 的外部初筛按 Tier‑1/Tier‑2 登记，当时两层合格新种均为零。12 月 10 日锁定历史 IR 定量审计及 Table 4 主次比较，12 月 11 日按已签认的两例部署失败例外完成一次揭盲。[原初筛状态](../../evidence/physpec-bridge-20261209/result/external/registration_status.json) · [外部协议修订](../study-protocol.md) · [Table 4 结果](../../reports/table4-external.md)

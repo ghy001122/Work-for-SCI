@@ -1,0 +1,102 @@
+{
+  "locked_neural/fp130.npz": {
+    "direct_file_sha256": "501ebf73bb35f282058a6a101db618718db8d4236c2410c463d231975a0053f2",
+    "original_file_sha256": "18dc43a4b59d61e5b63a2affbff7f104bf6a7e44c9d6a9dc75a6d43f354a70c5",
+    "specimens": 392
+  },
+  "locked_neural/fp100.npz": {
+    "direct_file_sha256": "55f0e7579b01c222d14e92e8e8f18155b290273f5da842c986b20049ebaa3dba",
+    "original_file_sha256": "a6c24d905e98d882733dfb70825a954377324b90b8eacca1d8dc055706568e30",
+    "specimens": 392
+  },
+  "locked_simple/fp130.npz": {
+    "direct_file_sha256": "fdff8da9dde21866d8805643940e77dc61b6a25d66211e2581ee37a44da370dd",
+    "original_file_sha256": "08848ae64bb813dc9e60d94e7736be3c2ab18d6e098af25ec969599f35ea8eb9",
+    "specimens": 392
+  },
+  "locked_simple/fp100.npz": {
+    "direct_file_sha256": "b5f718505c9f894435adae73cf564c9dbc7ae4e4667ab0eb1730028b0a4b5608",
+    "original_file_sha256": "cda2ded1be7d6398644a03b2332abe239b75de054c40356644804e4a500484ac",
+    "specimens": 392
+  },
+  "B/fp130.npz": {
+    "direct_file_sha256": "cb2a739898a2ecad21b168594e745e3b46685a002d6f80afba164a85a7cadeb2",
+    "original_file_sha256": "3fb621a95784d35cff9edfc2e784416ac6e2eea554ac7eff83f5cc5e449d5748",
+    "specimens": 392
+  },
+  "B/fp100.npz": {
+    "direct_file_sha256": "cb2a739898a2ecad21b168594e745e3b46685a002d6f80afba164a85a7cadeb2",
+    "original_file_sha256": "3fb621a95784d35cff9edfc2e784416ac6e2eea554ac7eff83f5cc5e449d5748",
+    "specimens": 392
+  },
+  "B_G/fp130.npz": {
+    "direct_file_sha256": "2c4fda60208419ba1d74823fdea163c3a8814358fe467ce002f14256b62786fb",
+    "original_file_sha256": "e547d9e52b641a49cb898658c4f092fac7b8d958112f78ec1d3e30ff1d6e5764",
+    "specimens": 394
+  },
+  "B_G/fp100.npz": {
+    "direct_file_sha256": "2c4fda60208419ba1d74823fdea163c3a8814358fe467ce002f14256b62786fb",
+    "original_file_sha256": "e547d9e52b641a49cb898658c4f092fac7b8d958112f78ec1d3e30ff1d6e5764",
+    "specimens": 394
+  },
+  "no_action_same_c_g/fp130.npz": {
+    "direct_file_sha256": "d72a66905b71ce0321a6aff93fa48143ce38b41b98a3c09bd3dc1deb00259a82",
+    "original_file_sha256": "ad6432c4dce36e8a9c56eecb3f41fd30d3974ecc2e8e358d26ccc7a3d01a421b",
+    "specimens": 392
+  },
+  "no_action_same_c_g/fp100.npz": {
+    "direct_file_sha256": "7a504e31668aa4cbee8aabcbd6daacfa686256d5346fba6ebbe76b255203df99",
+    "original_file_sha256": "a02452ae460991e2ef359f53b47401a2893ea1aa8404c3f4858a8bf63a8789a4",
+    "specimens": 392
+  },
+  "no_query_same_capacity/fp130.npz": {
+    "direct_file_sha256": "83a1bf654e41a1b2de2df7439491a7abd4a495653f56e85409fbb52d6b858b15",
+    "original_file_sha256": "2a158cff9914db4ec2766d12b1edc355e2b0dbd5c69ac33d0d289dd817809ffb",
+    "specimens": 392
+  },
+  "no_query_same_capacity/fp100.npz": {
+    "direct_file_sha256": "eb1feb41a27228704e8e2f68c2d6faa1d48f1d632fe1518e3dfd601b5578d16a",
+    "original_file_sha256": "15e39fbcfba75cdfdcac32ee95fbf5cd40fadbaab1dfdef885c2f96430eb41a6",
+    "specimens": 392
+  },
+  "PLS2/fp130.npz": {
+    "direct_file_sha256": "41b706fe03ab4d092806e54bed36660a30ae5e3cf68f36bbc7ac129561f02977",
+    "original_file_sha256": "cdf6009a7f9c42d3a93903166fb735adef6786a248ef2c156ff3f76e4eb0e4b1",
+    "specimens": 394
+  },
+  "PLS2/fp100.npz": {
+    "direct_file_sha256": "41b706fe03ab4d092806e54bed36660a30ae5e3cf68f36bbc7ac129561f02977",
+    "original_file_sha256": "cdf6009a7f9c42d3a93903166fb735adef6786a248ef2c156ff3f76e4eb0e4b1",
+    "specimens": 394
+  },
+  "1D-CNN-Bridge/fp130.npz": {
+    "direct_file_sha256": "8175031fe10cd70ae0b9c9cf991ae3d7837be64fadfafcdb9deb52c3ee36cf9e",
+    "original_file_sha256": "8fc7c7fdfa86838f6b557271dbaaf2656aba1c16d9a8623106b357c50b161839",
+    "specimens": 394
+  },
+  "1D-CNN-Bridge/fp100.npz": {
+    "direct_file_sha256": "8175031fe10cd70ae0b9c9cf991ae3d7837be64fadfafcdb9deb52c3ee36cf9e",
+    "original_file_sha256": "8fc7c7fdfa86838f6b557271dbaaf2656aba1c16d9a8623106b357c50b161839",
+    "specimens": 394
+  },
+  "1D-VAE/fp130.npz": {
+    "direct_file_sha256": "2574bdde713910da38cf2f5652569bb37bbacc890611efbc207b14e4caba4f7e",
+    "original_file_sha256": "1183f91150caf8f1e58b6c26bc39920dfe6b3a3d4e703451ff52ee5f3d23eac2",
+    "specimens": 394
+  },
+  "1D-VAE/fp100.npz": {
+    "direct_file_sha256": "2574bdde713910da38cf2f5652569bb37bbacc890611efbc207b14e4caba4f7e",
+    "original_file_sha256": "1183f91150caf8f1e58b6c26bc39920dfe6b3a3d4e703451ff52ee5f3d23eac2",
+    "specimens": 394
+  },
+  "1D-ResUNet/fp130.npz": {
+    "direct_file_sha256": "4de8e764094851f22bb09870083281e8682fe750b6fc2a0a1841138b7db8959e",
+    "original_file_sha256": "eb596e3ad32aa9ccf395ad11a14deceb3877e04d4d8ddc44495e59cdb6981d42",
+    "specimens": 394
+  },
+  "1D-ResUNet/fp100.npz": {
+    "direct_file_sha256": "9c543dafe4b8ddd213c114da1d18f12634dbeaa8c239d4a695afd705716608ea",
+    "original_file_sha256": "e59e0cc68fa570bcbf6f82d7053b4b1c1f8f332f0d1bb0f8d91cf950ef010c82",
+    "specimens": 394
+  }
+}

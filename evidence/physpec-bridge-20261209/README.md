@@ -48,4 +48,4 @@ python tools/replay_physpec.py --out replayed_physpec
 
 完整评审包由项目维护者保存，含训练日志、所需主权重、88 种部署库和 B/B_G 全量权重。公开快照的数值复算依赖已冻结发布谱。旧教师、CRD、补窗、风险和少配对沿用 V2 归档，相应来源见[冻结支线收据](result/final_side/frozen_branch_receipts.csv)与[上轮证据](../specbridge-v2-20261209/README.md)。
 
-数据来自 SpectroGen 补充材料及其 RRUFF 同标本谱源。主协议的来源、许可说明、采集条件及独立队列边界见数据页。十角色已经拟合，两层外部合格新种均为 0，外部预测封存角色为 0、揭盲为 0。88 种部署属于开发后锁定。[数据与代码来源](../../docs/data-and-evidence.md)
+数据来自 SpectroGen 补充材料及其 RRUFF 同标本谱源。该快照记录 2026-12-09 的开发状态，十角色已经拟合，外部队列当时尚未启封。2026-12-11 的一次性外部验证另有独立快照。[数据与代码来源](../../docs/data-and-evidence.md) · [Table 4 外部快照](../physpec-table4-20261211/README.md)

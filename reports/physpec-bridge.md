@@ -1,4 +1,6 @@
-# PhySpec-Bridge 结果与研究判断
+# PhySpec-Bridge 开发结果与研究判断
+
+后续的 2026-12-11 外部验证已经完成。简单代表是外部主验证候选。下文的三种子数据、神经代表主对比及外部初筛状态均对应 12 月 9 日的开发阶段。[Table 4 外部验证](table4-external.md)
 
 运行 `physpec-final-11`，2026-12-09 完成。单张 V100-PCIE-32GB 执行正式队列，CPU 并行执行候选诊断、对照、评分与元数据登记。本报告连接方法、实际结果和所需后续证据。精度原值及完整逐臂结果见评估报告。[完整评估](../evidence/physpec-bridge-20261209/result/RESULTS.md) · [获准规格](../docs/physpec-bridge/README.md)
 
@@ -70,11 +72,11 @@ PhyPeak-Net 从动作和峰族信息生成三项残差，具有 8643 个可训�
 
 V100 上 batch=1，预热 30 次、实测 200 次。神经代表端到端 p50/p95 为 53.75/59.00 ms，强简单代表为 12.51/12.90 ms。两者峰值已分配显存约 1596 MiB，包含冻结 B。B200+50 原权重找回后，第 0 折 40 件×625 点与归档的最大误差为 1.49×10⁻⁸，p50/p95 为 7.94/9.10 ms。[效率](../evidence/physpec-bridge-20261209/result/efficiency.csv) · [计时样本](../evidence/physpec-bridge-20261209/result/final_side/b250_timing_samples.csv)
 
-元数据登记 274 件，Tier‑1 和 Tier‑2 合格新种均为 0。十个部署角色已拟合，外部新种的预测封存角色为 0，揭盲次数为 0。两次官方入口 403 已记录。历史测试种已揭盲，三种子结果解释范围为当前开发物种。[登记名册](../evidence/physpec-bridge-20261209/result/external_registry.csv) · [盲态](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
+截至 12 月 9 日，元数据登记 274 件，Tier‑1 和 Tier‑2 合格新种均为 0。十个部署角色已拟合，外部新种的预测封存角色为 0，揭盲次数为 0。两次官方入口 403 已记录。历史测试种已揭盲，三种子结果解释范围为当前开发物种。[登记名册](../evidence/physpec-bridge-20261209/result/external_registry.csv) · [盲态](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
-## 当前所缺的证据
+## 开发阶段的证据边界
 
-后续需要在训练侧保护易被误删的真峰，证明动作或查询能优于同供体强简单方案，并取得来源、采集条件与历史接触可核验的新种。新实验和论文主张据这些差异另行审议。CRD、物理教师、五策略补窗、AURC 与 14–120 对少配对曲线沿用上轮冻结结果。[研究进程](../docs/progress.md) · [上轮 V2](specbridge-v2.md)
+本阶段保留了动作误删、困难峰归因与简单方案竞争力的证据。后续 Table 4 预先指定 S4_B10 为主验证候选，并将同供体同 c/g 无动作作为神经编辑的配对参照。CRD、物理教师、五策略补窗、AURC 与 14–120 对少配对曲线仍沿用原阶段数据。[研究进程](../docs/progress.md) · [上轮 V2](specbridge-v2.md)
 
 完整评审包解压后，两个评分入口核对 113 个发布点、432 个标定方向、四个主区间及四项 Holm，绝对容差 10⁻¹⁰，四旧锚点亦通过。七个早期 CPU 对照的峰形侧表由冻结谱重新导出。[归档解压收据](../evidence/physpec-bridge-20261209/result/replay/evaluation_zip_verification.json) · [修正记录](../evidence/physpec-bridge-20261209/result/engineering/shape_report_recovery.csv)
 

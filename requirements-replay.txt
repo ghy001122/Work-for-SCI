@@ -1,4 +1,4 @@
-# CPU replay of the V2 and PhySpec-Bridge frozen numerical evidence.
+# CPU replay of the V2, PhySpec-Bridge and Table 4 numerical evidence.
 # The published snapshot was checked with Python 3.12.4 and these versions.
 numpy==1.26.4
 pandas==2.2.2

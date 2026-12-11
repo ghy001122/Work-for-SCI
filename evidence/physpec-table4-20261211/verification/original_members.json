@@ -1,0 +1,26 @@
+{
+  "verified": true,
+  "event_id": "f86e4575-f300-4bb8-b6db-b9ac3db37aef",
+  "unblind_events": 1,
+  "input_mode": "original_members",
+  "registered_specimens": 394,
+  "original_members_scored": 736,
+  "observation_readouts": 21820,
+  "reconstructed_npz_hash_matches": 20,
+  "prediction_files": 20,
+  "observation_max_absolute_difference": 2.842170943040401e-14,
+  "tables": {
+    "Table4A": {
+      "rows": 240,
+      "max_absolute_difference": 2.1316282072803006e-14
+    },
+    "Table4A_paired": {
+      "rows": 16,
+      "max_absolute_difference": 2.7755575615628914e-17
+    },
+    "Table4B": {
+      "rows": 120,
+      "max_absolute_difference": 2.220446049250313e-16
+    }
+  }
+}
