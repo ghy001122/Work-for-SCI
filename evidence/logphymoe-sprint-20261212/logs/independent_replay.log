@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "checks": {
+    "Table 1 formal": 832,
+    "historical three seeds": 192,
+    "Table 1 historical means": 64,
+    "Table 2 paired": 1512,
+    "Table 3 stress": 330,
+    "Table 3 retrospective": 528,
+    "Table 4 physical": 20,
+    "Table 4 physical matching": 5,
+    "Table 4 peak outcomes": 60,
+    "Table 4 timings": 12,
+    "Table 4 isolated resource use": 28,
+    "six-cell diagnostic and whole-spectrum controls": 490
+  },
+  "numeric_comparisons": 4073,
+  "maximum_numeric_difference": 2.842170943040401e-14,
+  "spectra_internal_formal": 8320,
+  "internal_species": 88,
+  "retrieval_queries": 72,
+  "registered_external_observations": 736,
+  "primary_external_observations": 734,
+  "figures_with_svg_and_300dpi_png": 4,
+  "basis": "Published 625-point spectra versus masked measurements. Physical displacements and GPU cost checked against source observations."
+}
+{
+  "passed": true,
+  "checks": {
+    "Table 1 formal": 832,
+    "historical three seeds": 192,
+    "Table 1 historical means": 64,
+    "Table 2 paired": 1512,
+    "Table 3 stress": 330,
+    "Table 3 retrospective": 528,
+    "Table 4 physical": 20,
+    "Table 4 physical matching": 5,
+    "Table 4 peak outcomes": 60,
+    "Table 4 timings": 12,
+    "Table 4 isolated resource use": 28,
+    "six-cell diagnostic and whole-spectrum controls": 490
+  },
+  "numeric_comparisons": 4073,
+  "maximum_numeric_difference": 2.842170943040401e-14,
+  "spectra_internal_formal": 8320,
+  "internal_species": 88,
+  "retrieval_queries": 72,
+  "registered_external_observations": 736,
+  "primary_external_observations": 734,
+  "figures_with_svg_and_300dpi_png": 4,
+  "rebuilt_transport_maps": 20952,
+  "max_map_difference": 3.552713678800501e-15,
+  "basis": "Published spectra versus masked measurements. All physical maps were rebuilt from their registered donors. GPU costs were checked against the measurement logs."
+}

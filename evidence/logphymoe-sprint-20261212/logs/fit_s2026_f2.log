@@ -1,0 +1,8 @@
+/root/miniconda3/lib/python3.8/site-packages/torch/nn/modules/activation.py:1144: UserWarning: Converting mask without torch.bool dtype to bool; this will negatively affect performance. Prefer to use a boolean mask directly. (Triggered internally at ../aten/src/ATen/native/transformers/attention.cpp:150.)
+  return torch._native_multi_head_attention(
+fit_s2026_f2_selectA Transformer chosen 1 epochs 6 objective {'cut': 0.15, 'macro_f1': 0.12379698435848167, 'rmse': 0.13481910188089719, 'actual_fp': 0.9083333333333332, 'recall': 0.0930391594090245, 'Q': -9.21970172252451}
+fit_s2026_f2 Transformer chosen 1 epochs 1 objective None
+fit_s2026_f2_selectA MLP chosen 1 epochs 6 objective {'cut': 0.15, 'macro_f1': 0.12773340741255176, 'rmse': 0.134749499572949, 'actual_fp': 0.8765151515151515, 'recall': 0.09531188688494942, 'Q': -8.988079415846908}
+fit_s2026_f2 MLP chosen 1 epochs 1 objective None
+fit_s2026_f2_selectA Lite chosen 26 epochs 30 objective {'loss': 0.1299937506801461}
+fit_s2026_f2 Lite chosen 26 epochs 26 objective None

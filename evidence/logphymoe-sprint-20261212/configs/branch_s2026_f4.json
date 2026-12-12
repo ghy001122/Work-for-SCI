@@ -1,0 +1,8 @@
+{
+  "seed": 2026,
+  "fold": 4,
+  "pool": 5,
+  "kind": "both",
+  "scope": "all",
+  "selection": "four equal-size lawful training-side diagnoses"
+}

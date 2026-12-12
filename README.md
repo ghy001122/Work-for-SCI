@@ -4,6 +4,23 @@
 
 本研究以同标本的实测红外光谱（IR）为条件，预测规定采集条件下的相对 Raman 谱。目标是在训练未见的矿物种上，同时降低整谱 RMSE、提高峰匹配 F1，并量化找回真峰所需付出的假峰代价。推理使用 IR、观测掩码和波数坐标，供体方法同时访问当前训练库。物种名和标本身份用于配对、隔离与统计。
 
+## 2026-12-12　物理候选与 Transformer 四折完成
+
+完成查询 IR 条件化的 LogPhyMoE-Former、同输入 MLP、PhyLite，以及缺带、噪声与已揭盲外部回顾。内部 Seed 2026、88 种／160 件、fp130 上，Transformer 的宏峰 F1 为 **0.18426**，S4_B10 为 **0.18223**，训练侧预选确定性对照为 **0.20578**。Transformer 相对 S4_B10 净多命中 6 个真峰，Top-1 从 43.42% 升至 47.37%，RMSE 从 0.12437 升至 0.12464。三条工程晋级线均未通过，按协议结束新增网络的扩种子。[本轮结果与局限](reports/logphymoe-sprint.md) · [四张源表](evidence/logphymoe-sprint-20261212/tables/table1_main_comparison.csv) · [公开证据与复算](evidence/logphymoe-sprint-20261212/README.md)
+
+方法将有界保序、非负守面积输运与多尺度 CNN、Patch-Conformer、局部频移相关、跨供体注意力组合。固定候选池后的三组异种查询 IR 置换都降低 F1。实际位移匹配后，线性与对数配准的 F1 持平。PhyLite 未通过替代门槛，部署继续包含冻结 B。[模块、物理与选择记录](evidence/logphymoe-sprint-20261212/reports/MODEL_SELECTION.md)
+
+![本轮实际启用的物理候选、跨供体注意力、稀疏选择和冻结 B 架构](evidence/logphymoe-sprint-20261212/figures/fig1_architecture.png)
+
+在旧共同外部队列 303 种／392 件／734 条上，新方法回顾性的宏峰 F1 为 0.11450，S4_B10 为 0.10935，假峰与 RMSE 也略高。仅坐标排序修复的两件另报完整分母。封存前一次文件形状检查读入一条旧目标数组，该访问记录随快照公开。旧 Table 4 的一次揭盲结果继续在下节给出。[压力与外部回顾源表](evidence/logphymoe-sprint-20261212/tables/table3_stress_and_retrospective.csv) · [访问记录](evidence/logphymoe-sprint-20261212/logs/retrospective_access.json)
+
+```bash
+python -m pip install -r requirements-replay.txt
+python -I -B tools/replay_logphymoe.py --out replayed_logphymoe
+```
+
+公开快照含四表四图、25 个新增检查点、52 个正式预测面板、实测掩码、原检索图库、配置和逐峰源表。CPU 从谱重算覆盖 4,073 项数值及 20,952 个几何映射。安装 CPU PyTorch 后还可从权重核对 2,560 次发布决策。[公开副本验收](evidence/logphymoe-sprint-20261212/public_replay/VERIFIED.json) · [权重重放](evidence/logphymoe-sprint-20261212/public_replay/CHECKPOINT_REPLAY.json)
+
 ## 2026-12-11　外部验证完成
 
 **冻结的 S4_B10 在同一 RRUFF 档案的未见矿物种上取得更高的峰 F1。** 在主工作点 `fp130` 上，宏峰 F1 为 **0.10935**。相对本机复现的 SpectroGen B、B_G 分别提高 **0.05248** 和 **0.06856**，两项预登记的 97.5% 物种配对区间下限均大于零。两项比较都覆盖 303 种、392 件、734 条未取向 Raman 观测。[Table 4 外部结果](reports/table4-external.md) · [配对源表](evidence/physpec-table4-20261211/tables/Table4A_paired.csv)

@@ -10,3 +10,7 @@ docs/physpec-bridge/0*.md -text -whitespace
 # Keep the audited Table 4 source bytes intact on every platform.
 evidence/physpec-table4-20261211/**/*.csv -text whitespace=cr-at-eol
 evidence/physpec-table4-20261211/**/*.json -text whitespace=cr-at-eol
+
+# Preserve the sprint numerical evidence and logged source bytes.
+evidence/logphymoe-sprint-20261212/** -text -whitespace
+*.pt binary

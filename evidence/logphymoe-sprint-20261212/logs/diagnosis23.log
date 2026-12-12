@@ -1,0 +1,2 @@
+branch 2026 2 5 both {'pool': 1, 'kind': 'historical27', 'scope': 'whole', 'policy': 'real'}
+branch 2026 3 5 linear {'pool': 1, 'kind': 'historical27', 'scope': 'whole', 'policy': 'real'}

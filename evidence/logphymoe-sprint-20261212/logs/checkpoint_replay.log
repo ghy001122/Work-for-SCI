@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "device": "CPU",
+  "torch": "2.5.1+cpu",
+  "forward_panels": [
+    {
+      "method": "Transformer",
+      "fold": 0,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 7.897615432739258e-07,
+      "decisions_checked": 320
+    },
+    {
+      "method": "MLP",
+      "fold": 0,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 1.1920928955078125e-07,
+      "decisions_checked": 320
+    },
+    {
+      "method": "Lite",
+      "fold": 0,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 1.1920928955078125e-06,
+      "decisions_checked": 0
+    },
+    {
+      "method": "Transformer",
+      "fold": 1,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 1.1920928955078125e-07,
+      "decisions_checked": 320
+    },
+    {
+      "method": "MLP",
+      "fold": 1,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 4.172325134277344e-07,
+      "decisions_checked": 320
+    },
+    {
+      "method": "Lite",
+      "fold": 1,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 3.5762786865234375e-07,
+      "decisions_checked": 0
+    },
+    {
+      "method": "Transformer",
+      "fold": 2,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 1.7881393432617188e-07,
+      "decisions_checked": 320
+    },
+    {
+      "method": "MLP",
+      "fold": 2,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 8.940696716308594e-08,
+      "decisions_checked": 320
+    },
+    {
+      "method": "Lite",
+      "fold": 2,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 7.152557373046875e-07,
+      "decisions_checked": 0
+    },
+    {
+      "method": "Transformer",
+      "fold": 3,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 2.384185791015625e-07,
+      "decisions_checked": 320
+    },
+    {
+      "method": "MLP",
+      "fold": 3,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 1.1920928955078125e-07,
+      "decisions_checked": 320
+    },
+    {
+      "method": "Lite",
+      "fold": 3,
+      "n_unique_queries": 40,
+      "max_raw_cpu_gpu_difference": 8.344650268554688e-07,
+      "decisions_checked": 0
+    }
+  ],
+  "verified_release_decisions": 2560
+}

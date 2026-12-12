@@ -2,6 +2,14 @@
 
 2026-12-11 完成单档案未见矿物种外部验证。开发期沿用冻结 B/B_G、11/11 标定与双代表选择。Table 4 使用在历史 IR 审计之前登记的队列和主次比较，按下文所列修订执行。[Table 4 规则摘录](../evidence/physpec-table4-20261211/protocol.json) · [PhySpec-Bridge 开发规格](physpec-bridge/README.md) · [V2 历史规格](specbridge-v2/README.md)
 
+## 2026-12-12 物理配准与神经排序协议
+
+LogPhyMoE-Sprint 沿用 160 件／88 种、物种隔离四折及原 11/11 双向发布。训练侧三组按种留出用于候选标签，内选验证组的 Raman 完全排除于其余内选拟合数据的供体、重排和幅度资产。内层统一用等面积 LP10 背景，正式外折接同折冻结 B，新增拒绝阈值仅在对侧 11 种标定。主工作点 fp130，次工作点 fp100，指标和冻结基线保持各自原读出。
+
+在首次正式外折汇总前锁定公共 A/B 配置、分支选择、平手、晋级和选例规则。路线 A/B/C 的工程门槛见本轮原协议。Seed 2026 未通过门槛，新增网络的 2027/2028 复核按止损规则结束。各折分支按同一训练侧规则独立选择，物种配对区间按原四折分层 bootstrap 10,000 次。[协议摘录](../evidence/logphymoe-sprint-20261212/configs/execution_spec.md) · [设计锁](../evidence/logphymoe-sprint-20261212/configs/design.json) · [晋级判定](../evidence/logphymoe-sprint-20261212/configs/gate_2026.json)
+
+锁定后前向回放分别遮挡低端 10/25% IR，或在有效域加入 SNR 20/10 dB 噪声。每次从扰动后的 IR 重归一、重检索和重算 B。外部只部署同一全 88 种新模型一次，旧共同队列按 303 种／392 件／734 条评分，仅坐标修复的两件另列敏感性。外部队列已经揭盲，该阶段记为回顾性跨波长评价。封存前的旧目标格式访问、原预测一致性和新预测封存各有记录。[外部访问](../evidence/logphymoe-sprint-20261212/logs/retrospective_access.json) · [封存](../evidence/logphymoe-sprint-20261212/configs/RETROSPECTIVE_SEAL.json)
+
 ## 研究问题
 
 对训练未见的矿物种，在只给一条实测 IR 的条件下，能否预测相对 Raman 谱，并在同一条输出谱上同时改善整谱 RMSE 与实测峰匹配 F1？附加问题是 IR 是否有助于恢复供体草图没有邻近候选的真峰，以及在连续波段缺失时补测一个等成本窗口是否有效。身份只用于配对、分折和统计。目标 Raman、物种名、标本号及晶体结构均排除在 IR-only 推理输入之外。

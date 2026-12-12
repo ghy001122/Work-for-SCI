@@ -1,0 +1,14 @@
+{
+  "Transformer": {
+    "epochs": 1,
+    "parameters": 67578,
+    "config": {
+      "D": 48,
+      "lr": 0.0004,
+      "beta": 1.5,
+      "shift": 0.15
+    },
+    "selection": "locked",
+    "n_full": 160
+  }
+}

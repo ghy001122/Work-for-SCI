@@ -1,6 +1,6 @@
 # 研究进程与主张状态
 
-更新于 2026-12-11。**Table 4 的一次性外部验证和两条 CPU 复算已完成。** S4_B10 在 303 个共同物种上达到对 B、B_G 的峰 F1 优效判据。整谱 RMSE 未取得共同改善，实际假峰高于开发标定目标。评审建议冻结本轮实验，转入英文论文写作。[Table 4 报告](../reports/table4-external.md) · [复算入口](../evidence/physpec-table4-20261211/README.md)
+更新于 2026-12-12。**LogPhyMoE-Sprint 四折和一次外部回顾已完成。** 三条工程晋级线均未通过，按协议结束新增网络的扩种子，已有结果可进入论文组织。相对 S4_B10 的真峰和检索收益伴随 RMSE 增加，预选确定性对照仍有更高 F1。旧 Table 4 的首次外部检验及其配对结论按原登记口径保留。[新结果](../reports/logphymoe-sprint.md) · [公开复算](../evidence/logphymoe-sprint-20261212/README.md) · [旧 Table 4](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -18,8 +18,21 @@
 | PhySpec-Bridge 可复算交付 | 完整评审包解压核对 113 个工作点、432 个标定方向、四项主区间和四项机制 Holm。公开快照提供主谱、代码、统计与 CPU 复算入口，十角色部署拟合完成。 | [归档核验](../evidence/physpec-bridge-20261209/result/replay/evaluation_zip_verification.json) · [公开复算](../evidence/physpec-bridge-20261209/README.md) |
 | 外部协议修订与封存 | 在读取历史数值前锁定分档、名单与主比较。历史 160 对 IR 全部通过，判为 A 档。原注册 305 种／394 件／736 条。两件降序 IR 导致 B 及四个依赖角色缺失，揭盲前批准保留原规则和原始分母。 | [协议](../evidence/physpec-table4-20261211/protocol.json) · [封存回执](../evidence/physpec-table4-20261211/predictions/PARTIAL_SEALS.json) |
 | 外部评分与复算 | 复用十角色，零重训、零外部适配。一次揭盲后 736 条实测目标均可评分，主比较取 734 条共同观测。两条复算路径均重建 240 行绝对指标、16 行配对比较和 120 行波长校正结果。 | [评分后状态](../evidence/physpec-table4-20261211/external/registration_status.json) · [原始成员复算](../evidence/physpec-table4-20261211/verification/original_members.json) |
+| 历史 27 候选回放 | 重建三个种子 480 条 S4_B10 恒等谱，最大逐点差 6.66×10⁻¹⁶。历史确定性配准三种子 F1 为 0.20651，TP 107/106/106。 | [历史逐种子](../evidence/logphymoe-sprint-20261212/tables/frozen_three_seed_history.csv) |
+| LogPhyMoE 训练侧诊断 | Fold-0 的 66 种／120 件按三组留出，2×3 候选诊断、三组置换与候选效用事后最优。各折独立选择相同框架的合法候选分支。 | [六格与源表](../evidence/logphymoe-sprint-20261212/reports/STEP1_DIAGNOSTIC.md) |
+| LogPhyMoE 神经与轻量四折 | Seed 2026 完成 Transformer、等信息 MLP、Lite 和两档发布。Transformer F1 为 0.18426，MLP 为 0.18822，预选确定性对照为 0.20578。Lite 的 FP 与 Top-1 未通过替代门槛。 | [主表](../evidence/logphymoe-sprint-20261212/tables/table1_main_comparison.csv) · [模型选择](../evidence/logphymoe-sprint-20261212/reports/MODEL_SELECTION.md) |
+| 锁定后压力与外部回顾 | 五种输入条件×三方法×两工作点。旧共同队列新模型 F1 为 0.11450，另列两件坐标修复。全部外部结果属于已揭盲档案的回顾。 | [源表与分母](../evidence/logphymoe-sprint-20261212/tables/table3_stress_and_retrospective.csv) |
+| 本轮论文资产与复算 | 四表四图、25 检查点、4,073 项数值核对、20,952 物理映射重建、2,560 个权重发布决定重放。停止扩种子并进入论文组织。 | [研究裁决](../reports/logphymoe-sprint.md) · [复算入口](../evidence/logphymoe-sprint-20261212/README.md) |
 
-## 当前证据支持到哪里
+## LogPhyMoE-Sprint 的当前证据
+
+相对 S4_B10，Transformer 宏峰 F1 差 +0.00203，描述性 95% 物种配对区间 [−0.03506,+0.03783]，新增／丢失真峰为 12／6，Top-1 高 3.95 个百分点。相对预选确定性对照，F1 差 −0.02152，区间 [−0.06985,+0.02141]。同候选池 Transformer 相对 MLP 的 F1 差为 −0.00396。真实 IR 置换和几何匹配结果支持条件信息与约束候选的作用，对数、跨供体和注意力各自的稳定增益仍待证据。[配对差及胜平负](../evidence/logphymoe-sprint-20261212/tables/table2_core_ablation.csv)
+
+本轮仅新增训练 Seed 2026。未通过晋级和 Lite 替代门槛后按原指令收口，下一步可组织基准重审、受约束候选选择、真峰得失和部署代价的论文主张。外部回顾显示 F1 小幅增加，同时 RMSE 与实际误报增加。旧目标的格式访问和两件降序坐标修复均留有记录。[执行与偏差](../evidence/logphymoe-sprint-20261212/reports/EXECUTION_SUMMARY.md)
+
+当前外部回顾表比较 B、S4_B10 与唯一锁定的神经模型。内部训练侧预选的强确定性配准尚缺对应的全量外部配对结果，这限制了对神经选择迁移增量的归因。补齐该对照是否值得开展，可依据现有冻结规则单独裁定。[已完成的外部比较](../evidence/logphymoe-sprint-20261212/tables/retrospective.csv)
+
+## 旧 Table 4 与 PhySpec 阶段的证据
 
 | 问题 | 最新证据和边界 |
 |---|---|

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-11T16:22:24.152330+00:00",
+  "stage": "Post-unblinding retrospective cross-wavelength analysis",
+  "forecast_sha256": "c2d7bf536da7d03e79dcaa769103af89aa523f1c1dd2277469fbd12600399674",
+  "protocol_sha256": "f055ad6a9a41193e08c5ca5054856f832fed4733028be9d635bdd918bb431d70",
+  "new_model": "Transformer only",
+  "n_primary": 392,
+  "n_with_repair": 394,
+  "normal_input_max_difference": {
+    "B_fp130": 2.9802322387695312e-08,
+    "locked_simple_fp130": 1.0134652272952849e-07,
+    "B_fp100": 2.9802322387695312e-08,
+    "locked_simple_fp100": 1.5805326425422095e-07
+  },
+  "prelock_schema_access": "logs/retrospective_access.json"
+}

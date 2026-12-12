@@ -1,0 +1,22 @@
+{
+  "source_run": "LogPhyMoE-Sprint",
+  "copied_files": 990,
+  "copied_bytes": 151051988,
+  "full_archive": "LogPhyMoE-Sprint_20261212_final_review.zip",
+  "full_archive_bytes": 610706201,
+  "full_archive_sha256": "cbcb2e264e91323bd5c77707bcd75ebfb1391a506b5f43803a2726ef16f4e614",
+  "included": [
+    "all paper tables and figures",
+    "all 25 newly fitted and selected model checkpoints",
+    "52 formal spectral panels and four matched-budget panels",
+    "internal and external measurements with original masks",
+    "raw GPU outputs, native IR inputs, prepared training tensors",
+    "outer candidate metadata, lawful donor libraries, configs, execution logs and replay code"
+  ],
+  "archived_locally": [
+    "repeated per-candidate spectral grids and training label caches",
+    "duplicate transfer archives",
+    "inherited five 405M B weight files"
+  ],
+  "scientific_results_changed": false
+}

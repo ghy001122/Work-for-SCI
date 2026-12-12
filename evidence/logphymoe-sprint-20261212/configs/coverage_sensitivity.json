@@ -1,0 +1,9 @@
+{
+  "primary": "original 392 specimens and 303 species",
+  "sensitivity": "ascending coordinate codec applied only to two previously descending native IR records; retain separately only after all 392 original B readouts pass numerical parity",
+  "new_ids": [
+    "R250003",
+    "R250132"
+  ],
+  "timeline": "IR only, before external scoring"
+}

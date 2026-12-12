@@ -1,0 +1,18 @@
+section,method,n_maps,median_shift_cm,p95_shift_cm,max_shift_cm,maximum_area_error,min_grid_spacing_cm,blind_max_change,support_bins_median,matched_linear_log_median_difference_cm,matched_linear_log_p95_difference_cm,n_timings,p50_ms,p95_ms,new_trainable_parameters,loaded_neural_parameters,B_checkpoint_bytes,library_bytes_mean,shared_process_peak_GPU_bytes,ranker_checkpoint_bytes,common_truth,appd_cm,anchor_common_appd_cm,gained,lost,net_tp,total_tp,species_win,species_tie,species_loss,matched_paired_maps,total_comparable_paired_maps,tolerance_cm,distance_median_cm,distance_p95_cm,distance_max_cm,all_weight_bytes,isolated_peak_GPU_bytes,query_cache_bytes,fold
+physical maps,linear,10476.0,13.00379491196898,19.6323135271104,19.6323135271104,3.552713678800501e-15,0.335587208116749,0.0,275.0,0.0,9.8161567635552,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+physical maps,log,10476.0,9.8161567635552,21.201531821593928,21.411845241349813,3.552713678800501e-15,0.0637283844928333,0.0,275.0,0.0,9.8161567635552,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+batch1 latency on Tesla V100 from native IR,B,,,,,,,,,,,160.0,8.971884846687317,9.5555804669857,0.0,405267203.0,1621081212.0,0.0,1674013696.0,0.0,,,,,,,,,,,,,,,,,,,,
+batch1 latency on Tesla V100 from native IR,S4-Lite10,,,,,,,,,,,160.0,6.254270672798157,8.561100810766218,18240.0,18240.0,0.0,1063021.25,1674013696.0,0.0,,,,,,,,,,,,,,,,,,,,
+batch1 latency on Tesla V100 from native IR,S4_B10,,,,,,,,,,,160.0,13.26044648885727,14.4080713391304,0.0,405267203.0,1621081212.0,1063021.25,1674013696.0,0.0,,,,,,,,,,,,,,,,,,,,
+batch1 latency on Tesla V100 from native IR,Transformer,,,,,,,,,,,160.0,163.7435033917427,169.7793900966644,67578.0,405334781.0,1621081212.0,1063021.25,1674013696.0,300581.0,,,,,,,,,,,,,,,,,,,,
+observed true peak recovery relative to S4_B10,Transformer,,,,,,,,,,,,,,,,,,,,102.0,4.647058823529412,4.549019607843137,12.0,6.0,6.0,114.0,7.0,74.0,7.0,,,,,,,,,,
+observed true peak recovery relative to S4_B10,MLP,,,,,,,,,,,,,,,,,,,,102.0,4.686274509803922,4.607843137254902,10.0,6.0,4.0,112.0,6.0,75.0,7.0,,,,,,,,,,
+observed true peak recovery relative to S4_B10,S4_B10,,,,,,,,,,,,,,,,,,,,108.0,4.592592592592593,4.592592592592593,0.0,0.0,0.0,108.0,0.0,88.0,0.0,,,,,,,,,,
+observed true peak recovery relative to S4_B10,historical27,,,,,,,,,,,,,,,,,,,,92.0,3.9130434782608696,4.478260869565218,15.0,16.0,-1.0,107.0,9.0,69.0,10.0,,,,,,,,,,
+observed true peak recovery relative to S4_B10,challenger,,,,,,,,,,,,,,,,,,,,93.0,4.064516129032258,4.494623655913978,14.0,15.0,-1.0,107.0,9.0,69.0,10.0,,,,,,,,,,
+observed true peak recovery relative to S4_B10,S4-Lite10,,,,,,,,,,,,,,,,,,,,100.0,4.66,4.58,15.0,8.0,7.0,115.0,10.0,61.0,17.0,,,,,,,,,,
+one-bin displacement-matched sensitivity,existing linear and log candidates,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3498.0,9516.0,2.0,0.0,1.821393452112483,1.994654570702087,,,,
+"isolated deployment on Tesla V100, batch 1",B,,,,,,,,,,,40.0,8.698374032974243,10.272238403558726,0.0,405267203.0,,0.0,,,,,,,,,,,,,,,,,,,1621081212.0,1673642496.0,0.0,0.0
+"isolated deployment on Tesla V100, batch 1",S4_B10,,,,,,,,,,,40.0,12.996509671211243,14.015002548694605,0.0,405267203.0,,1065019.0,,,,,,,,,,,,,,,,,,,1621081212.0,1673642496.0,0.0,0.0
+"isolated deployment on Tesla V100, batch 1",Transformer,,,,,,,,,,,40.0,163.26969116926193,170.20153477787971,67578.0,405334781.0,,1065019.0,,,,,,,,,,,,,,,,,,,1621381793.0,1673938944.0,0.0,0.0
+"isolated deployment on Tesla V100, batch 1",S4-Lite10,,,,,,,,,,,40.0,5.338020622730255,5.484452843666077,18240.0,18240.0,,1065019.0,,,,,,,,,,,,,,,,,,,76927.0,9660928.0,0.0,0.0

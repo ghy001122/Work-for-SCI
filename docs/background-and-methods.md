@@ -6,6 +6,12 @@ IR 和 Raman 都观察晶格或分子的振动响应，峰的可见性和强度�
 
 研究参照为 Zhu 与 Tadesse 的 SpectroGen。原工作提供 IR–Raman 数据和生成模型。本项目先重建同标本配对与物种隔离协议，完成本机对照，再从真实共同漏峰出发检验检索、逐峰编辑与新生。原论文的图像指标与本项目的数值谱指标各有评估条件。[SpectroGen 论文](https://doi.org/10.1016/j.matt.2025.102434) · [基线复核](../reports/spectrogen-v32.md)
 
+## LogPhyMoE-Former 的物理候选选择
+
+本轮用 IR 条件神经网络在受约束的 Raman 候选之间作稀疏选择。最多五件不同训练种供体共享原 S4 重排与幅度规则，冻结 B 提供 10% 背景。线性和比例频移候选经 24 cm⁻¹ 平滑限幅、单调检查及非负输运生成。IR 盲区 180–374 cm⁻¹ 保持原锚定谱，缺测连续段之间保留隔离。
+
+网络通过多尺度 CNN、Patch-Conformer、一维局部相关和跨供体注意力给出候选增量效用，至多选一次单带替换或全谱配准，并保留弃权。Conformer、注意力及相关匹配分别引用既有来源。新增框架的实测证据包括当前 IR 置换、单/多供体、线性/对数、匹配 MLP、轻量背景及逐峰得失。[实际架构](../evidence/logphymoe-sprint-20261212/figures/fig1_architecture.svg) · [来源与选择](../evidence/logphymoe-sprint-20261212/reports/MODEL_SELECTION.md) · [结果报告](../reports/logphymoe-sprint.md)
+
 ## SpecBridge-V2 计算过程
 
 ```mermaid

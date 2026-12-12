@@ -1,0 +1,84 @@
+{
+  "locked_utc": "2026-12-11T16:14:59.645766+00:00",
+  "neural_representative": "Transformer",
+  "deployment": "LogPhyMoE-Former with frozen B",
+  "promotion": {
+    "routes": {
+      "A": false,
+      "B": false,
+      "C": false
+    },
+    "promote_transformer": false,
+    "promote_lite": false,
+    "challenger_delta_f1": -0.021521079559181172,
+    "challenger_delta_rmse": 0.0005128732051190021,
+    "top1_delta": 0.010964912280701733,
+    "common_truth_peaks": 90,
+    "common_appd_delta": 0.4444444444444444,
+    "reduced_degraded_species": 3,
+    "four_quality_improvements": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "reference": "locked separately on each outer training fold"
+  },
+  "interpretation": "one pre-specified neural representative for post-lock application; deterministic challenger has higher formal F1",
+  "branch": {
+    "seed": 2026,
+    "fold": 4,
+    "pool": 5,
+    "kind": "both",
+    "scope": "all",
+    "selection": "four equal-size lawful training-side diagnoses"
+  },
+  "selected_epoch": 1,
+  "fit_species": 88,
+  "fit_specimens": 160,
+  "release": {
+    "fp130": {
+      "c_base": 1.0,
+      "g": 0.8500000000000001,
+      "infeasible": false,
+      "actual_oof_fp": 1.2513257575757577
+    },
+    "fp100": {
+      "c_base": 0.92,
+      "g": 0.65,
+      "infeasible": false,
+      "actual_oof_fp": 0.9356060606060607
+    }
+  },
+  "reject": {
+    "fp130": {
+      "cut": 0.15,
+      "rmse": 0.12364855157345946,
+      "macro_f1": 0.1940515022950335,
+      "actual_fp": 1.2225378787878787,
+      "recall": 0.15005235733934252,
+      "Q": -0.12170067197805334
+    },
+    "fp100": {
+      "cut": 0.15,
+      "rmse": 0.12529919079993102,
+      "macro_f1": 0.17541630429861418,
+      "actual_fp": 0.8261363636363636,
+      "recall": 0.13110339454846792,
+      "Q": -1.8787801850347994
+    }
+  },
+  "comparators": [
+    "S4_B10",
+    "B"
+  ],
+  "stress": [
+    "clean",
+    "mask10",
+    "mask25",
+    "snr20",
+    "snr10"
+  ],
+  "external_comparison": "one retrospective archive, direct release, no external tuning",
+  "missing_B": "retain the two prior failures if the archived B query features are unavailable; use the original shared denominator"
+}

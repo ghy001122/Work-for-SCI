@@ -1,0 +1,7 @@
+           population      method  macro_f1     rmse  actual_fp   recall
+  original_common_392           B  0.056867 0.142948   0.793931 0.039335
+  original_common_392      S4_B10  0.109347 0.145177   1.496755 0.087166
+  original_common_392 Transformer  0.114495 0.145369   1.525816 0.092673
+coordinate_repair_394           B  0.056494 0.142853   0.792004 0.039078
+coordinate_repair_394      S4_B10  0.111015 0.145460   1.503333 0.089873
+coordinate_repair_394 Transformer  0.116129 0.145651   1.532204 0.095344

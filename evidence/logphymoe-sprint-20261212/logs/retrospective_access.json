@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-12-11T16:11:56.009Z",
+  "source": "Prior Table 4 archive, already unblinded",
+  "schema_probe_from_prior_archive": "e1a7f46c700d42410a3c",
+  "action": "A local schema check requested .shape on the NPZ members, which materialized arrays, before new retrospective predictions were sealed. No numerical target or metric was displayed, saved, or used by a selection rule.",
+  "effect": "Four training-only branch locks and outer networks had already been written. Candidate generation, architecture, training, thresholds and promotion contain no external data. Retrospective rows will retain this observation and original denominators. All retrospective metric computation is a separate post-seal process.",
+  "new_unblind_event": false
+}

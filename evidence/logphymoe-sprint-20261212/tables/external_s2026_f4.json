@@ -1,0 +1,21 @@
+{
+  "batch": 1,
+  "cached_query_inputs": false,
+  "conditions": [
+    "clean"
+  ],
+  "n_queries": 394,
+  "B_parameters": 405267203,
+  "added_parameters": 67578,
+  "weight_bytes_B": 1621081212,
+  "weight_bytes_ranker_checkpt": 300512,
+  "library_bytes": 1414104,
+  "peak_allocated_GPU_bytes": 1673938944,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "timing_columns": [
+    "B",
+    "S4_B10",
+    "Transformer",
+    "S4-Lite10"
+  ]
+}

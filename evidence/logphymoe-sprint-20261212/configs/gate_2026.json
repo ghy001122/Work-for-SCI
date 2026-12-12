@@ -1,0 +1,22 @@
+{
+  "routes": {
+    "A": false,
+    "B": false,
+    "C": false
+  },
+  "promote_transformer": false,
+  "promote_lite": false,
+  "challenger_delta_f1": -0.021521079559181172,
+  "challenger_delta_rmse": 0.0005128732051190021,
+  "top1_delta": 0.010964912280701733,
+  "common_truth_peaks": 90,
+  "common_appd_delta": 0.4444444444444444,
+  "reduced_degraded_species": 3,
+  "four_quality_improvements": [
+    true,
+    true,
+    false,
+    false
+  ],
+  "reference": "locked separately on each outer training fold"
+}

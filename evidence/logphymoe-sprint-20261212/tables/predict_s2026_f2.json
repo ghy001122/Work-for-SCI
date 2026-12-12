@@ -1,0 +1,14 @@
+{
+  "Transformer": {
+    "samples": 160,
+    "seconds": 0.8971274644136429
+  },
+  "MLP": {
+    "samples": 160,
+    "seconds": 0.4473816901445389
+  },
+  "Lite": {
+    "samples": 160,
+    "seconds": 0.03171820938587189
+  }
+}

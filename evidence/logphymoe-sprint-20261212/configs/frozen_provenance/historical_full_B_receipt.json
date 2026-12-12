@@ -1,0 +1,16 @@
+{
+  "role": "B",
+  "count": 392,
+  "input_sha256": "592304c743f27ac5d2c1a6416f7718bebdf613f8720267723d6f30f7f0e74bc7",
+  "checkpoint_sha256": "aa1f4e4eacc62ed69f40bf7fdda0d11e79b4f2d28d91263d96705c2fedee2186",
+  "pred_sha256": "a2e65cd840229c689948992d3b4a5f16769025de2d58feb769a3661ff5306321",
+  "instance": "autodl-container-138c41aa1e-15f6beb8",
+  "remote_checkpoint": "/root/autodl-tmp/Work_for_SCI/runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/B_full/full/frozen.json",
+  "source_hashes": {
+    "gpu_predict_ir.py": "38cd342dc2c8817f16583b8567b12b22cf321866f8c78b23e493d58586cc17d6",
+    "stage0_gpu.py": "ac5fb3f29b36cd38f3ed587741ba14a3fc8e55af66e33f5cde52f5f62ac90a05",
+    "gpu_codec.py": "37a781177cb01fc275ce4bbf6900e75175c5abca50a9e1fdf32c8c610cd76e52",
+    "gpu_upstream_74869bf.py": "ce29c2d55fd24215159a02ce4514843bd3ce5c5918b920621f8fc6253ce76e87"
+  },
+  "utc": "2026-12-10T15:51:10.542348+00:00"
+}
