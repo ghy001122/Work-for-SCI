@@ -1,0 +1,13 @@
+x,y,width,height,stage,inputs_operations,color
+0.02,0.55,0.205,0.3,Observed IR,"Native axis + mask
+Frozen normalization",#196277
+0.29,0.55,0.295,0.3,Physical anchor A,"Distinct training-species donors
+Amplitude, bounded log transport
+90% donor + 10% frozen B",#196277
+0.66,0.55,0.305,0.3,Anchor-Delta Transformer,"Query and donor IR, donor Raman
+Anchor, spectral change, window
+Cross-donor attention; utility score",#B45C28
+0.29,0.12,0.295,0.25,Legal actions,"Identity, undo, or one band edit
+At most 18 spectra; no blind-zone edits",#267A69
+0.66,0.12,0.305,0.25,Published spectrum,"Edit above the calibrated threshold
+Otherwise publish A exactly",#267A69

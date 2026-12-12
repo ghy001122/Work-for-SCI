@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "internal_score_panels": 178,
+  "numerical_checks": {
+    "table2 scoring": 1958,
+    "table1 scoring": 550,
+    "equal condition means": 480,
+    "amplitude complete-spectrum replay": 500,
+    "table4 external metrics": 512,
+    "table4 actual denominators": 384,
+    "risk integral and complete coverage": 126,
+    "risk from specimen-level peak counts": 9516,
+    "paired species estimate": 330,
+    "common truth peak changes": 180,
+    "fold-stratified paired intervals": 20,
+    "hard release action F": 1600,
+    "hard release action MLP": 1600,
+    "hard release action det": 1600,
+    "hard release action perm1": 1600,
+    "hard release action perm2": 1600,
+    "hard release action perm3": 1600,
+    "cold native spectrum parity": 7
+  },
+  "largest_absolute_difference": 1.5807466946515802e-08,
+  "external_original_specimens": 392,
+  "external_original_observations": 734,
+  "training_performed": false
+}

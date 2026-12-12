@@ -1,0 +1,369 @@
+{
+  "rows": [
+    {
+      "fold": 0,
+      "point": 0,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 9.350478649139404e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 0,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 8.791685104370117e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 0,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.4938414096832275e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 0,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.5273690223693848e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 1,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 9.387731552124023e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 1,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 8.67992639541626e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 1,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.5087425708770752e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 1,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.519918441772461e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 0,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.2814998626708984e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 0,
+      "point": 1,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.2814998626708984e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 0,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 7.003545761108398e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 0,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 8.121132850646973e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 0,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.4007091522216797e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 0,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 5.848705768585205e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 1,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 7.040798664093018e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 1,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 8.23289155960083e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 1,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.4156103134155273e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 1,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 5.885958671569824e-07,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 0,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.360476016998291e-05,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": 1,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.3493001461029053e-05,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 0,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.8328428268432617e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 0,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.6689300537109375e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 0,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 2.8014183044433594e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 0,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 2.7045607566833496e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 1,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.8253922462463379e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 1,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 1.7136335372924805e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 1,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 2.8461217880249023e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 1,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 2.682209014892578e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 0,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 6.981194019317627e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": 1,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 6.981194019317627e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 0,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 5.11854887008667e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 0,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 6.172806024551392e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 0,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 7.88271427154541e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 0,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 6.183981895446777e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 1,
+      "arm": "F",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 5.133450031280518e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 1,
+      "arm": "perm1",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 6.195157766342163e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 1,
+      "arm": "perm2",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 7.949769496917725e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 1,
+      "arm": "perm3",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 6.213784217834473e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 0,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 3.807246685028076e-06,
+      "spectrum_max_error": 0.0
+    },
+    {
+      "fold": 3,
+      "point": 1,
+      "arm": "MLP",
+      "n": 200,
+      "different": 0,
+      "score_max_error": 3.7923455238342285e-06,
+      "spectrum_max_error": 0.0
+    }
+  ],
+  "total_decisions": 8000,
+  "different": 0,
+  "max_score_error": 1.360476016998291e-05,
+  "max_spectrum_error": 0.0,
+  "torch": "2.5.1+cpu"
+}

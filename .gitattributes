@@ -14,3 +14,8 @@ evidence/physpec-table4-20261211/**/*.json -text whitespace=cr-at-eol
 # Preserve the sprint numerical evidence and logged source bytes.
 evidence/logphymoe-sprint-20261212/** -text -whitespace
 *.pt binary
+
+# Preserve the RPA-Former source ledgers and the external forecast seal byte for byte.
+evidence/rpa-former-20261212/** -text whitespace=cr-at-eol
+evidence/rpa-former-20261212/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
+evidence/rpa-former-20261212/src/audit_s4_amplitude.py whitespace=cr-at-eol,-blank-at-eof

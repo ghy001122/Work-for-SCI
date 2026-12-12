@@ -1,0 +1,1876 @@
+case,species,id,condition,axis,truth,A,F,mask
+Largest gain,Eudialyte,pair-R060035,mask25,180.0,0.016523354,0.04223681,0.04223681,True
+Largest gain,Eudialyte,pair-R060035,mask25,182.0,0.020676933,0.007293977,0.007293977,True
+Largest gain,Eudialyte,pair-R060035,mask25,184.0,0.022868944,0.019175865,0.019175865,True
+Largest gain,Eudialyte,pair-R060035,mask25,186.0,0.031162275,0.097320475,0.097320475,True
+Largest gain,Eudialyte,pair-R060035,mask25,188.0,0.04652867,0.2206279,0.2206279,True
+Largest gain,Eudialyte,pair-R060035,mask25,190.0,0.05056665,0.27941075,0.27941075,True
+Largest gain,Eudialyte,pair-R060035,mask25,192.0,0.058249686,0.3128591,0.3128591,True
+Largest gain,Eudialyte,pair-R060035,mask25,194.0,0.06924591,0.3599932,0.3599932,True
+Largest gain,Eudialyte,pair-R060035,mask25,196.0,0.07772161,0.4750022,0.4750022,True
+Largest gain,Eudialyte,pair-R060035,mask25,198.0,0.085485205,0.52952784,0.52952784,True
+Largest gain,Eudialyte,pair-R060035,mask25,200.0,0.09153876,0.57140577,0.57140577,True
+Largest gain,Eudialyte,pair-R060035,mask25,202.0,0.087847345,0.780129,0.780129,True
+Largest gain,Eudialyte,pair-R060035,mask25,204.0,0.07562245,0.76328593,0.76328593,True
+Largest gain,Eudialyte,pair-R060035,mask25,206.0,0.06376564,0.32194155,0.32194155,True
+Largest gain,Eudialyte,pair-R060035,mask25,208.0,0.05547494,0.12696575,0.12696575,True
+Largest gain,Eudialyte,pair-R060035,mask25,210.0,0.047322337,0.08949783,0.08949783,True
+Largest gain,Eudialyte,pair-R060035,mask25,212.0,0.04045751,0.22523102,0.22523102,True
+Largest gain,Eudialyte,pair-R060035,mask25,214.0,0.024532793,0.30467045,0.30467045,True
+Largest gain,Eudialyte,pair-R060035,mask25,216.0,0.012682254,0.369957,0.369957,True
+Largest gain,Eudialyte,pair-R060035,mask25,218.0,0.004375825,0.46997222,0.46997222,True
+Largest gain,Eudialyte,pair-R060035,mask25,220.0,0.002528487,0.58652234,0.58652234,True
+Largest gain,Eudialyte,pair-R060035,mask25,222.0,0.004972229,0.42568868,0.42568868,True
+Largest gain,Eudialyte,pair-R060035,mask25,224.0,0.008202699,0.5756159,0.5756159,True
+Largest gain,Eudialyte,pair-R060035,mask25,226.0,0.0072933696,0.38260162,0.38260162,True
+Largest gain,Eudialyte,pair-R060035,mask25,228.0,0.0062436536,0.34203765,0.34203765,True
+Largest gain,Eudialyte,pair-R060035,mask25,230.0,0.009063881,0.27750343,0.27750343,True
+Largest gain,Eudialyte,pair-R060035,mask25,232.0,0.0066307904,0.16738367,0.16738367,True
+Largest gain,Eudialyte,pair-R060035,mask25,234.0,0.0014431754,0.14865433,0.14865433,True
+Largest gain,Eudialyte,pair-R060035,mask25,236.0,0.003770241,0.12708427,0.12708427,True
+Largest gain,Eudialyte,pair-R060035,mask25,238.0,0.015149499,0.15489265,0.15489265,True
+Largest gain,Eudialyte,pair-R060035,mask25,240.0,0.022436375,0.17633368,0.17633368,True
+Largest gain,Eudialyte,pair-R060035,mask25,242.0,0.029822685,0.121364824,0.121364824,True
+Largest gain,Eudialyte,pair-R060035,mask25,244.0,0.035526223,0.137504,0.137504,True
+Largest gain,Eudialyte,pair-R060035,mask25,246.0,0.041632865,0.110662,0.110662,True
+Largest gain,Eudialyte,pair-R060035,mask25,248.0,0.044651292,0.097025424,0.097025424,True
+Largest gain,Eudialyte,pair-R060035,mask25,250.0,0.038925063,0.07177525,0.07177525,True
+Largest gain,Eudialyte,pair-R060035,mask25,252.0,0.042770695,0.123837605,0.123837605,True
+Largest gain,Eudialyte,pair-R060035,mask25,254.0,0.031124096,0.13475156,0.13475156,True
+Largest gain,Eudialyte,pair-R060035,mask25,256.0,0.04705008,0.08496637,0.08496637,True
+Largest gain,Eudialyte,pair-R060035,mask25,258.0,0.05898668,0.07158753,0.07158753,True
+Largest gain,Eudialyte,pair-R060035,mask25,260.0,0.05225987,0.10545045,0.10545045,True
+Largest gain,Eudialyte,pair-R060035,mask25,262.0,0.04098821,0.071931325,0.071931325,True
+Largest gain,Eudialyte,pair-R060035,mask25,264.0,0.046722393,0.093166254,0.093166254,True
+Largest gain,Eudialyte,pair-R060035,mask25,266.0,0.04077536,0.08242962,0.08242962,True
+Largest gain,Eudialyte,pair-R060035,mask25,268.0,0.038622487,0.09481361,0.09481361,True
+Largest gain,Eudialyte,pair-R060035,mask25,270.0,0.039912403,0.12059377,0.12059377,True
+Largest gain,Eudialyte,pair-R060035,mask25,272.0,0.04595503,0.07728821,0.07728821,True
+Largest gain,Eudialyte,pair-R060035,mask25,274.0,0.046926834,0.08288667,0.08288667,True
+Largest gain,Eudialyte,pair-R060035,mask25,276.0,0.048509255,0.09831164,0.09831164,True
+Largest gain,Eudialyte,pair-R060035,mask25,278.0,0.052212436,0.09841174,0.09841174,True
+Largest gain,Eudialyte,pair-R060035,mask25,280.0,0.04914653,0.0872348,0.0872348,True
+Largest gain,Eudialyte,pair-R060035,mask25,282.0,0.059023652,0.017147088,0.017147088,True
+Largest gain,Eudialyte,pair-R060035,mask25,284.0,0.05927176,0.020966332,0.020966332,True
+Largest gain,Eudialyte,pair-R060035,mask25,286.0,0.06454835,0.07002615,0.07002615,True
+Largest gain,Eudialyte,pair-R060035,mask25,288.0,0.06971165,0.07397301,0.07397301,True
+Largest gain,Eudialyte,pair-R060035,mask25,290.0,0.07177574,0.066316634,0.066316634,True
+Largest gain,Eudialyte,pair-R060035,mask25,292.0,0.07632542,0.04042827,0.04042827,True
+Largest gain,Eudialyte,pair-R060035,mask25,294.0,0.08397952,0.04229935,0.04229935,True
+Largest gain,Eudialyte,pair-R060035,mask25,296.0,0.0848023,0.012854198,0.012854198,True
+Largest gain,Eudialyte,pair-R060035,mask25,298.0,0.08342188,0.00889499,0.00889499,True
+Largest gain,Eudialyte,pair-R060035,mask25,300.0,0.087805174,0.024459086,0.024459086,True
+Largest gain,Eudialyte,pair-R060035,mask25,302.0,0.09006266,0.020059435,0.020059435,True
+Largest gain,Eudialyte,pair-R060035,mask25,304.0,0.090821415,0.05968885,0.05968885,True
+Largest gain,Eudialyte,pair-R060035,mask25,306.0,0.09985766,0.038291335,0.038291335,True
+Largest gain,Eudialyte,pair-R060035,mask25,308.0,0.09335349,0.025076745,0.025076745,True
+Largest gain,Eudialyte,pair-R060035,mask25,310.0,0.095045075,0.045225725,0.045225725,True
+Largest gain,Eudialyte,pair-R060035,mask25,312.0,0.08724199,0.059631135,0.059631135,True
+Largest gain,Eudialyte,pair-R060035,mask25,314.0,0.093553185,0.074150465,0.074150465,True
+Largest gain,Eudialyte,pair-R060035,mask25,316.0,0.09184125,0.0071744593,0.0071744593,True
+Largest gain,Eudialyte,pair-R060035,mask25,318.0,0.08610501,0.016101712,0.016101712,True
+Largest gain,Eudialyte,pair-R060035,mask25,320.0,0.095350094,0.016671818,0.016671818,True
+Largest gain,Eudialyte,pair-R060035,mask25,322.0,0.09305764,0.04307213,0.04307213,True
+Largest gain,Eudialyte,pair-R060035,mask25,324.0,0.093225114,0.08988029,0.08988029,True
+Largest gain,Eudialyte,pair-R060035,mask25,326.0,0.10587065,0.09227945,0.09227945,True
+Largest gain,Eudialyte,pair-R060035,mask25,328.0,0.123741254,0.12478079,0.12478079,True
+Largest gain,Eudialyte,pair-R060035,mask25,330.0,0.13434955,0.20938607,0.20938607,True
+Largest gain,Eudialyte,pair-R060035,mask25,332.0,0.14567518,0.29154137,0.29154137,True
+Largest gain,Eudialyte,pair-R060035,mask25,334.0,0.1578763,0.394015,0.394015,True
+Largest gain,Eudialyte,pair-R060035,mask25,336.0,0.17293645,0.4928422,0.4928422,True
+Largest gain,Eudialyte,pair-R060035,mask25,338.0,0.17603497,0.5855428,0.5855428,True
+Largest gain,Eudialyte,pair-R060035,mask25,340.0,0.18346067,0.6261225,0.6261225,True
+Largest gain,Eudialyte,pair-R060035,mask25,342.0,0.18723688,0.6010543,0.6010543,True
+Largest gain,Eudialyte,pair-R060035,mask25,344.0,0.18698655,0.4456162,0.4456162,True
+Largest gain,Eudialyte,pair-R060035,mask25,346.0,0.17932405,0.38926896,0.38926896,True
+Largest gain,Eudialyte,pair-R060035,mask25,348.0,0.17724945,0.22929057,0.22929057,True
+Largest gain,Eudialyte,pair-R060035,mask25,350.0,0.17732899,0.24278577,0.24278577,True
+Largest gain,Eudialyte,pair-R060035,mask25,352.0,0.16488753,0.24232925,0.24232925,True
+Largest gain,Eudialyte,pair-R060035,mask25,354.0,0.16603982,0.17803574,0.17803574,True
+Largest gain,Eudialyte,pair-R060035,mask25,356.0,0.16179463,0.20315346,0.20315346,True
+Largest gain,Eudialyte,pair-R060035,mask25,358.0,0.14982626,0.24822393,0.24822393,True
+Largest gain,Eudialyte,pair-R060035,mask25,360.0,0.1374841,0.16310275,0.16310275,True
+Largest gain,Eudialyte,pair-R060035,mask25,362.0,0.12984458,0.14465182,0.14465182,True
+Largest gain,Eudialyte,pair-R060035,mask25,364.0,0.12366993,0.11111986,0.11111986,True
+Largest gain,Eudialyte,pair-R060035,mask25,366.0,0.10162952,0.11452425,0.11452425,True
+Largest gain,Eudialyte,pair-R060035,mask25,368.0,0.100401826,0.117248885,0.117248885,True
+Largest gain,Eudialyte,pair-R060035,mask25,370.0,0.0930303,0.1216154,0.1216154,True
+Largest gain,Eudialyte,pair-R060035,mask25,372.0,0.08553663,0.18818037,0.18818037,True
+Largest gain,Eudialyte,pair-R060035,mask25,374.0,0.08522826,0.24172959,0.24172959,True
+Largest gain,Eudialyte,pair-R060035,mask25,376.0,0.08146609,0.17781834,0.17781834,True
+Largest gain,Eudialyte,pair-R060035,mask25,378.0,0.081317626,0.23347914,0.23347914,True
+Largest gain,Eudialyte,pair-R060035,mask25,380.0,0.06824762,0.23549129,0.23549129,True
+Largest gain,Eudialyte,pair-R060035,mask25,382.0,0.066056885,0.2491001,0.2491001,True
+Largest gain,Eudialyte,pair-R060035,mask25,384.0,0.07221263,0.25002173,0.25002173,True
+Largest gain,Eudialyte,pair-R060035,mask25,386.0,0.073701836,0.21549203,0.21549203,True
+Largest gain,Eudialyte,pair-R060035,mask25,388.0,0.077978544,0.1806538,0.1806538,True
+Largest gain,Eudialyte,pair-R060035,mask25,390.0,0.08295446,0.16335441,0.16335441,True
+Largest gain,Eudialyte,pair-R060035,mask25,392.0,0.090009235,0.16324608,0.16324608,True
+Largest gain,Eudialyte,pair-R060035,mask25,394.0,0.10007266,0.22130299,0.22130299,True
+Largest gain,Eudialyte,pair-R060035,mask25,396.0,0.10844092,0.21321574,0.21321574,True
+Largest gain,Eudialyte,pair-R060035,mask25,398.0,0.11230875,0.17935084,0.17935084,True
+Largest gain,Eudialyte,pair-R060035,mask25,400.0,0.105297744,0.18417042,0.18417042,True
+Largest gain,Eudialyte,pair-R060035,mask25,402.0,0.09548048,0.173958,0.173958,True
+Largest gain,Eudialyte,pair-R060035,mask25,404.0,0.078639336,0.14165795,0.14165795,True
+Largest gain,Eudialyte,pair-R060035,mask25,406.0,0.0659781,0.17849708,0.17849708,True
+Largest gain,Eudialyte,pair-R060035,mask25,408.0,0.05568494,0.1840133,0.1840133,True
+Largest gain,Eudialyte,pair-R060035,mask25,410.0,0.04186761,0.19546142,0.19546142,True
+Largest gain,Eudialyte,pair-R060035,mask25,412.0,0.03216488,0.18315491,0.18315491,True
+Largest gain,Eudialyte,pair-R060035,mask25,414.0,0.032188125,0.24118714,0.24118714,True
+Largest gain,Eudialyte,pair-R060035,mask25,416.0,0.026077645,0.19265363,0.19265363,True
+Largest gain,Eudialyte,pair-R060035,mask25,418.0,0.022442987,0.14365166,0.14365166,True
+Largest gain,Eudialyte,pair-R060035,mask25,420.0,0.012629464,0.24664871,0.24664871,True
+Largest gain,Eudialyte,pair-R060035,mask25,422.0,0.008988881,0.20308505,0.20308505,True
+Largest gain,Eudialyte,pair-R060035,mask25,424.0,0.004921687,0.2070186,0.2070186,True
+Largest gain,Eudialyte,pair-R060035,mask25,426.0,0.00030870273,0.29019293,0.29019293,True
+Largest gain,Eudialyte,pair-R060035,mask25,428.0,4.7454716e-05,0.2611143,0.2611143,True
+Largest gain,Eudialyte,pair-R060035,mask25,430.0,0.0050669317,0.29085597,0.29085597,True
+Largest gain,Eudialyte,pair-R060035,mask25,432.0,0.0013830182,0.31648248,0.31648248,True
+Largest gain,Eudialyte,pair-R060035,mask25,434.0,0.005139779,0.25819895,0.25819895,True
+Largest gain,Eudialyte,pair-R060035,mask25,436.0,0.0045906967,0.3204488,0.3204488,True
+Largest gain,Eudialyte,pair-R060035,mask25,438.0,0.005971843,0.22168723,0.22168723,True
+Largest gain,Eudialyte,pair-R060035,mask25,440.0,0.001714416,0.26696384,0.26696384,True
+Largest gain,Eudialyte,pair-R060035,mask25,442.0,0.007486138,0.30175692,0.30175692,True
+Largest gain,Eudialyte,pair-R060035,mask25,444.0,0.01672498,0.26643163,0.26643163,True
+Largest gain,Eudialyte,pair-R060035,mask25,446.0,0.016203402,0.27804473,0.27804473,True
+Largest gain,Eudialyte,pair-R060035,mask25,448.0,0.017571507,0.28953522,0.28953522,True
+Largest gain,Eudialyte,pair-R060035,mask25,450.0,0.019799436,0.24908105,0.24908105,True
+Largest gain,Eudialyte,pair-R060035,mask25,452.0,0.024176603,0.25851673,0.25851673,True
+Largest gain,Eudialyte,pair-R060035,mask25,454.0,0.021824239,0.2956461,0.2956461,True
+Largest gain,Eudialyte,pair-R060035,mask25,456.0,0.025819847,0.32740858,0.32740858,True
+Largest gain,Eudialyte,pair-R060035,mask25,458.0,0.021855423,0.33692032,0.33692032,True
+Largest gain,Eudialyte,pair-R060035,mask25,460.0,0.008270984,0.36425707,0.36425707,True
+Largest gain,Eudialyte,pair-R060035,mask25,462.0,0.0016705557,0.3790128,0.3790128,True
+Largest gain,Eudialyte,pair-R060035,mask25,464.0,0.008694439,0.40920928,0.40920928,True
+Largest gain,Eudialyte,pair-R060035,mask25,466.0,0.00593285,0.4339373,0.4339373,True
+Largest gain,Eudialyte,pair-R060035,mask25,468.0,0.011348599,0.46141657,0.46141657,True
+Largest gain,Eudialyte,pair-R060035,mask25,470.0,0.0153831635,0.48004532,0.48004532,True
+Largest gain,Eudialyte,pair-R060035,mask25,472.0,0.0063638827,0.559602,0.559602,True
+Largest gain,Eudialyte,pair-R060035,mask25,474.0,0.0017302695,0.68815243,0.68815243,True
+Largest gain,Eudialyte,pair-R060035,mask25,476.0,0.00504847,0.810398,0.810398,True
+Largest gain,Eudialyte,pair-R060035,mask25,478.0,0.0017332064,0.9478909,0.9478909,True
+Largest gain,Eudialyte,pair-R060035,mask25,480.0,0.0053344117,0.9978279,0.9978279,True
+Largest gain,Eudialyte,pair-R060035,mask25,482.0,0.005751431,1.0665319,1.0665319,True
+Largest gain,Eudialyte,pair-R060035,mask25,484.0,0.005649594,0.9776763,0.9776763,True
+Largest gain,Eudialyte,pair-R060035,mask25,486.0,0.012222828,0.9432419,0.9432419,True
+Largest gain,Eudialyte,pair-R060035,mask25,488.0,0.012904434,0.8483392,0.8483392,True
+Largest gain,Eudialyte,pair-R060035,mask25,490.0,0.015322875,0.7649825,0.7649825,True
+Largest gain,Eudialyte,pair-R060035,mask25,492.0,0.020229308,0.7307471,0.7307471,True
+Largest gain,Eudialyte,pair-R060035,mask25,494.0,0.020124918,0.68279606,0.68279606,True
+Largest gain,Eudialyte,pair-R060035,mask25,496.0,0.024393734,0.6214174,0.6214174,True
+Largest gain,Eudialyte,pair-R060035,mask25,498.0,0.029726531,0.67071974,0.67071974,True
+Largest gain,Eudialyte,pair-R060035,mask25,500.0,0.033950053,0.6877479,0.6877479,True
+Largest gain,Eudialyte,pair-R060035,mask25,502.0,0.03984307,0.6923804,0.6923804,True
+Largest gain,Eudialyte,pair-R060035,mask25,504.0,0.046171326,0.71481967,0.71481967,True
+Largest gain,Eudialyte,pair-R060035,mask25,506.0,0.04783739,0.70669776,0.70669776,True
+Largest gain,Eudialyte,pair-R060035,mask25,508.0,0.05441486,0.8022733,0.8022733,True
+Largest gain,Eudialyte,pair-R060035,mask25,510.0,0.047536712,0.8914773,0.8914773,True
+Largest gain,Eudialyte,pair-R060035,mask25,512.0,0.046409,0.96062136,0.96062136,True
+Largest gain,Eudialyte,pair-R060035,mask25,514.0,0.045930676,1.0746957,1.0746957,True
+Largest gain,Eudialyte,pair-R060035,mask25,516.0,0.04922655,1.1590292,1.1590292,True
+Largest gain,Eudialyte,pair-R060035,mask25,518.0,0.048337635,1.243079,1.243079,True
+Largest gain,Eudialyte,pair-R060035,mask25,520.0,0.05118363,1.2663255,1.2663255,True
+Largest gain,Eudialyte,pair-R060035,mask25,522.0,0.05897644,1.2505159,1.2505159,True
+Largest gain,Eudialyte,pair-R060035,mask25,524.0,0.05969159,1.2244551,1.2244551,True
+Largest gain,Eudialyte,pair-R060035,mask25,526.0,0.05441268,1.0662683,1.0662683,True
+Largest gain,Eudialyte,pair-R060035,mask25,528.0,0.061301798,0.9731992,0.9731992,True
+Largest gain,Eudialyte,pair-R060035,mask25,530.0,0.06340243,0.88488585,0.88488585,True
+Largest gain,Eudialyte,pair-R060035,mask25,532.0,0.070794605,0.8431523,0.8431523,True
+Largest gain,Eudialyte,pair-R060035,mask25,534.0,0.0732405,0.83054024,0.83054024,True
+Largest gain,Eudialyte,pair-R060035,mask25,536.0,0.093245395,0.6834502,0.6834502,True
+Largest gain,Eudialyte,pair-R060035,mask25,538.0,0.099870324,0.68508255,0.68508255,True
+Largest gain,Eudialyte,pair-R060035,mask25,540.0,0.11993888,0.69153273,0.69153273,True
+Largest gain,Eudialyte,pair-R060035,mask25,542.0,0.1380528,0.657904,0.657904,True
+Largest gain,Eudialyte,pair-R060035,mask25,544.0,0.177397,0.7362222,0.7362222,True
+Largest gain,Eudialyte,pair-R060035,mask25,546.0,0.20553415,0.70403415,0.70403415,True
+Largest gain,Eudialyte,pair-R060035,mask25,548.0,0.24855623,0.6814851,0.6814851,True
+Largest gain,Eudialyte,pair-R060035,mask25,550.0,0.31398588,0.7082312,0.7082312,True
+Largest gain,Eudialyte,pair-R060035,mask25,552.0,0.38332474,0.6527327,0.6527327,True
+Largest gain,Eudialyte,pair-R060035,mask25,554.0,0.46638396,0.7187311,0.7187311,True
+Largest gain,Eudialyte,pair-R060035,mask25,556.0,0.55037504,0.7406046,0.7406046,True
+Largest gain,Eudialyte,pair-R060035,mask25,558.0,0.6268145,0.7136646,0.7136646,True
+Largest gain,Eudialyte,pair-R060035,mask25,560.0,0.7307781,0.788893,0.788893,True
+Largest gain,Eudialyte,pair-R060035,mask25,562.0,0.851452,0.6834651,0.6834651,True
+Largest gain,Eudialyte,pair-R060035,mask25,564.0,0.9608443,0.7257091,0.7257091,True
+Largest gain,Eudialyte,pair-R060035,mask25,566.0,1.0,0.73461396,0.73461396,True
+Largest gain,Eudialyte,pair-R060035,mask25,568.0,0.92638296,0.73879755,0.73879755,True
+Largest gain,Eudialyte,pair-R060035,mask25,570.0,0.7694096,0.77266824,0.77266824,True
+Largest gain,Eudialyte,pair-R060035,mask25,572.0,0.5936176,0.74159443,0.74159443,True
+Largest gain,Eudialyte,pair-R060035,mask25,574.0,0.43633592,0.71754336,0.71754336,True
+Largest gain,Eudialyte,pair-R060035,mask25,576.0,0.31760287,0.61995447,0.61995447,True
+Largest gain,Eudialyte,pair-R060035,mask25,578.0,0.24504325,0.5720181,0.5720181,True
+Largest gain,Eudialyte,pair-R060035,mask25,580.0,0.19189692,0.494145,0.494145,True
+Largest gain,Eudialyte,pair-R060035,mask25,582.0,0.16320588,0.46220225,0.46220225,True
+Largest gain,Eudialyte,pair-R060035,mask25,584.0,0.15145476,0.32423353,0.32423353,True
+Largest gain,Eudialyte,pair-R060035,mask25,586.0,0.14689782,0.24848154,0.24848154,True
+Largest gain,Eudialyte,pair-R060035,mask25,588.0,0.15168618,0.19308521,0.19308521,True
+Largest gain,Eudialyte,pair-R060035,mask25,590.0,0.1552424,0.14749105,0.14749105,True
+Largest gain,Eudialyte,pair-R060035,mask25,592.0,0.17450716,0.1678433,0.1678433,True
+Largest gain,Eudialyte,pair-R060035,mask25,594.0,0.20006746,0.14272448,0.14272448,True
+Largest gain,Eudialyte,pair-R060035,mask25,596.0,0.2210832,0.14916705,0.14916705,True
+Largest gain,Eudialyte,pair-R060035,mask25,598.0,0.246825,0.12251142,0.12251142,True
+Largest gain,Eudialyte,pair-R060035,mask25,600.0,0.2715951,0.22272353,0.22272353,True
+Largest gain,Eudialyte,pair-R060035,mask25,602.0,0.2820023,0.1997507,0.1997507,True
+Largest gain,Eudialyte,pair-R060035,mask25,604.0,0.2861058,0.17746493,0.17746493,True
+Largest gain,Eudialyte,pair-R060035,mask25,606.0,0.28676772,0.20001051,0.20001051,True
+Largest gain,Eudialyte,pair-R060035,mask25,608.0,0.26687777,0.25783262,0.25783262,True
+Largest gain,Eudialyte,pair-R060035,mask25,610.0,0.24693222,0.365223,0.365223,True
+Largest gain,Eudialyte,pair-R060035,mask25,612.0,0.21342896,0.42956796,0.42956796,True
+Largest gain,Eudialyte,pair-R060035,mask25,614.0,0.18712234,0.4630911,0.4630911,True
+Largest gain,Eudialyte,pair-R060035,mask25,616.0,0.15223992,0.6900263,0.6900263,True
+Largest gain,Eudialyte,pair-R060035,mask25,618.0,0.12738806,0.827946,0.827946,True
+Largest gain,Eudialyte,pair-R060035,mask25,620.0,0.106661506,0.8696277,0.8696277,True
+Largest gain,Eudialyte,pair-R060035,mask25,622.0,0.08909971,1.0417266,1.0417266,True
+Largest gain,Eudialyte,pair-R060035,mask25,624.0,0.079587124,1.093343,1.093343,True
+Largest gain,Eudialyte,pair-R060035,mask25,626.0,0.0665532,1.0669348,1.0669348,True
+Largest gain,Eudialyte,pair-R060035,mask25,628.0,0.06081124,1.0134821,1.0134821,True
+Largest gain,Eudialyte,pair-R060035,mask25,630.0,0.051247776,0.9024929,0.9024929,True
+Largest gain,Eudialyte,pair-R060035,mask25,632.0,0.04271753,0.79828024,0.79828024,True
+Largest gain,Eudialyte,pair-R060035,mask25,634.0,0.03800653,0.6615499,0.6615499,True
+Largest gain,Eudialyte,pair-R060035,mask25,636.0,0.031195257,0.5874079,0.5874079,True
+Largest gain,Eudialyte,pair-R060035,mask25,638.0,0.018741995,0.47942814,0.47942814,True
+Largest gain,Eudialyte,pair-R060035,mask25,640.0,0.027793832,0.41261488,0.41261488,True
+Largest gain,Eudialyte,pair-R060035,mask25,642.0,0.022983909,0.3354637,0.3354637,True
+Largest gain,Eudialyte,pair-R060035,mask25,644.0,0.022925038,0.2801261,0.2801261,True
+Largest gain,Eudialyte,pair-R060035,mask25,646.0,0.027785694,0.19857086,0.19857086,True
+Largest gain,Eudialyte,pair-R060035,mask25,648.0,0.023821268,0.20616089,0.20616089,True
+Largest gain,Eudialyte,pair-R060035,mask25,650.0,0.0287186,0.21778944,0.21778944,True
+Largest gain,Eudialyte,pair-R060035,mask25,652.0,0.032292455,0.101058245,0.101058245,True
+Largest gain,Eudialyte,pair-R060035,mask25,654.0,0.03238422,0.07882541,0.07882541,True
+Largest gain,Eudialyte,pair-R060035,mask25,656.0,0.03704519,0.09195705,0.09195705,True
+Largest gain,Eudialyte,pair-R060035,mask25,658.0,0.038269322,0.087777585,0.087777585,True
+Largest gain,Eudialyte,pair-R060035,mask25,660.0,0.051008884,0.103140324,0.103140324,True
+Largest gain,Eudialyte,pair-R060035,mask25,662.0,0.04546311,0.021504909,0.021504909,True
+Largest gain,Eudialyte,pair-R060035,mask25,664.0,0.06154585,0.028084017,0.028084017,True
+Largest gain,Eudialyte,pair-R060035,mask25,666.0,0.07521236,0.012663181,0.012663181,True
+Largest gain,Eudialyte,pair-R060035,mask25,668.0,0.081243515,0.07436799,0.07436799,True
+Largest gain,Eudialyte,pair-R060035,mask25,670.0,0.092877805,0.07795885,0.07795885,True
+Largest gain,Eudialyte,pair-R060035,mask25,672.0,0.10882046,0.0670402,0.0670402,True
+Largest gain,Eudialyte,pair-R060035,mask25,674.0,0.11968933,0.06638359,0.06638359,True
+Largest gain,Eudialyte,pair-R060035,mask25,676.0,0.14584942,0.05374268,0.05374268,True
+Largest gain,Eudialyte,pair-R060035,mask25,678.0,0.1640752,0.037209317,0.037209317,True
+Largest gain,Eudialyte,pair-R060035,mask25,680.0,0.18932495,0.09691145,0.09691145,True
+Largest gain,Eudialyte,pair-R060035,mask25,682.0,0.21218218,0.03994404,0.03994404,True
+Largest gain,Eudialyte,pair-R060035,mask25,684.0,0.25102454,0.044007618,0.044007618,True
+Largest gain,Eudialyte,pair-R060035,mask25,686.0,0.28240833,0.09238136,0.09238136,True
+Largest gain,Eudialyte,pair-R060035,mask25,688.0,0.32110837,0.073336706,0.073336706,True
+Largest gain,Eudialyte,pair-R060035,mask25,690.0,0.36905304,0.038805258,0.038805258,True
+Largest gain,Eudialyte,pair-R060035,mask25,692.0,0.42073852,0.073407136,0.073407136,True
+Largest gain,Eudialyte,pair-R060035,mask25,694.0,0.47241816,0.087325096,0.087325096,True
+Largest gain,Eudialyte,pair-R060035,mask25,696.0,0.5267398,0.16256408,0.16256408,True
+Largest gain,Eudialyte,pair-R060035,mask25,698.0,0.5806689,0.20693119,0.20693119,True
+Largest gain,Eudialyte,pair-R060035,mask25,700.0,0.63865566,0.14069703,0.14069703,True
+Largest gain,Eudialyte,pair-R060035,mask25,702.0,0.6756625,0.120580025,0.120580025,True
+Largest gain,Eudialyte,pair-R060035,mask25,704.0,0.70575047,0.08350064,0.08350064,True
+Largest gain,Eudialyte,pair-R060035,mask25,706.0,0.70841473,0.14754492,0.14754492,True
+Largest gain,Eudialyte,pair-R060035,mask25,708.0,0.6702701,0.049538124,0.049538124,True
+Largest gain,Eudialyte,pair-R060035,mask25,710.0,0.61051327,0.089006186,0.089006186,True
+Largest gain,Eudialyte,pair-R060035,mask25,712.0,0.52074045,0.01829716,0.01829716,True
+Largest gain,Eudialyte,pair-R060035,mask25,714.0,0.42453298,0.03866756,0.03866756,True
+Largest gain,Eudialyte,pair-R060035,mask25,716.0,0.336864,0.061901458,0.061901458,True
+Largest gain,Eudialyte,pair-R060035,mask25,718.0,0.26966435,0.007859128,0.007859128,True
+Largest gain,Eudialyte,pair-R060035,mask25,720.0,0.21408577,0.019483436,0.019483436,True
+Largest gain,Eudialyte,pair-R060035,mask25,722.0,0.16809265,0.051619194,0.051619194,True
+Largest gain,Eudialyte,pair-R060035,mask25,724.0,0.14320408,0.14758751,0.14758751,True
+Largest gain,Eudialyte,pair-R060035,mask25,726.0,0.13242248,0.051440977,0.051440977,True
+Largest gain,Eudialyte,pair-R060035,mask25,728.0,0.12563327,0.04452302,0.04452302,True
+Largest gain,Eudialyte,pair-R060035,mask25,730.0,0.13020603,0.0075441436,0.0075441436,True
+Largest gain,Eudialyte,pair-R060035,mask25,732.0,0.13088334,0.07173706,0.07173706,True
+Largest gain,Eudialyte,pair-R060035,mask25,734.0,0.14724877,0.043456648,0.043456648,True
+Largest gain,Eudialyte,pair-R060035,mask25,736.0,0.16205965,0.06066515,0.06066515,True
+Largest gain,Eudialyte,pair-R060035,mask25,738.0,0.18090792,0.027621768,0.027621768,True
+Largest gain,Eudialyte,pair-R060035,mask25,740.0,0.19917221,0.085582,0.085582,True
+Largest gain,Eudialyte,pair-R060035,mask25,742.0,0.22044289,0.025151523,0.025151523,True
+Largest gain,Eudialyte,pair-R060035,mask25,744.0,0.22349896,0.043552574,0.043552574,True
+Largest gain,Eudialyte,pair-R060035,mask25,746.0,0.21576038,0.025315695,0.025315695,True
+Largest gain,Eudialyte,pair-R060035,mask25,748.0,0.20425038,0.07106037,0.07106037,True
+Largest gain,Eudialyte,pair-R060035,mask25,750.0,0.18294881,0.0512983,0.0512983,True
+Largest gain,Eudialyte,pair-R060035,mask25,752.0,0.16546148,0.049793385,0.049793385,True
+Largest gain,Eudialyte,pair-R060035,mask25,754.0,0.1457182,0.019221814,0.019221814,True
+Largest gain,Eudialyte,pair-R060035,mask25,756.0,0.1270691,0.0776313,0.0776313,True
+Largest gain,Eudialyte,pair-R060035,mask25,758.0,0.11926801,0.105524406,0.105524406,True
+Largest gain,Eudialyte,pair-R060035,mask25,760.0,0.103180565,0.01698555,0.01698555,True
+Largest gain,Eudialyte,pair-R060035,mask25,762.0,0.09885849,0.06078852,0.06078852,True
+Largest gain,Eudialyte,pair-R060035,mask25,764.0,0.08059943,0.038729876,0.038729876,True
+Largest gain,Eudialyte,pair-R060035,mask25,766.0,0.08186505,0.052690413,0.052690413,True
+Largest gain,Eudialyte,pair-R060035,mask25,768.0,0.06998466,0.051222235,0.051222235,True
+Largest gain,Eudialyte,pair-R060035,mask25,770.0,0.0694851,0.056040123,0.056040123,True
+Largest gain,Eudialyte,pair-R060035,mask25,772.0,0.072923854,0.06536093,0.06536093,True
+Largest gain,Eudialyte,pair-R060035,mask25,774.0,0.064075395,0.049778648,0.049778648,True
+Largest gain,Eudialyte,pair-R060035,mask25,776.0,0.057394087,0.03684368,0.03684368,True
+Largest gain,Eudialyte,pair-R060035,mask25,778.0,0.05330317,0.032792024,0.032792024,True
+Largest gain,Eudialyte,pair-R060035,mask25,780.0,0.04615167,0.029665552,0.029665552,True
+Largest gain,Eudialyte,pair-R060035,mask25,782.0,0.04025696,0.026602825,0.026602825,True
+Largest gain,Eudialyte,pair-R060035,mask25,784.0,0.03666569,0.041615494,0.041615494,True
+Largest gain,Eudialyte,pair-R060035,mask25,786.0,0.038645085,0.045469373,0.045469373,True
+Largest gain,Eudialyte,pair-R060035,mask25,788.0,0.02578008,0.075776376,0.075776376,True
+Largest gain,Eudialyte,pair-R060035,mask25,790.0,0.015952928,0.012713478,0.012713478,True
+Largest gain,Eudialyte,pair-R060035,mask25,792.0,0.015060428,0.0051002377,0.0051002377,True
+Largest gain,Eudialyte,pair-R060035,mask25,794.0,0.012124587,0.015800035,0.015800035,True
+Largest gain,Eudialyte,pair-R060035,mask25,796.0,0.0039950996,0.04893584,0.04893584,True
+Largest gain,Eudialyte,pair-R060035,mask25,798.0,0.008372186,0.09349184,0.09349184,True
+Largest gain,Eudialyte,pair-R060035,mask25,800.0,0.0028310323,0.051599536,0.051599536,True
+Largest gain,Eudialyte,pair-R060035,mask25,802.0,0.0046042586,0.05452602,0.05452602,True
+Largest gain,Eudialyte,pair-R060035,mask25,804.0,0.0060736677,0.006908848,0.006908848,True
+Largest gain,Eudialyte,pair-R060035,mask25,806.0,0.0017701138,0.026283626,0.026283626,True
+Largest gain,Eudialyte,pair-R060035,mask25,808.0,0.0051166983,0.03283583,0.03283583,True
+Largest gain,Eudialyte,pair-R060035,mask25,810.0,0.0052354094,0.03702962,0.03702962,True
+Largest gain,Eudialyte,pair-R060035,mask25,812.0,0.0025825293,0.018670576,0.018670576,True
+Largest gain,Eudialyte,pair-R060035,mask25,814.0,0.008664967,0.009249633,0.009249633,True
+Largest gain,Eudialyte,pair-R060035,mask25,816.0,0.0058123176,0.022637932,0.022637932,True
+Largest gain,Eudialyte,pair-R060035,mask25,818.0,0.009071612,0.012281369,0.012281369,True
+Largest gain,Eudialyte,pair-R060035,mask25,820.0,0.014442241,0.034465734,0.034465734,True
+Largest gain,Eudialyte,pair-R060035,mask25,822.0,0.005027065,0.06509036,0.06509036,True
+Largest gain,Eudialyte,pair-R060035,mask25,824.0,0.010970695,0.038220104,0.038220104,True
+Largest gain,Eudialyte,pair-R060035,mask25,826.0,0.010745554,0.04186221,0.04186221,True
+Largest gain,Eudialyte,pair-R060035,mask25,828.0,0.008106496,0.0045841895,0.0045841895,True
+Largest gain,Eudialyte,pair-R060035,mask25,830.0,0.0026074855,0.05210001,0.05210001,True
+Largest gain,Eudialyte,pair-R060035,mask25,832.0,0.006943518,0.033382904,0.033382904,True
+Largest gain,Eudialyte,pair-R060035,mask25,834.0,0.005781136,0.013336057,0.013336057,True
+Largest gain,Eudialyte,pair-R060035,mask25,836.0,0.0009714156,0.014865447,0.014865447,True
+Largest gain,Eudialyte,pair-R060035,mask25,838.0,0.0014370598,0.022317193,0.022317193,True
+Largest gain,Eudialyte,pair-R060035,mask25,840.0,0.007994884,0.068152815,0.068152815,True
+Largest gain,Eudialyte,pair-R060035,mask25,842.0,0.0031392549,0.07040536,0.07040536,True
+Largest gain,Eudialyte,pair-R060035,mask25,844.0,0.004118855,0.05379295,0.05379295,True
+Largest gain,Eudialyte,pair-R060035,mask25,846.0,0.0008370131,0.02770482,0.02770482,True
+Largest gain,Eudialyte,pair-R060035,mask25,848.0,0.0011460072,0.043816548,0.043816548,True
+Largest gain,Eudialyte,pair-R060035,mask25,850.0,0.00027009318,0.010811431,0.010811431,True
+Largest gain,Eudialyte,pair-R060035,mask25,852.0,0.0010738226,0.02349604,0.02349604,True
+Largest gain,Eudialyte,pair-R060035,mask25,854.0,0.0012187405,0.012372421,0.012372421,True
+Largest gain,Eudialyte,pair-R060035,mask25,856.0,0.0099067185,0.010127628,0.010127628,True
+Largest gain,Eudialyte,pair-R060035,mask25,858.0,0.010760521,0.03410647,0.03410647,True
+Largest gain,Eudialyte,pair-R060035,mask25,860.0,0.0015096754,0.060174905,0.060174905,True
+Largest gain,Eudialyte,pair-R060035,mask25,862.0,0.0022052662,0.074883305,0.074883305,True
+Largest gain,Eudialyte,pair-R060035,mask25,864.0,0.0063174446,0.04534918,0.04534918,True
+Largest gain,Eudialyte,pair-R060035,mask25,866.0,0.008671953,0.016036231,0.016036231,True
+Largest gain,Eudialyte,pair-R060035,mask25,868.0,0.0116911335,0.015480457,0.015480457,True
+Largest gain,Eudialyte,pair-R060035,mask25,870.0,0.01990316,0.020583421,0.020583421,True
+Largest gain,Eudialyte,pair-R060035,mask25,872.0,0.018865492,0.024424568,0.024424568,True
+Largest gain,Eudialyte,pair-R060035,mask25,874.0,0.028525125,0.049730524,0.049730524,True
+Largest gain,Eudialyte,pair-R060035,mask25,876.0,0.025155662,0.05853837,0.05853837,True
+Largest gain,Eudialyte,pair-R060035,mask25,878.0,0.024508988,0.04539831,0.04539831,True
+Largest gain,Eudialyte,pair-R060035,mask25,880.0,0.02776236,0.10548318,0.10548318,True
+Largest gain,Eudialyte,pair-R060035,mask25,882.0,0.03513011,0.027493618,0.027493618,True
+Largest gain,Eudialyte,pair-R060035,mask25,884.0,0.032662533,0.10627343,0.10627343,True
+Largest gain,Eudialyte,pair-R060035,mask25,886.0,0.045556884,0.073271655,0.073271655,True
+Largest gain,Eudialyte,pair-R060035,mask25,888.0,0.046373818,0.091816954,0.091816954,True
+Largest gain,Eudialyte,pair-R060035,mask25,890.0,0.04433652,0.067103416,0.067103416,True
+Largest gain,Eudialyte,pair-R060035,mask25,892.0,0.052016396,0.095104896,0.095104896,True
+Largest gain,Eudialyte,pair-R060035,mask25,894.0,0.06107603,0.062065244,0.062065244,True
+Largest gain,Eudialyte,pair-R060035,mask25,896.0,0.07411623,0.07467733,0.07467733,True
+Largest gain,Eudialyte,pair-R060035,mask25,898.0,0.08629381,0.13010766,0.13010766,True
+Largest gain,Eudialyte,pair-R060035,mask25,900.0,0.10035774,0.089959666,0.089959666,True
+Largest gain,Eudialyte,pair-R060035,mask25,902.0,0.10735478,0.102395125,0.102395125,True
+Largest gain,Eudialyte,pair-R060035,mask25,904.0,0.12497641,0.12991785,0.12991785,True
+Largest gain,Eudialyte,pair-R060035,mask25,906.0,0.13838193,0.052313812,0.052313812,True
+Largest gain,Eudialyte,pair-R060035,mask25,908.0,0.14495802,0.11927953,0.11927953,True
+Largest gain,Eudialyte,pair-R060035,mask25,910.0,0.15413485,0.073248796,0.073248796,True
+Largest gain,Eudialyte,pair-R060035,mask25,912.0,0.16156301,0.14311239,0.14311239,True
+Largest gain,Eudialyte,pair-R060035,mask25,914.0,0.16453268,0.17269282,0.17269282,True
+Largest gain,Eudialyte,pair-R060035,mask25,916.0,0.17106977,0.13170728,0.13170728,True
+Largest gain,Eudialyte,pair-R060035,mask25,918.0,0.1781205,0.1311526,0.1311526,True
+Largest gain,Eudialyte,pair-R060035,mask25,920.0,0.18177338,0.17245793,0.17245793,True
+Largest gain,Eudialyte,pair-R060035,mask25,922.0,0.19079654,0.19023179,0.19023179,True
+Largest gain,Eudialyte,pair-R060035,mask25,924.0,0.19297354,0.19451302,0.19451302,True
+Largest gain,Eudialyte,pair-R060035,mask25,926.0,0.18616448,0.18725133,0.18725133,True
+Largest gain,Eudialyte,pair-R060035,mask25,928.0,0.181438,0.21457455,0.21457455,True
+Largest gain,Eudialyte,pair-R060035,mask25,930.0,0.16479696,0.1840424,0.1840424,True
+Largest gain,Eudialyte,pair-R060035,mask25,932.0,0.15842925,0.20886838,0.20886838,True
+Largest gain,Eudialyte,pair-R060035,mask25,934.0,0.15211263,0.18315041,0.18315041,True
+Largest gain,Eudialyte,pair-R060035,mask25,936.0,0.15374793,0.25515947,0.25515947,True
+Largest gain,Eudialyte,pair-R060035,mask25,938.0,0.1563927,0.22750905,0.22750905,True
+Largest gain,Eudialyte,pair-R060035,mask25,940.0,0.15837853,0.24322753,0.24322753,True
+Largest gain,Eudialyte,pair-R060035,mask25,942.0,0.16447979,0.21381408,0.21381408,True
+Largest gain,Eudialyte,pair-R060035,mask25,944.0,0.16937527,0.2555815,0.2555815,True
+Largest gain,Eudialyte,pair-R060035,mask25,946.0,0.17405577,0.26045147,0.26045147,True
+Largest gain,Eudialyte,pair-R060035,mask25,948.0,0.18101546,0.32939163,0.32939163,True
+Largest gain,Eudialyte,pair-R060035,mask25,950.0,0.17911983,0.17324328,0.17324328,True
+Largest gain,Eudialyte,pair-R060035,mask25,952.0,0.17355451,0.24780071,0.24780071,True
+Largest gain,Eudialyte,pair-R060035,mask25,954.0,0.16954364,0.2681466,0.2681466,True
+Largest gain,Eudialyte,pair-R060035,mask25,956.0,0.16254616,0.26609075,0.26609075,True
+Largest gain,Eudialyte,pair-R060035,mask25,958.0,0.16991176,0.26954383,0.26954383,True
+Largest gain,Eudialyte,pair-R060035,mask25,960.0,0.15790759,0.2648433,0.2648433,True
+Largest gain,Eudialyte,pair-R060035,mask25,962.0,0.15464056,0.24279925,0.24279925,True
+Largest gain,Eudialyte,pair-R060035,mask25,964.0,0.15923603,0.26384816,0.26384816,True
+Largest gain,Eudialyte,pair-R060035,mask25,966.0,0.16715989,0.24466433,0.24466433,True
+Largest gain,Eudialyte,pair-R060035,mask25,968.0,0.17154312,0.243803,0.243803,True
+Largest gain,Eudialyte,pair-R060035,mask25,970.0,0.18116626,0.2409655,0.2409655,True
+Largest gain,Eudialyte,pair-R060035,mask25,972.0,0.19436215,0.27674612,0.27674612,True
+Largest gain,Eudialyte,pair-R060035,mask25,974.0,0.20840079,0.29280213,0.29280213,True
+Largest gain,Eudialyte,pair-R060035,mask25,976.0,0.22079027,0.29330403,0.29330403,True
+Largest gain,Eudialyte,pair-R060035,mask25,978.0,0.23922053,0.3247323,0.3247323,True
+Largest gain,Eudialyte,pair-R060035,mask25,980.0,0.26563612,0.34314895,0.34314895,True
+Largest gain,Eudialyte,pair-R060035,mask25,982.0,0.2859926,0.34193838,0.34193838,True
+Largest gain,Eudialyte,pair-R060035,mask25,984.0,0.30301192,0.3198619,0.3198619,True
+Largest gain,Eudialyte,pair-R060035,mask25,986.0,0.33017623,0.3227502,0.3227502,True
+Largest gain,Eudialyte,pair-R060035,mask25,988.0,0.3682511,0.36782655,0.36782655,True
+Largest gain,Eudialyte,pair-R060035,mask25,990.0,0.3874794,0.32754156,0.32754156,True
+Largest gain,Eudialyte,pair-R060035,mask25,992.0,0.41508597,0.34273845,0.34273845,True
+Largest gain,Eudialyte,pair-R060035,mask25,994.0,0.4270427,0.36837724,0.36837724,True
+Largest gain,Eudialyte,pair-R060035,mask25,996.0,0.42544892,0.39911246,0.39911246,True
+Largest gain,Eudialyte,pair-R060035,mask25,998.0,0.42973602,0.37335083,0.37335083,True
+Largest gain,Eudialyte,pair-R060035,mask25,1000.0,0.4027011,0.36709362,0.36709362,True
+Largest gain,Eudialyte,pair-R060035,mask25,1002.0,0.367472,0.43779436,0.43779436,True
+Largest gain,Eudialyte,pair-R060035,mask25,1004.0,0.33054686,0.38460585,0.38460585,True
+Largest gain,Eudialyte,pair-R060035,mask25,1006.0,0.28801754,0.35168177,0.35168177,True
+Largest gain,Eudialyte,pair-R060035,mask25,1008.0,0.25590143,0.36683136,0.36683136,True
+Largest gain,Eudialyte,pair-R060035,mask25,1010.0,0.22804922,0.35327402,0.35327402,True
+Largest gain,Eudialyte,pair-R060035,mask25,1012.0,0.20257567,0.3311997,0.3311997,True
+Largest gain,Eudialyte,pair-R060035,mask25,1014.0,0.18110079,0.29648882,0.29648882,True
+Largest gain,Eudialyte,pair-R060035,mask25,1016.0,0.16480531,0.36821997,0.36821997,True
+Largest gain,Eudialyte,pair-R060035,mask25,1018.0,0.15325703,0.3400859,0.3400859,True
+Largest gain,Eudialyte,pair-R060035,mask25,1020.0,0.15060762,0.34227747,0.34227747,True
+Largest gain,Eudialyte,pair-R060035,mask25,1022.0,0.14717728,0.33683968,0.33683968,True
+Largest gain,Eudialyte,pair-R060035,mask25,1024.0,0.14736849,0.33386472,0.33386472,True
+Largest gain,Eudialyte,pair-R060035,mask25,1026.0,0.15064098,0.37810463,0.37810463,True
+Largest gain,Eudialyte,pair-R060035,mask25,1028.0,0.15783706,0.41824305,0.41824305,True
+Largest gain,Eudialyte,pair-R060035,mask25,1030.0,0.17085345,0.3898259,0.3898259,True
+Largest gain,Eudialyte,pair-R060035,mask25,1032.0,0.17017363,0.36283988,0.36283988,True
+Largest gain,Eudialyte,pair-R060035,mask25,1034.0,0.18204208,0.39332092,0.39332092,True
+Largest gain,Eudialyte,pair-R060035,mask25,1036.0,0.19322945,0.3946486,0.3946486,True
+Largest gain,Eudialyte,pair-R060035,mask25,1038.0,0.20778385,0.35974348,0.35974348,True
+Largest gain,Eudialyte,pair-R060035,mask25,1040.0,0.21813616,0.41796988,0.41796988,True
+Largest gain,Eudialyte,pair-R060035,mask25,1042.0,0.2237545,0.42310467,0.42310467,True
+Largest gain,Eudialyte,pair-R060035,mask25,1044.0,0.2301259,0.41777962,0.41777962,True
+Largest gain,Eudialyte,pair-R060035,mask25,1046.0,0.23603538,0.39354664,0.39354664,True
+Largest gain,Eudialyte,pair-R060035,mask25,1048.0,0.23990215,0.4986355,0.4986355,True
+Largest gain,Eudialyte,pair-R060035,mask25,1050.0,0.24919507,0.4362095,0.4362095,True
+Largest gain,Eudialyte,pair-R060035,mask25,1052.0,0.2521133,0.51787597,0.51787597,True
+Largest gain,Eudialyte,pair-R060035,mask25,1054.0,0.27667654,0.51544076,0.51544076,True
+Largest gain,Eudialyte,pair-R060035,mask25,1056.0,0.28832334,0.4723943,0.4723943,True
+Largest gain,Eudialyte,pair-R060035,mask25,1058.0,0.2987624,0.5080412,0.5080412,True
+Largest gain,Eudialyte,pair-R060035,mask25,1060.0,0.32839388,0.4353258,0.4353258,True
+Largest gain,Eudialyte,pair-R060035,mask25,1062.0,0.34965733,0.53334844,0.53334844,True
+Largest gain,Eudialyte,pair-R060035,mask25,1064.0,0.3791806,0.49598125,0.49598125,True
+Largest gain,Eudialyte,pair-R060035,mask25,1066.0,0.4020261,0.55177367,0.55177367,True
+Largest gain,Eudialyte,pair-R060035,mask25,1068.0,0.4164064,0.4591643,0.4591643,True
+Largest gain,Eudialyte,pair-R060035,mask25,1070.0,0.44341043,0.50146616,0.50146616,True
+Largest gain,Eudialyte,pair-R060035,mask25,1072.0,0.4545686,0.58769244,0.58769244,True
+Largest gain,Eudialyte,pair-R060035,mask25,1074.0,0.46929368,0.5601114,0.5601114,True
+Largest gain,Eudialyte,pair-R060035,mask25,1076.0,0.48189104,0.537815,0.537815,True
+Largest gain,Eudialyte,pair-R060035,mask25,1078.0,0.5093739,0.5074195,0.5074195,True
+Largest gain,Eudialyte,pair-R060035,mask25,1080.0,0.5235908,0.51100814,0.51100814,True
+Largest gain,Eudialyte,pair-R060035,mask25,1082.0,0.56343347,0.5098842,0.5098842,True
+Largest gain,Eudialyte,pair-R060035,mask25,1084.0,0.5963765,0.4597623,0.4597623,True
+Largest gain,Eudialyte,pair-R060035,mask25,1086.0,0.6249898,0.5548849,0.5548849,True
+Largest gain,Eudialyte,pair-R060035,mask25,1088.0,0.655919,0.5417845,0.5417845,True
+Largest gain,Eudialyte,pair-R060035,mask25,1090.0,0.66735125,0.55805963,0.55805963,True
+Largest gain,Eudialyte,pair-R060035,mask25,1092.0,0.6731049,0.4882043,0.4882043,True
+Largest gain,Eudialyte,pair-R060035,mask25,1094.0,0.6460036,0.4981461,0.4981461,True
+Largest gain,Eudialyte,pair-R060035,mask25,1096.0,0.6146975,0.53156173,0.53156173,True
+Largest gain,Eudialyte,pair-R060035,mask25,1098.0,0.5417945,0.47475865,0.47475865,True
+Largest gain,Eudialyte,pair-R060035,mask25,1100.0,0.48320293,0.5078519,0.5078519,True
+Largest gain,Eudialyte,pair-R060035,mask25,1102.0,0.4072959,0.58785254,0.58785254,True
+Largest gain,Eudialyte,pair-R060035,mask25,1104.0,0.34868383,0.4804283,0.4804283,True
+Largest gain,Eudialyte,pair-R060035,mask25,1106.0,0.29685047,0.4398824,0.4398824,True
+Largest gain,Eudialyte,pair-R060035,mask25,1108.0,0.24800521,0.45743224,0.45743224,True
+Largest gain,Eudialyte,pair-R060035,mask25,1110.0,0.21597938,0.47534144,0.47534144,True
+Largest gain,Eudialyte,pair-R060035,mask25,1112.0,0.19171809,0.4987929,0.4987929,True
+Largest gain,Eudialyte,pair-R060035,mask25,1114.0,0.17886125,0.4535244,0.4535244,True
+Largest gain,Eudialyte,pair-R060035,mask25,1116.0,0.16627173,0.42484176,0.42484176,True
+Largest gain,Eudialyte,pair-R060035,mask25,1118.0,0.16299966,0.46802455,0.46802455,True
+Largest gain,Eudialyte,pair-R060035,mask25,1120.0,0.16544604,0.51786304,0.51786304,True
+Largest gain,Eudialyte,pair-R060035,mask25,1122.0,0.15930031,0.4969307,0.4969307,True
+Largest gain,Eudialyte,pair-R060035,mask25,1124.0,0.1646063,0.5191102,0.5191102,True
+Largest gain,Eudialyte,pair-R060035,mask25,1126.0,0.16577414,0.41902754,0.41902754,True
+Largest gain,Eudialyte,pair-R060035,mask25,1128.0,0.16436252,0.38168156,0.38168156,True
+Largest gain,Eudialyte,pair-R060035,mask25,1130.0,0.14988239,0.32486516,0.32486516,True
+Largest gain,Eudialyte,pair-R060035,mask25,1132.0,0.15207137,0.2888012,0.2888012,True
+Largest gain,Eudialyte,pair-R060035,mask25,1134.0,0.15123077,0.30951518,0.30951518,True
+Largest gain,Eudialyte,pair-R060035,mask25,1136.0,0.14379953,0.26030293,0.26030293,True
+Largest gain,Eudialyte,pair-R060035,mask25,1138.0,0.14413512,0.3711981,0.3711981,True
+Largest gain,Eudialyte,pair-R060035,mask25,1140.0,0.13067769,0.2440847,0.2440847,True
+Largest gain,Eudialyte,pair-R060035,mask25,1142.0,0.11902077,0.24824879,0.24824879,True
+Largest gain,Eudialyte,pair-R060035,mask25,1144.0,0.090818875,0.21307419,0.21307419,True
+Largest gain,Eudialyte,pair-R060035,mask25,1146.0,0.0781532,0.26034558,0.26034558,True
+Largest gain,Eudialyte,pair-R060035,mask25,1148.0,0.056010406,0.24047975,0.24047975,True
+Largest gain,Eudialyte,pair-R060035,mask25,1150.0,0.041686352,0.17216215,0.17216215,True
+Largest gain,Eudialyte,pair-R060035,mask25,1152.0,0.03605736,0.16919892,0.16919892,True
+Largest gain,Eudialyte,pair-R060035,mask25,1154.0,0.028868629,0.16533768,0.16533768,True
+Largest gain,Eudialyte,pair-R060035,mask25,1156.0,0.023999339,0.1605083,0.1605083,True
+Largest gain,Eudialyte,pair-R060035,mask25,1158.0,0.02354313,0.18941545,0.18941545,True
+Largest gain,Eudialyte,pair-R060035,mask25,1160.0,0.021337792,0.10785056,0.10785056,True
+Largest gain,Eudialyte,pair-R060035,mask25,1162.0,0.025227802,0.14850377,0.14850377,True
+Largest gain,Eudialyte,pair-R060035,mask25,1164.0,0.014248596,0.14690794,0.14690794,True
+Largest gain,Eudialyte,pair-R060035,mask25,1166.0,0.016830599,0.1711071,0.1711071,True
+Largest gain,Eudialyte,pair-R060035,mask25,1168.0,0.0071968245,0.15335643,0.15335643,True
+Largest gain,Eudialyte,pair-R060035,mask25,1170.0,0.006629576,0.1393706,0.1393706,True
+Largest gain,Eudialyte,pair-R060035,mask25,1172.0,0.0006858685,0.19337347,0.19337347,True
+Largest gain,Eudialyte,pair-R060035,mask25,1174.0,0.0046599694,0.1607658,0.1607658,True
+Largest gain,Eudialyte,pair-R060035,mask25,1176.0,0.0021273128,0.12491074,0.12491074,True
+Largest gain,Eudialyte,pair-R060035,mask25,1178.0,0.0023540484,0.12096138,0.12096138,True
+Largest gain,Eudialyte,pair-R060035,mask25,1180.0,0.0036620044,0.13305351,0.13305351,True
+Largest gain,Eudialyte,pair-R060035,mask25,1182.0,0.0015847702,0.119827986,0.119827986,True
+Largest gain,Eudialyte,pair-R060035,mask25,1184.0,0.0048898906,0.15516245,0.15516245,True
+Largest gain,Eudialyte,pair-R060035,mask25,1186.0,0.006928423,0.13455687,0.13455687,True
+Largest gain,Eudialyte,pair-R060035,mask25,1188.0,0.0014609166,0.11219309,0.11219309,True
+Largest gain,Eudialyte,pair-R060035,mask25,1190.0,0.007767525,0.10675492,0.10675492,True
+Largest gain,Eudialyte,pair-R060035,mask25,1192.0,0.0038061643,0.06538626,0.06538626,True
+Largest gain,Eudialyte,pair-R060035,mask25,1194.0,0.0026835748,0.07587182,0.07587182,True
+Largest gain,Eudialyte,pair-R060035,mask25,1196.0,0.003856901,0.076178044,0.076178044,True
+Largest gain,Eudialyte,pair-R060035,mask25,1198.0,0.00067878386,0.09335185,0.09335185,True
+Largest gain,Eudialyte,pair-R060035,mask25,1200.0,0.00067072175,0.07457106,0.07457106,True
+Largest gain,Eudialyte,pair-R060035,mask25,1202.0,0.003770155,0.02983369,0.02983369,True
+Largest gain,Eudialyte,pair-R060035,mask25,1204.0,0.0048834765,0.020228907,0.020228907,True
+Largest gain,Eudialyte,pair-R060035,mask25,1206.0,0.0013300636,0.034034163,0.034034163,True
+Largest gain,Eudialyte,pair-R060035,mask25,1208.0,0.011955524,0.02526576,0.02526576,True
+Largest gain,Eudialyte,pair-R060035,mask25,1210.0,0.0062036193,0.0177577,0.0177577,True
+Largest gain,Eudialyte,pair-R060035,mask25,1212.0,0.0091381995,0.0025391302,0.0025391302,True
+Largest gain,Eudialyte,pair-R060035,mask25,1214.0,0.0042773723,0.00021731532,0.00021731532,True
+Largest gain,Eudialyte,pair-R060035,mask25,1216.0,0.0063818065,0.020335093,0.020335093,True
+Largest gain,Eudialyte,pair-R060035,mask25,1218.0,0.0025446664,0.011662344,0.011662344,True
+Largest gain,Eudialyte,pair-R060035,mask25,1220.0,0.0015123626,0.044141393,0.044141393,True
+Largest gain,Eudialyte,pair-R060035,mask25,1222.0,0.008472783,0.07555469,0.07555469,True
+Largest gain,Eudialyte,pair-R060035,mask25,1224.0,0.009271332,0.03650956,0.03650956,True
+Largest gain,Eudialyte,pair-R060035,mask25,1226.0,0.0046782587,0.0070031257,0.0070031257,True
+Largest gain,Eudialyte,pair-R060035,mask25,1228.0,0.008923033,0.10193143,0.10193143,True
+Largest gain,Eudialyte,pair-R060035,mask25,1230.0,0.0025976475,0.06330518,0.06330518,True
+Largest gain,Eudialyte,pair-R060035,mask25,1232.0,0.0027011093,0.027184458,0.027184458,True
+Largest gain,Eudialyte,pair-R060035,mask25,1234.0,0.0040010293,0.002868508,0.002868508,True
+Largest gain,Eudialyte,pair-R060035,mask25,1236.0,0.001827459,0.024361998,0.024361998,True
+Largest gain,Eudialyte,pair-R060035,mask25,1238.0,0.0033841727,0.030098062,0.030098062,True
+Largest gain,Eudialyte,pair-R060035,mask25,1240.0,0.005580026,0.011908883,0.011908883,True
+Largest gain,Eudialyte,pair-R060035,mask25,1242.0,0.0076829833,0.03728416,0.03728416,True
+Largest gain,Eudialyte,pair-R060035,mask25,1244.0,0.0027291554,0.033534646,0.033534646,True
+Largest gain,Eudialyte,pair-R060035,mask25,1246.0,0.0032284295,0.0140269045,0.0140269045,True
+Largest gain,Eudialyte,pair-R060035,mask25,1248.0,0.00052764185,0.034476288,0.034476288,True
+Largest gain,Eudialyte,pair-R060035,mask25,1250.0,0.0027361123,0.033653006,0.033653006,True
+Largest gain,Eudialyte,pair-R060035,mask25,1252.0,0.0012454345,0.03821839,0.03821839,True
+Largest gain,Eudialyte,pair-R060035,mask25,1254.0,0.005303705,0.0584226,0.0584226,True
+Largest gain,Eudialyte,pair-R060035,mask25,1256.0,0.0013298418,0.044969916,0.044969916,True
+Largest gain,Eudialyte,pair-R060035,mask25,1258.0,0.0,0.05890516,0.05890516,True
+Largest gain,Eudialyte,pair-R060035,mask25,1260.0,0.005177649,0.099470206,0.099470206,True
+Largest gain,Eudialyte,pair-R060035,mask25,1262.0,0.0022549652,0.10552882,0.10552882,True
+Largest gain,Eudialyte,pair-R060035,mask25,1264.0,0.009098689,0.0784407,0.0784407,True
+Largest gain,Eudialyte,pair-R060035,mask25,1266.0,0.009609887,0.034763686,0.034763686,True
+Largest gain,Eudialyte,pair-R060035,mask25,1268.0,0.0063432017,0.04807218,0.04807218,True
+Largest gain,Eudialyte,pair-R060035,mask25,1270.0,0.0056096925,0.013455342,0.013455342,True
+Largest gain,Eudialyte,pair-R060035,mask25,1272.0,0.0049796514,0.04544895,0.04544895,True
+Largest gain,Eudialyte,pair-R060035,mask25,1274.0,0.0004504029,0.04022962,0.04022962,True
+Largest gain,Eudialyte,pair-R060035,mask25,1276.0,0.00515246,0.08395339,0.08395339,True
+Largest gain,Eudialyte,pair-R060035,mask25,1278.0,0.006197375,0.0384573,0.0384573,True
+Largest gain,Eudialyte,pair-R060035,mask25,1280.0,0.0033240288,0.014226481,0.014226481,True
+Largest gain,Eudialyte,pair-R060035,mask25,1282.0,0.0023730067,0.21967548,0.21967548,True
+Largest gain,Eudialyte,pair-R060035,mask25,1284.0,0.005084388,0.03478827,0.034666482,True
+Largest gain,Eudialyte,pair-R060035,mask25,1286.0,0.0020399932,0.14967726,0.14722572,True
+Largest gain,Eudialyte,pair-R060035,mask25,1288.0,0.004590487,0.060115315,0.05803413,True
+Largest gain,Eudialyte,pair-R060035,mask25,1290.0,0.0033847827,0.05682485,0.053258844,True
+Largest gain,Eudialyte,pair-R060035,mask25,1292.0,0.00870457,0.050614018,0.045556486,True
+Largest gain,Eudialyte,pair-R060035,mask25,1294.0,0.007332199,0.017676014,0.01537802,True
+Largest gain,Eudialyte,pair-R060035,mask25,1296.0,0.01107903,0.03489944,0.028543143,True
+Largest gain,Eudialyte,pair-R060035,mask25,1298.0,0.011772624,0.041826874,0.03207489,True
+Largest gain,Eudialyte,pair-R060035,mask25,1300.0,0.0045402297,0.04930703,0.035883773,True
+Largest gain,Eudialyte,pair-R060035,mask25,1302.0,0.0025947054,0.077861235,0.050408095,True
+Largest gain,Eudialyte,pair-R060035,mask25,1304.0,0.0079542855,0.014981227,0.011050461,True
+Largest gain,Eudialyte,pair-R060035,mask25,1306.0,0.007531373,0.091189355,0.047630332,True
+Largest gain,Eudialyte,pair-R060035,mask25,1308.0,0.006756505,0.07978952,0.036110565,True
+Largest gain,Eudialyte,pair-R060035,mask25,1310.0,0.013709422,0.068877354,0.029779375,True
+Largest gain,Eudialyte,pair-R060035,mask25,1312.0,0.0068724155,0.04481899,0.015960589,True
+Largest gain,Eudialyte,pair-R060035,mask25,1314.0,0.004432907,0.09073611,0.025019623,True
+Largest gain,Eudialyte,pair-R060035,mask25,1316.0,0.014764853,0.08366376,0.01803824,True
+Largest gain,Eudialyte,pair-R060035,mask25,1318.0,0.0067561376,0.11526687,0.018560223,True
+Largest gain,Eudialyte,pair-R060035,mask25,1320.0,0.018229596,0.14103158,0.017693488,True
+Largest gain,Eudialyte,pair-R060035,mask25,1322.0,0.006184873,0.16396955,0.0132587245,True
+Largest gain,Eudialyte,pair-R060035,mask25,1324.0,0.011152905,0.080425076,0.004415574,True
+Largest gain,Eudialyte,pair-R060035,mask25,1326.0,0.0059066876,0.17773017,0.004486476,True
+Largest gain,Eudialyte,pair-R060035,mask25,1328.0,0.016782513,0.07397688,0.004631059,True
+Largest gain,Eudialyte,pair-R060035,mask25,1330.0,0.009913104,0.0445597,0.0014625555,True
+Largest gain,Eudialyte,pair-R060035,mask25,1332.0,0.017018903,0.08353342,0.0012619946,True
+Largest gain,Eudialyte,pair-R060035,mask25,1334.0,0.011390874,0.13743046,0.003931368,True
+Largest gain,Eudialyte,pair-R060035,mask25,1336.0,0.0059503126,0.15759808,0.0009305666,True
+Largest gain,Eudialyte,pair-R060035,mask25,1338.0,0.0071936124,0.14553255,0.002628426,True
+Largest gain,Eudialyte,pair-R060035,mask25,1340.0,0.012408331,0.108878836,0.0029103528,True
+Largest gain,Eudialyte,pair-R060035,mask25,1342.0,0.0134576,0.16436939,0.0027223297,True
+Largest gain,Eudialyte,pair-R060035,mask25,1344.0,0.01017098,0.13758576,0.0025138855,True
+Largest gain,Eudialyte,pair-R060035,mask25,1346.0,0.013729756,0.14854868,0.0018070099,True
+Largest gain,Eudialyte,pair-R060035,mask25,1348.0,0.010157451,0.09079242,0.0027671535,True
+Largest gain,Eudialyte,pair-R060035,mask25,1350.0,0.013337014,0.104502164,0.0068290103,True
+Largest gain,Eudialyte,pair-R060035,mask25,1352.0,0.008222396,0.14049123,0.0059561264,True
+Largest gain,Eudialyte,pair-R060035,mask25,1354.0,0.008063222,0.11702855,0.0033986964,True
+Largest gain,Eudialyte,pair-R060035,mask25,1356.0,0.009724931,0.022684136,0.004895156,True
+Largest gain,Eudialyte,pair-R060035,mask25,1358.0,0.0089688115,0.08445006,0.008287416,True
+Largest gain,Eudialyte,pair-R060035,mask25,1360.0,0.008397768,0.078844056,0.0024154733,True
+Largest gain,Eudialyte,pair-R060035,mask25,1362.0,0.011215681,0.083208025,0.004811805,True
+Largest gain,Eudialyte,pair-R060035,mask25,1364.0,0.012872787,0.04203011,0.005346351,True
+Largest gain,Eudialyte,pair-R060035,mask25,1366.0,0.009747422,0.14882888,0.0063505606,True
+Largest gain,Eudialyte,pair-R060035,mask25,1368.0,0.0095404135,0.072849944,0.0030537168,True
+Largest gain,Eudialyte,pair-R060035,mask25,1370.0,0.0057423757,0.08842868,0.0044761673,True
+Largest gain,Eudialyte,pair-R060035,mask25,1372.0,0.008472974,0.10020731,0.006687499,True
+Largest gain,Eudialyte,pair-R060035,mask25,1374.0,0.007746875,0.118916,0.005964709,True
+Largest gain,Eudialyte,pair-R060035,mask25,1376.0,0.0031400411,0.13083638,0.003444734,True
+Largest gain,Eudialyte,pair-R060035,mask25,1378.0,0.011121008,0.11218142,0.013020487,True
+Largest gain,Eudialyte,pair-R060035,mask25,1380.0,0.009226885,0.112814,0.0062830155,True
+Largest gain,Eudialyte,pair-R060035,mask25,1382.0,0.0047102305,0.042002503,0.008698115,True
+Largest gain,Eudialyte,pair-R060035,mask25,1384.0,0.010840299,0.07152746,0.01025856,True
+Largest gain,Eudialyte,pair-R060035,mask25,1386.0,0.0044271587,0.14194512,0.02486818,True
+Largest gain,Eudialyte,pair-R060035,mask25,1388.0,0.0006590371,0.17196454,0.04173192,True
+Largest gain,Eudialyte,pair-R060035,mask25,1390.0,0.0036229694,0.16311227,0.04630893,True
+Largest gain,Eudialyte,pair-R060035,mask25,1392.0,0.0046027983,0.12686403,0.04840313,True
+Largest gain,Eudialyte,pair-R060035,mask25,1394.0,0.0033915667,0.10829678,0.050424304,True
+Largest gain,Eudialyte,pair-R060035,mask25,1396.0,0.0038616364,0.15036356,0.077617146,True
+Largest gain,Eudialyte,pair-R060035,mask25,1398.0,0.0034443496,0.13926569,0.08632386,True
+Largest gain,Eudialyte,pair-R060035,mask25,1400.0,0.0018980254,0.13037683,0.09106352,True
+Largest gain,Eudialyte,pair-R060035,mask25,1402.0,0.0006082335,0.1372295,0.10545003,True
+Largest gain,Eudialyte,pair-R060035,mask25,1404.0,0.0060602813,0.08397766,0.073547,True
+Largest gain,Eudialyte,pair-R060035,mask25,1406.0,0.009788527,0.10036038,0.09548753,True
+Largest gain,Eudialyte,pair-R060035,mask25,1408.0,0.010137949,0.101520285,0.09787981,True
+Largest gain,Eudialyte,pair-R060035,mask25,1410.0,0.007390965,0.12148433,0.11508073,True
+Largest gain,Eudialyte,pair-R060035,mask25,1412.0,0.0036195775,0.13095488,0.12578851,True
+Largest gain,Eudialyte,pair-R060035,mask25,1414.0,0.0077097886,0.08049788,0.07863753,True
+Largest gain,Eudialyte,pair-R060035,mask25,1416.0,0.0056246063,0.08396596,0.0829061,True
+Largest gain,Eudialyte,pair-R060035,mask25,1418.0,0.0110360775,0.111793876,0.11120956,True
+Largest gain,Eudialyte,pair-R060035,mask25,1420.0,0.009370312,0.05607085,0.05595161,True
+Largest gain,Eudialyte,pair-R060035,mask25,1422.0,0.013149081,0.16982783,0.1697239,True
+Largest gain,Eudialyte,pair-R060035,mask25,1424.0,0.007254531,0.063183986,0.0631803,True
+Largest gain,Eudialyte,pair-R060035,mask25,1426.0,0.009825581,0.052919213,0.052919213,True
+Largest gain,Eudialyte,pair-R060035,mask25,1428.0,0.014458435,0.0180276,0.0180276,True
+Median,Hausmannite,pair-R040091,mask25,180.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,182.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,184.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,186.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,188.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,190.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,192.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,194.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,196.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,198.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,200.0,,,,False
+Median,Hausmannite,pair-R040091,mask25,202.0,0.009118445,0.0066645877,0.0066645877,True
+Median,Hausmannite,pair-R040091,mask25,204.0,0.010034935,0.007210794,0.007210794,True
+Median,Hausmannite,pair-R040091,mask25,206.0,0.02182622,0.007907472,0.007907472,True
+Median,Hausmannite,pair-R040091,mask25,208.0,0.0075763743,0.009131482,0.009131482,True
+Median,Hausmannite,pair-R040091,mask25,210.0,0.0017297891,0.011084482,0.011084482,True
+Median,Hausmannite,pair-R040091,mask25,212.0,0.003875113,0.013868208,0.013868208,True
+Median,Hausmannite,pair-R040091,mask25,214.0,0.017306784,0.018583808,0.018583808,True
+Median,Hausmannite,pair-R040091,mask25,216.0,0.019837353,0.02633478,0.02633478,True
+Median,Hausmannite,pair-R040091,mask25,218.0,0.021666324,0.03812187,0.03812187,True
+Median,Hausmannite,pair-R040091,mask25,220.0,0.018314213,0.052477725,0.052477725,True
+Median,Hausmannite,pair-R040091,mask25,222.0,0.011939234,0.06314554,0.06314554,True
+Median,Hausmannite,pair-R040091,mask25,224.0,0.013853195,0.06224638,0.06224638,True
+Median,Hausmannite,pair-R040091,mask25,226.0,0.010492773,0.048920322,0.048920322,True
+Median,Hausmannite,pair-R040091,mask25,228.0,0.021063343,0.03297636,0.03297636,True
+Median,Hausmannite,pair-R040091,mask25,230.0,0.014692519,0.021633562,0.021633562,True
+Median,Hausmannite,pair-R040091,mask25,232.0,0.017011434,0.014055682,0.014055682,True
+Median,Hausmannite,pair-R040091,mask25,234.0,0.03234343,0.009021133,0.009021133,True
+Median,Hausmannite,pair-R040091,mask25,236.0,0.025605936,0.006233905,0.006233905,True
+Median,Hausmannite,pair-R040091,mask25,238.0,0.016822534,0.0044233077,0.0044233077,True
+Median,Hausmannite,pair-R040091,mask25,240.0,0.0188251,0.0030725563,0.0030725563,True
+Median,Hausmannite,pair-R040091,mask25,242.0,0.02864053,0.00231848,0.00231848,True
+Median,Hausmannite,pair-R040091,mask25,244.0,0.018086018,0.001969238,0.001969238,True
+Median,Hausmannite,pair-R040091,mask25,246.0,0.026697367,0.0018136188,0.0018136188,True
+Median,Hausmannite,pair-R040091,mask25,248.0,0.014365079,0.0019964455,0.0019964455,True
+Median,Hausmannite,pair-R040091,mask25,250.0,0.010840575,0.002120438,0.002120438,True
+Median,Hausmannite,pair-R040091,mask25,252.0,0.008734635,0.0020856892,0.0020856892,True
+Median,Hausmannite,pair-R040091,mask25,254.0,0.010976183,0.0018343973,0.0018343973,True
+Median,Hausmannite,pair-R040091,mask25,256.0,0.0062520523,0.0015047961,0.0015047961,True
+Median,Hausmannite,pair-R040091,mask25,258.0,0.017709553,0.0014474399,0.0014474399,True
+Median,Hausmannite,pair-R040091,mask25,260.0,0.005893879,0.0011317857,0.0011317857,True
+Median,Hausmannite,pair-R040091,mask25,262.0,0.003206499,0.000981943,0.000981943,True
+Median,Hausmannite,pair-R040091,mask25,264.0,0.0011658234,0.00076180114,0.00076180114,True
+Median,Hausmannite,pair-R040091,mask25,266.0,0.0021379928,0.0005769145,0.0005769145,True
+Median,Hausmannite,pair-R040091,mask25,268.0,0.008279901,0.0005467638,0.0005467638,True
+Median,Hausmannite,pair-R040091,mask25,270.0,0.011821646,0.00045109986,0.00045109986,True
+Median,Hausmannite,pair-R040091,mask25,272.0,0.021992147,0.00046144845,0.00046144845,True
+Median,Hausmannite,pair-R040091,mask25,274.0,0.024490872,0.00051868445,0.00051868445,True
+Median,Hausmannite,pair-R040091,mask25,276.0,0.02536606,0.00057363167,0.00057363167,True
+Median,Hausmannite,pair-R040091,mask25,278.0,0.02388315,0.000701495,0.000701495,True
+Median,Hausmannite,pair-R040091,mask25,280.0,0.024914911,0.0008420552,0.0008420552,True
+Median,Hausmannite,pair-R040091,mask25,282.0,0.021492176,0.0011658663,0.0011658663,True
+Median,Hausmannite,pair-R040091,mask25,284.0,0.027836325,0.0016649411,0.0016649411,True
+Median,Hausmannite,pair-R040091,mask25,286.0,0.02663578,0.0024622993,0.0024622993,True
+Median,Hausmannite,pair-R040091,mask25,288.0,0.01803684,0.0035190415,0.0035190415,True
+Median,Hausmannite,pair-R040091,mask25,290.0,0.0138667775,0.0042468845,0.0042468845,True
+Median,Hausmannite,pair-R040091,mask25,292.0,0.010865294,0.0044773244,0.0044773244,True
+Median,Hausmannite,pair-R040091,mask25,294.0,0.016659556,0.004607022,0.004607022,True
+Median,Hausmannite,pair-R040091,mask25,296.0,0.020813663,0.0052359216,0.0052359216,True
+Median,Hausmannite,pair-R040091,mask25,298.0,0.030245684,0.0059125246,0.0059125246,True
+Median,Hausmannite,pair-R040091,mask25,300.0,0.0427916,0.0068706926,0.0068706926,True
+Median,Hausmannite,pair-R040091,mask25,302.0,0.05246473,0.0075248694,0.0075248694,True
+Median,Hausmannite,pair-R040091,mask25,304.0,0.05332476,0.0069484464,0.0069484464,True
+Median,Hausmannite,pair-R040091,mask25,306.0,0.060939614,0.0054071974,0.0054071974,True
+Median,Hausmannite,pair-R040091,mask25,308.0,0.0630988,0.0040672924,0.0040672924,True
+Median,Hausmannite,pair-R040091,mask25,310.0,0.06670909,0.003019552,0.003019552,True
+Median,Hausmannite,pair-R040091,mask25,312.0,0.05692548,0.0023023358,0.0023023358,True
+Median,Hausmannite,pair-R040091,mask25,314.0,0.05147603,0.0017894019,0.0017894019,True
+Median,Hausmannite,pair-R040091,mask25,316.0,0.045301232,0.0016462879,0.0016462879,True
+Median,Hausmannite,pair-R040091,mask25,318.0,0.028376348,0.0016535136,0.0016535136,True
+Median,Hausmannite,pair-R040091,mask25,320.0,0.014702436,0.0016840068,0.0016840068,True
+Median,Hausmannite,pair-R040091,mask25,322.0,0.016159117,0.0019156894,0.0019156894,True
+Median,Hausmannite,pair-R040091,mask25,324.0,0.025739783,0.0022751656,0.0022751656,True
+Median,Hausmannite,pair-R040091,mask25,326.0,0.017841263,0.0030653572,0.0030653572,True
+Median,Hausmannite,pair-R040091,mask25,328.0,0.01077405,0.0036814488,0.0036814488,True
+Median,Hausmannite,pair-R040091,mask25,330.0,0.005634575,0.004585194,0.004585194,True
+Median,Hausmannite,pair-R040091,mask25,332.0,0.0007767591,0.0051943343,0.0051943343,True
+Median,Hausmannite,pair-R040091,mask25,334.0,0.008537559,0.0049744914,0.0049744914,True
+Median,Hausmannite,pair-R040091,mask25,336.0,0.010250673,0.0042362846,0.0042362846,True
+Median,Hausmannite,pair-R040091,mask25,338.0,0.015283818,0.003415981,0.003415981,True
+Median,Hausmannite,pair-R040091,mask25,340.0,0.009885649,0.0031606804,0.0031606804,True
+Median,Hausmannite,pair-R040091,mask25,342.0,0.0076466775,0.0032290956,0.0032290956,True
+Median,Hausmannite,pair-R040091,mask25,344.0,0.0017823867,0.0034310657,0.0034310657,True
+Median,Hausmannite,pair-R040091,mask25,346.0,0.0066450383,0.004180335,0.004180335,True
+Median,Hausmannite,pair-R040091,mask25,348.0,0.011924838,0.0048330543,0.0048330543,True
+Median,Hausmannite,pair-R040091,mask25,350.0,0.016897717,0.0056579597,0.0056579597,True
+Median,Hausmannite,pair-R040091,mask25,352.0,0.023418626,0.006100467,0.006100467,True
+Median,Hausmannite,pair-R040091,mask25,354.0,0.023457183,0.0059223953,0.0059223953,True
+Median,Hausmannite,pair-R040091,mask25,356.0,0.029964717,0.0057713133,0.0057713133,True
+Median,Hausmannite,pair-R040091,mask25,358.0,0.032808226,0.0054371394,0.0054371394,True
+Median,Hausmannite,pair-R040091,mask25,360.0,0.03707208,0.0054676873,0.0054676873,True
+Median,Hausmannite,pair-R040091,mask25,362.0,0.044451296,0.0059974696,0.0059974696,True
+Median,Hausmannite,pair-R040091,mask25,364.0,0.048446506,0.0075319633,0.0075319633,True
+Median,Hausmannite,pair-R040091,mask25,366.0,0.050403606,0.010099611,0.010099611,True
+Median,Hausmannite,pair-R040091,mask25,368.0,0.05030903,0.013113192,0.013113192,True
+Median,Hausmannite,pair-R040091,mask25,370.0,0.036099203,0.014291579,0.014291579,True
+Median,Hausmannite,pair-R040091,mask25,372.0,0.028055746,0.01255524,0.01255524,True
+Median,Hausmannite,pair-R040091,mask25,374.0,0.02490514,0.00984635,0.00984635,True
+Median,Hausmannite,pair-R040091,mask25,376.0,0.020943375,0.00761595,0.00761595,True
+Median,Hausmannite,pair-R040091,mask25,378.0,0.020855723,0.0059411135,0.0059411135,True
+Median,Hausmannite,pair-R040091,mask25,380.0,0.007957536,0.004947952,0.004947952,True
+Median,Hausmannite,pair-R040091,mask25,382.0,0.007980506,0.0042694695,0.0042694695,True
+Median,Hausmannite,pair-R040091,mask25,384.0,0.004737709,0.00408486,0.00408486,True
+Median,Hausmannite,pair-R040091,mask25,386.0,0.005726108,0.004239946,0.004239946,True
+Median,Hausmannite,pair-R040091,mask25,388.0,0.0037653865,0.0048823976,0.0048823976,True
+Median,Hausmannite,pair-R040091,mask25,390.0,0.0009363989,0.0059172534,0.0059172534,True
+Median,Hausmannite,pair-R040091,mask25,392.0,0.0024061603,0.00715624,0.00715624,True
+Median,Hausmannite,pair-R040091,mask25,394.0,0.0010021485,0.0077709984,0.0077709984,True
+Median,Hausmannite,pair-R040091,mask25,396.0,0.007044697,0.0063503874,0.0063503874,True
+Median,Hausmannite,pair-R040091,mask25,398.0,0.010303766,0.0046735974,0.0046735974,True
+Median,Hausmannite,pair-R040091,mask25,400.0,0.008540911,0.0032962866,0.0032962866,True
+Median,Hausmannite,pair-R040091,mask25,402.0,0.0011369722,0.0024700302,0.0024700302,True
+Median,Hausmannite,pair-R040091,mask25,404.0,0.0011208111,0.0020119227,0.0020119227,True
+Median,Hausmannite,pair-R040091,mask25,406.0,0.004572489,0.0018088263,0.0018088263,True
+Median,Hausmannite,pair-R040091,mask25,408.0,0.0041950187,0.0017401183,0.0017401183,True
+Median,Hausmannite,pair-R040091,mask25,410.0,0.0028887396,0.0016553582,0.0016553582,True
+Median,Hausmannite,pair-R040091,mask25,412.0,0.0010748364,0.0020368288,0.0020368288,True
+Median,Hausmannite,pair-R040091,mask25,414.0,0.0026872836,0.002250305,0.002250305,True
+Median,Hausmannite,pair-R040091,mask25,416.0,0.0070564523,0.0020723217,0.0020723217,True
+Median,Hausmannite,pair-R040091,mask25,418.0,0.0258659,0.0019034202,0.0019034202,True
+Median,Hausmannite,pair-R040091,mask25,420.0,0.018512912,0.0015195435,0.0015195435,True
+Median,Hausmannite,pair-R040091,mask25,422.0,0.027320271,0.0012256005,0.0012256005,True
+Median,Hausmannite,pair-R040091,mask25,424.0,0.017270047,0.0010127766,0.0010127766,True
+Median,Hausmannite,pair-R040091,mask25,426.0,0.016315883,0.0008297386,0.0008297386,True
+Median,Hausmannite,pair-R040091,mask25,428.0,0.019600801,0.00088706054,0.00088706054,True
+Median,Hausmannite,pair-R040091,mask25,430.0,0.018821167,0.0010172052,0.0010172052,True
+Median,Hausmannite,pair-R040091,mask25,432.0,0.024555985,0.0012044325,0.0012044325,True
+Median,Hausmannite,pair-R040091,mask25,434.0,0.016941924,0.0013786041,0.0013786041,True
+Median,Hausmannite,pair-R040091,mask25,436.0,0.012381035,0.0012868171,0.0012868171,True
+Median,Hausmannite,pair-R040091,mask25,438.0,0.0073340065,0.0010491284,0.0010491284,True
+Median,Hausmannite,pair-R040091,mask25,440.0,0.03142169,0.00091676135,0.00091676135,True
+Median,Hausmannite,pair-R040091,mask25,442.0,0.027795333,0.0007362543,0.0007362543,True
+Median,Hausmannite,pair-R040091,mask25,444.0,0.033457045,0.0007290618,0.0007290618,True
+Median,Hausmannite,pair-R040091,mask25,446.0,0.03232136,0.000794599,0.000794599,True
+Median,Hausmannite,pair-R040091,mask25,448.0,0.04461772,0.0008325144,0.0008325144,True
+Median,Hausmannite,pair-R040091,mask25,450.0,0.040049955,0.0008540085,0.0008540085,True
+Median,Hausmannite,pair-R040091,mask25,452.0,0.04063126,0.0009654093,0.0009654093,True
+Median,Hausmannite,pair-R040091,mask25,454.0,0.043264728,0.0010190347,0.0010190347,True
+Median,Hausmannite,pair-R040091,mask25,456.0,0.036196947,0.00095404865,0.00095404865,True
+Median,Hausmannite,pair-R040091,mask25,458.0,0.041314654,0.00089489634,0.00089489634,True
+Median,Hausmannite,pair-R040091,mask25,460.0,0.03781453,0.0008282121,0.0008282121,True
+Median,Hausmannite,pair-R040091,mask25,462.0,0.03345162,0.0008100542,0.0008100542,True
+Median,Hausmannite,pair-R040091,mask25,464.0,0.034174807,0.0008146542,0.0008146542,True
+Median,Hausmannite,pair-R040091,mask25,466.0,0.044893507,0.0008870689,0.0008870689,True
+Median,Hausmannite,pair-R040091,mask25,468.0,0.046928868,0.0011547895,0.0011547895,True
+Median,Hausmannite,pair-R040091,mask25,470.0,0.0515252,0.0011096116,0.0011096116,True
+Median,Hausmannite,pair-R040091,mask25,472.0,0.04668503,0.0013540533,0.0013540533,True
+Median,Hausmannite,pair-R040091,mask25,474.0,0.045222655,0.0013081529,0.0013081529,True
+Median,Hausmannite,pair-R040091,mask25,476.0,0.04488782,0.0011952886,0.0011952886,True
+Median,Hausmannite,pair-R040091,mask25,478.0,0.046829272,0.0011446323,0.0011446323,True
+Median,Hausmannite,pair-R040091,mask25,480.0,0.052472584,0.0010190988,0.0010190988,True
+Median,Hausmannite,pair-R040091,mask25,482.0,0.063533604,0.0009338541,0.0009338541,True
+Median,Hausmannite,pair-R040091,mask25,484.0,0.06658606,0.00082097633,0.00082097633,True
+Median,Hausmannite,pair-R040091,mask25,486.0,0.073205374,0.00081167347,0.00081167347,True
+Median,Hausmannite,pair-R040091,mask25,488.0,0.07054991,0.00075137743,0.00075137743,True
+Median,Hausmannite,pair-R040091,mask25,490.0,0.06906021,0.00069577096,0.00069577096,True
+Median,Hausmannite,pair-R040091,mask25,492.0,0.07377488,0.0007888443,0.0007888443,True
+Median,Hausmannite,pair-R040091,mask25,494.0,0.07002925,0.0006629746,0.0006629746,True
+Median,Hausmannite,pair-R040091,mask25,496.0,0.07741525,0.0006608473,0.0006608473,True
+Median,Hausmannite,pair-R040091,mask25,498.0,0.07674277,0.0006337848,0.0006337848,True
+Median,Hausmannite,pair-R040091,mask25,500.0,0.064898185,0.0006956636,0.0006956636,True
+Median,Hausmannite,pair-R040091,mask25,502.0,0.07172646,0.0007441287,0.0007441287,True
+Median,Hausmannite,pair-R040091,mask25,504.0,0.084183775,0.0008424493,0.0008424493,True
+Median,Hausmannite,pair-R040091,mask25,506.0,0.08671353,0.0009300054,0.0009300054,True
+Median,Hausmannite,pair-R040091,mask25,508.0,0.09370486,0.0010748474,0.0010748474,True
+Median,Hausmannite,pair-R040091,mask25,510.0,0.09517907,0.0012303009,0.0012303009,True
+Median,Hausmannite,pair-R040091,mask25,512.0,0.09757786,0.0015867208,0.0015867208,True
+Median,Hausmannite,pair-R040091,mask25,514.0,0.09708155,0.0017517413,0.0017517413,True
+Median,Hausmannite,pair-R040091,mask25,516.0,0.093274556,0.001952555,0.001952555,True
+Median,Hausmannite,pair-R040091,mask25,518.0,0.09450599,0.0021251647,0.0021251647,True
+Median,Hausmannite,pair-R040091,mask25,520.0,0.093647964,0.0020809541,0.0020809541,True
+Median,Hausmannite,pair-R040091,mask25,522.0,0.11209742,0.002120205,0.002120205,True
+Median,Hausmannite,pair-R040091,mask25,524.0,0.13700563,0.0020562178,0.0020562178,True
+Median,Hausmannite,pair-R040091,mask25,526.0,0.17409173,0.0022037113,0.0022037113,True
+Median,Hausmannite,pair-R040091,mask25,528.0,0.18897207,0.0024254154,0.0024254154,True
+Median,Hausmannite,pair-R040091,mask25,530.0,0.17448398,0.0027029805,0.0027029805,True
+Median,Hausmannite,pair-R040091,mask25,532.0,0.12802151,0.0027228664,0.0027228664,True
+Median,Hausmannite,pair-R040091,mask25,534.0,0.13032143,0.0025947727,0.0025947727,True
+Median,Hausmannite,pair-R040091,mask25,536.0,0.1329202,0.0024390435,0.0024390435,True
+Median,Hausmannite,pair-R040091,mask25,538.0,0.13455585,0.00223535,0.00223535,True
+Median,Hausmannite,pair-R040091,mask25,540.0,0.11682687,0.0020653023,0.0020653023,True
+Median,Hausmannite,pair-R040091,mask25,542.0,0.10594665,0.0017391006,0.0017391006,True
+Median,Hausmannite,pair-R040091,mask25,544.0,0.12445584,0.0015591863,0.0015591863,True
+Median,Hausmannite,pair-R040091,mask25,546.0,0.12914748,0.0015481669,0.0015481669,True
+Median,Hausmannite,pair-R040091,mask25,548.0,0.13123646,0.001349106,0.001349106,True
+Median,Hausmannite,pair-R040091,mask25,550.0,0.13285328,0.0013863179,0.0013863179,True
+Median,Hausmannite,pair-R040091,mask25,552.0,0.14285555,0.0013048555,0.0013048555,True
+Median,Hausmannite,pair-R040091,mask25,554.0,0.14747417,0.001236108,0.001236108,True
+Median,Hausmannite,pair-R040091,mask25,556.0,0.17404304,0.0012819908,0.0012819908,True
+Median,Hausmannite,pair-R040091,mask25,558.0,0.14596921,0.0012240204,0.0012240204,True
+Median,Hausmannite,pair-R040091,mask25,560.0,0.17754705,0.0012142368,0.0012142368,True
+Median,Hausmannite,pair-R040091,mask25,562.0,0.16222763,0.0011910251,0.0011910251,True
+Median,Hausmannite,pair-R040091,mask25,564.0,0.21232064,0.0010296004,0.0010296004,True
+Median,Hausmannite,pair-R040091,mask25,566.0,0.25150594,0.0009862259,0.0009862259,True
+Median,Hausmannite,pair-R040091,mask25,568.0,0.2530898,0.0009747259,0.0009747259,True
+Median,Hausmannite,pair-R040091,mask25,570.0,0.25387117,0.0009473571,0.0009473571,True
+Median,Hausmannite,pair-R040091,mask25,572.0,0.23827691,0.0008467443,0.0008467443,True
+Median,Hausmannite,pair-R040091,mask25,574.0,0.24120757,0.0008975574,0.0008975574,True
+Median,Hausmannite,pair-R040091,mask25,576.0,0.17193519,0.0008082995,0.0008082995,True
+Median,Hausmannite,pair-R040091,mask25,578.0,0.118065484,0.00082559825,0.00082559825,True
+Median,Hausmannite,pair-R040091,mask25,580.0,0.10072649,0.00089367194,0.00089367194,True
+Median,Hausmannite,pair-R040091,mask25,582.0,0.0933899,0.0008075349,0.0008075349,True
+Median,Hausmannite,pair-R040091,mask25,584.0,0.05724301,0.00080721104,0.00080721104,True
+Median,Hausmannite,pair-R040091,mask25,586.0,0.044308458,0.0007417137,0.0007417137,True
+Median,Hausmannite,pair-R040091,mask25,588.0,0.024609223,0.00072562497,0.00072562497,True
+Median,Hausmannite,pair-R040091,mask25,590.0,0.013505768,0.0007558872,0.0007558872,True
+Median,Hausmannite,pair-R040091,mask25,592.0,0.0014834957,0.0006600016,0.0006600016,True
+Median,Hausmannite,pair-R040091,mask25,594.0,0.007354767,0.0006082522,0.0006082522,True
+Median,Hausmannite,pair-R040091,mask25,596.0,0.001863586,0.00068492955,0.00068492955,True
+Median,Hausmannite,pair-R040091,mask25,598.0,0.006625554,0.000629343,0.000629343,True
+Median,Hausmannite,pair-R040091,mask25,600.0,0.01702616,0.0007411931,0.0007411931,True
+Median,Hausmannite,pair-R040091,mask25,602.0,0.010076656,0.0007902048,0.0007902048,True
+Median,Hausmannite,pair-R040091,mask25,604.0,0.012300252,0.00084005063,0.00084005063,True
+Median,Hausmannite,pair-R040091,mask25,606.0,0.018856606,0.000903003,0.000903003,True
+Median,Hausmannite,pair-R040091,mask25,608.0,0.027555637,0.0010430324,0.0010430324,True
+Median,Hausmannite,pair-R040091,mask25,610.0,0.027516738,0.0012685641,0.0012685641,True
+Median,Hausmannite,pair-R040091,mask25,612.0,0.04602754,0.0012509004,0.0012509004,True
+Median,Hausmannite,pair-R040091,mask25,614.0,0.05288888,0.0013306388,0.0013306388,True
+Median,Hausmannite,pair-R040091,mask25,616.0,0.060282044,0.0014053707,0.0014053707,True
+Median,Hausmannite,pair-R040091,mask25,618.0,0.0694906,0.0015299297,0.0015299297,True
+Median,Hausmannite,pair-R040091,mask25,620.0,0.07676989,0.0016628535,0.0016628535,True
+Median,Hausmannite,pair-R040091,mask25,622.0,0.09682029,0.0017552107,0.0017552107,True
+Median,Hausmannite,pair-R040091,mask25,624.0,0.10644759,0.001993558,0.001993558,True
+Median,Hausmannite,pair-R040091,mask25,626.0,0.1334412,0.002085284,0.002085284,True
+Median,Hausmannite,pair-R040091,mask25,628.0,0.16567145,0.0023875996,0.0023875996,True
+Median,Hausmannite,pair-R040091,mask25,630.0,0.2000302,0.0026962883,0.0026962883,True
+Median,Hausmannite,pair-R040091,mask25,632.0,0.23513801,0.003031703,0.003031703,True
+Median,Hausmannite,pair-R040091,mask25,634.0,0.28856093,0.0034096804,0.0034096804,True
+Median,Hausmannite,pair-R040091,mask25,636.0,0.33999383,0.0037812272,0.0037812272,True
+Median,Hausmannite,pair-R040091,mask25,638.0,0.42858365,0.004341139,0.004341139,True
+Median,Hausmannite,pair-R040091,mask25,640.0,0.5289652,0.0047418373,0.0047418373,True
+Median,Hausmannite,pair-R040091,mask25,642.0,0.63361305,0.005492962,0.005492962,True
+Median,Hausmannite,pair-R040091,mask25,644.0,0.74811953,0.006486025,0.006486025,True
+Median,Hausmannite,pair-R040091,mask25,646.0,0.8817548,0.007630593,0.007630593,True
+Median,Hausmannite,pair-R040091,mask25,648.0,0.96430784,0.0099002365,0.0099002365,True
+Median,Hausmannite,pair-R040091,mask25,650.0,1.0,0.011744373,0.011744373,True
+Median,Hausmannite,pair-R040091,mask25,652.0,0.9900341,0.014526153,0.014526153,True
+Median,Hausmannite,pair-R040091,mask25,654.0,0.93828094,0.016978268,0.016978268,True
+Median,Hausmannite,pair-R040091,mask25,656.0,0.8264395,0.018162709,0.018162709,True
+Median,Hausmannite,pair-R040091,mask25,658.0,0.7257835,0.020058949,0.020058949,True
+Median,Hausmannite,pair-R040091,mask25,660.0,0.61098266,0.022137124,0.022137124,True
+Median,Hausmannite,pair-R040091,mask25,662.0,0.4947346,0.026814006,0.026814006,True
+Median,Hausmannite,pair-R040091,mask25,664.0,0.41228917,0.034466725,0.034466725,True
+Median,Hausmannite,pair-R040091,mask25,666.0,0.34146297,0.047858886,0.047858886,True
+Median,Hausmannite,pair-R040091,mask25,668.0,0.28879565,0.069223806,0.069223806,True
+Median,Hausmannite,pair-R040091,mask25,670.0,0.24607483,0.09923168,0.09923168,True
+Median,Hausmannite,pair-R040091,mask25,672.0,0.19990896,0.12879096,0.12879096,True
+Median,Hausmannite,pair-R040091,mask25,674.0,0.16689005,0.1319025,0.1319025,True
+Median,Hausmannite,pair-R040091,mask25,676.0,0.13925344,0.10448676,0.10448676,True
+Median,Hausmannite,pair-R040091,mask25,678.0,0.12200253,0.07311793,0.07311793,True
+Median,Hausmannite,pair-R040091,mask25,680.0,0.10995353,0.047066294,0.047066294,True
+Median,Hausmannite,pair-R040091,mask25,682.0,0.095267996,0.031399142,0.031399142,True
+Median,Hausmannite,pair-R040091,mask25,684.0,0.0842027,0.022334026,0.022334026,True
+Median,Hausmannite,pair-R040091,mask25,686.0,0.07157947,0.01617805,0.01617805,True
+Median,Hausmannite,pair-R040091,mask25,688.0,0.064590044,0.012799749,0.012799749,True
+Median,Hausmannite,pair-R040091,mask25,690.0,0.053643912,0.010095768,0.010095768,True
+Median,Hausmannite,pair-R040091,mask25,692.0,0.049824417,0.008356897,0.008356897,True
+Median,Hausmannite,pair-R040091,mask25,694.0,0.05637086,0.006966589,0.006966589,True
+Median,Hausmannite,pair-R040091,mask25,696.0,0.047108557,0.005844747,0.005844747,True
+Median,Hausmannite,pair-R040091,mask25,698.0,0.045615345,0.004944467,0.004944467,True
+Median,Hausmannite,pair-R040091,mask25,700.0,0.03428317,0.004321482,0.004321482,True
+Median,Hausmannite,pair-R040091,mask25,702.0,0.03097933,0.0038099417,0.0038099417,True
+Median,Hausmannite,pair-R040091,mask25,704.0,0.034135908,0.0033312268,0.0033312268,True
+Median,Hausmannite,pair-R040091,mask25,706.0,0.03755404,0.0030319202,0.0030319202,True
+Median,Hausmannite,pair-R040091,mask25,708.0,0.034238484,0.0025910034,0.0025910034,True
+Median,Hausmannite,pair-R040091,mask25,710.0,0.037989896,0.0023229744,0.0023229744,True
+Median,Hausmannite,pair-R040091,mask25,712.0,0.030075088,0.0020937822,0.0020937822,True
+Median,Hausmannite,pair-R040091,mask25,714.0,0.022300633,0.0018377851,0.0018377851,True
+Median,Hausmannite,pair-R040091,mask25,716.0,0.0212733,0.0016928473,0.0016928473,True
+Median,Hausmannite,pair-R040091,mask25,718.0,0.021606822,0.0014842359,0.0014842359,True
+Median,Hausmannite,pair-R040091,mask25,720.0,0.026759686,0.0013631542,0.0013631542,True
+Median,Hausmannite,pair-R040091,mask25,722.0,0.029844582,0.0012736004,0.0012736004,True
+Median,Hausmannite,pair-R040091,mask25,724.0,0.01705763,0.0012675849,0.0012675849,True
+Median,Hausmannite,pair-R040091,mask25,726.0,0.015784599,0.0012267315,0.0012267315,True
+Median,Hausmannite,pair-R040091,mask25,728.0,0.018292049,0.0010497482,0.0010497482,True
+Median,Hausmannite,pair-R040091,mask25,730.0,0.017210271,0.0011309851,0.0011309851,True
+Median,Hausmannite,pair-R040091,mask25,732.0,0.013568647,0.00095400267,0.00095400267,True
+Median,Hausmannite,pair-R040091,mask25,734.0,0.024019009,0.0010131698,0.0010131698,True
+Median,Hausmannite,pair-R040091,mask25,736.0,0.021111602,0.0010455846,0.0010455846,True
+Median,Hausmannite,pair-R040091,mask25,738.0,0.018490888,0.0010987078,0.0010987078,True
+Median,Hausmannite,pair-R040091,mask25,740.0,0.014183037,0.0010265141,0.0010265141,True
+Median,Hausmannite,pair-R040091,mask25,742.0,0.013334489,0.0009749753,0.0009749753,True
+Median,Hausmannite,pair-R040091,mask25,744.0,0.013854951,0.00095336454,0.00095336454,True
+Median,Hausmannite,pair-R040091,mask25,746.0,0.01695008,0.0010080393,0.0010080393,True
+Median,Hausmannite,pair-R040091,mask25,748.0,0.020180492,0.000863131,0.000863131,True
+Median,Hausmannite,pair-R040091,mask25,750.0,0.019054553,0.00096521754,0.00096521754,True
+Median,Hausmannite,pair-R040091,mask25,752.0,0.015022237,0.00082293764,0.00082293764,True
+Median,Hausmannite,pair-R040091,mask25,754.0,0.00691265,0.0006804602,0.0006804602,True
+Median,Hausmannite,pair-R040091,mask25,756.0,0.011579869,0.000668455,0.000668455,True
+Median,Hausmannite,pair-R040091,mask25,758.0,0.0102897715,0.0005550343,0.0005550343,True
+Median,Hausmannite,pair-R040091,mask25,760.0,0.012924736,0.00058824004,0.00058824004,True
+Median,Hausmannite,pair-R040091,mask25,762.0,0.016346276,0.0005532953,0.0005532953,True
+Median,Hausmannite,pair-R040091,mask25,764.0,0.013361039,0.0004419913,0.0004419913,True
+Median,Hausmannite,pair-R040091,mask25,766.0,0.009797178,0.000613253,0.000613253,True
+Median,Hausmannite,pair-R040091,mask25,768.0,0.00021198703,0.00060268206,0.00060268206,True
+Median,Hausmannite,pair-R040091,mask25,770.0,0.004214272,0.00045303765,0.00045303765,True
+Median,Hausmannite,pair-R040091,mask25,772.0,0.008919336,0.0005159675,0.0005159675,True
+Median,Hausmannite,pair-R040091,mask25,774.0,0.011458996,0.0005086409,0.0005086409,True
+Median,Hausmannite,pair-R040091,mask25,776.0,0.008470367,0.00048892165,0.00048892165,True
+Median,Hausmannite,pair-R040091,mask25,778.0,0.016407272,0.00049450854,0.00049450854,True
+Median,Hausmannite,pair-R040091,mask25,780.0,0.001987095,0.00046822143,0.00046822143,True
+Median,Hausmannite,pair-R040091,mask25,782.0,0.0026271213,0.00044190322,0.00044190322,True
+Median,Hausmannite,pair-R040091,mask25,784.0,0.003730387,0.00040020954,0.00040020954,True
+Median,Hausmannite,pair-R040091,mask25,786.0,0.0032646265,0.00045124211,0.00045124211,True
+Median,Hausmannite,pair-R040091,mask25,788.0,0.010350114,0.00041312637,0.00041312637,True
+Median,Hausmannite,pair-R040091,mask25,790.0,0.0049103773,0.0003868158,0.0003868158,True
+Median,Hausmannite,pair-R040091,mask25,792.0,0.0034397305,0.00040850573,0.00040850573,True
+Median,Hausmannite,pair-R040091,mask25,794.0,0.00470629,0.00043635862,0.00043635862,True
+Median,Hausmannite,pair-R040091,mask25,796.0,0.0033365816,0.0005673036,0.0005673036,True
+Median,Hausmannite,pair-R040091,mask25,798.0,0.0026999747,0.00061610393,0.00061610393,True
+Median,Hausmannite,pair-R040091,mask25,800.0,0.0028248748,0.00078631926,0.00078631926,True
+Median,Hausmannite,pair-R040091,mask25,802.0,0.0034558359,0.00094629155,0.00094629155,True
+Median,Hausmannite,pair-R040091,mask25,804.0,0.0018504944,0.0012706183,0.0012706183,True
+Median,Hausmannite,pair-R040091,mask25,806.0,0.0060973796,0.0016485862,0.0016485862,True
+Median,Hausmannite,pair-R040091,mask25,808.0,0.003106773,0.0017513486,0.0017513486,True
+Median,Hausmannite,pair-R040091,mask25,810.0,0.0031890208,0.0020831055,0.0020831055,True
+Median,Hausmannite,pair-R040091,mask25,812.0,0.001891067,0.0023504118,0.0023504118,True
+Median,Hausmannite,pair-R040091,mask25,814.0,0.006038641,0.003001125,0.003001125,True
+Median,Hausmannite,pair-R040091,mask25,816.0,0.017593369,0.0029223158,0.0029223158,True
+Median,Hausmannite,pair-R040091,mask25,818.0,0.006781018,0.002816811,0.002816811,True
+Median,Hausmannite,pair-R040091,mask25,820.0,0.0014584496,0.0027888673,0.0027888673,True
+Median,Hausmannite,pair-R040091,mask25,822.0,0.004169692,0.0029238092,0.0029238092,True
+Median,Hausmannite,pair-R040091,mask25,824.0,0.0053834952,0.0030517043,0.0030517043,True
+Median,Hausmannite,pair-R040091,mask25,826.0,0.003965184,0.0025890965,0.0025890965,True
+Median,Hausmannite,pair-R040091,mask25,828.0,0.0029557792,0.0024212473,0.0024212473,True
+Median,Hausmannite,pair-R040091,mask25,830.0,0.008777406,0.0019627942,0.0019627942,True
+Median,Hausmannite,pair-R040091,mask25,832.0,0.0030402946,0.0018275679,0.0018275679,True
+Median,Hausmannite,pair-R040091,mask25,834.0,0.005095312,0.0014984035,0.0014984035,True
+Median,Hausmannite,pair-R040091,mask25,836.0,0.008008223,0.0013914165,0.0013914165,True
+Median,Hausmannite,pair-R040091,mask25,838.0,0.0027229304,0.0014161797,0.0014161797,True
+Median,Hausmannite,pair-R040091,mask25,840.0,0.0049228314,0.0012728226,0.0012728226,True
+Median,Hausmannite,pair-R040091,mask25,842.0,0.009593541,0.0012487216,0.0012487216,True
+Median,Hausmannite,pair-R040091,mask25,844.0,0.00939584,0.0012766533,0.0012766533,True
+Median,Hausmannite,pair-R040091,mask25,846.0,0.0013753423,0.0012686047,0.0012686047,True
+Median,Hausmannite,pair-R040091,mask25,848.0,0.0014697736,0.0014106542,0.0014106542,True
+Median,Hausmannite,pair-R040091,mask25,850.0,0.002899256,0.0014474012,0.0014474012,True
+Median,Hausmannite,pair-R040091,mask25,852.0,0.005444236,0.0016438431,0.0016438431,True
+Median,Hausmannite,pair-R040091,mask25,854.0,0.009664958,0.001879389,0.001879389,True
+Median,Hausmannite,pair-R040091,mask25,856.0,0.009690383,0.0019699356,0.0019699356,True
+Median,Hausmannite,pair-R040091,mask25,858.0,0.012300273,0.00189196,0.00189196,True
+Median,Hausmannite,pair-R040091,mask25,860.0,0.010677118,0.0018906496,0.0018906496,True
+Median,Hausmannite,pair-R040091,mask25,862.0,0.007813643,0.0018388783,0.0018388783,True
+Median,Hausmannite,pair-R040091,mask25,864.0,0.0047341585,0.001889606,0.001889606,True
+Median,Hausmannite,pair-R040091,mask25,866.0,0.007783093,0.0020896143,0.0020896143,True
+Median,Hausmannite,pair-R040091,mask25,868.0,0.0085928505,0.002203118,0.002203118,True
+Median,Hausmannite,pair-R040091,mask25,870.0,0.009956127,0.0024717352,0.0024717352,True
+Median,Hausmannite,pair-R040091,mask25,872.0,0.0071806777,0.0026915057,0.0026915057,True
+Median,Hausmannite,pair-R040091,mask25,874.0,0.0042803343,0.0034223434,0.0034223434,True
+Median,Hausmannite,pair-R040091,mask25,876.0,0.0050448934,0.0038343407,0.0038343407,True
+Median,Hausmannite,pair-R040091,mask25,878.0,0.006879038,0.0040932056,0.0040932056,True
+Median,Hausmannite,pair-R040091,mask25,880.0,0.0088834,0.004398763,0.004398763,True
+Median,Hausmannite,pair-R040091,mask25,882.0,0.0188247,0.004685787,0.004685787,True
+Median,Hausmannite,pair-R040091,mask25,884.0,0.012134332,0.0041253194,0.0041253194,True
+Median,Hausmannite,pair-R040091,mask25,886.0,0.008958208,0.0035758426,0.0035758426,True
+Median,Hausmannite,pair-R040091,mask25,888.0,0.0032433895,0.003062708,0.003062708,True
+Median,Hausmannite,pair-R040091,mask25,890.0,0.00729529,0.0027687468,0.0027687468,True
+Median,Hausmannite,pair-R040091,mask25,892.0,0.014585221,0.0025217596,0.0025217596,True
+Median,Hausmannite,pair-R040091,mask25,894.0,0.017359901,0.0020230722,0.0020230722,True
+Median,Hausmannite,pair-R040091,mask25,896.0,0.019416675,0.0021017867,0.0021017867,True
+Median,Hausmannite,pair-R040091,mask25,898.0,0.013020132,0.0019068642,0.0019068642,True
+Median,Hausmannite,pair-R040091,mask25,900.0,0.0073335594,0.001931065,0.001931065,True
+Median,Hausmannite,pair-R040091,mask25,902.0,0.0026754087,0.0019648436,0.0019648436,True
+Median,Hausmannite,pair-R040091,mask25,904.0,0.009950786,0.002083637,0.002083637,True
+Median,Hausmannite,pair-R040091,mask25,906.0,0.007134091,0.00234286,0.00234286,True
+Median,Hausmannite,pair-R040091,mask25,908.0,0.019988447,0.0025520688,0.0025520688,True
+Median,Hausmannite,pair-R040091,mask25,910.0,0.01079408,0.0029676026,0.0029676026,True
+Median,Hausmannite,pair-R040091,mask25,912.0,0.013177801,0.0036050247,0.0036050247,True
+Median,Hausmannite,pair-R040091,mask25,914.0,0.009587519,0.0037356496,0.0037356496,True
+Median,Hausmannite,pair-R040091,mask25,916.0,0.0067178607,0.004318012,0.004318012,True
+Median,Hausmannite,pair-R040091,mask25,918.0,0.012081439,0.004823043,0.004823043,True
+Median,Hausmannite,pair-R040091,mask25,920.0,0.013169666,0.0056230663,0.0056230663,True
+Median,Hausmannite,pair-R040091,mask25,922.0,0.013729817,0.0067795953,0.0067795953,True
+Median,Hausmannite,pair-R040091,mask25,924.0,0.025273716,0.007861825,0.007861825,True
+Median,Hausmannite,pair-R040091,mask25,926.0,0.012294515,0.009639721,0.009639721,True
+Median,Hausmannite,pair-R040091,mask25,928.0,0.005179783,0.0118815815,0.0118815815,True
+Median,Hausmannite,pair-R040091,mask25,930.0,0.004805913,0.013340158,0.013340158,True
+Median,Hausmannite,pair-R040091,mask25,932.0,0.0073306095,0.01315208,0.01315208,True
+Median,Hausmannite,pair-R040091,mask25,934.0,0.018517297,0.011228676,0.011228676,True
+Median,Hausmannite,pair-R040091,mask25,936.0,0.014116639,0.008677967,0.008677967,True
+Median,Hausmannite,pair-R040091,mask25,938.0,0.010302843,0.006903838,0.006903838,True
+Median,Hausmannite,pair-R040091,mask25,940.0,0.020852115,0.00612622,0.00612622,True
+Median,Hausmannite,pair-R040091,mask25,942.0,0.009994369,0.0059587336,0.0059587336,True
+Median,Hausmannite,pair-R040091,mask25,944.0,0.0035354497,0.0063955523,0.0063955523,True
+Median,Hausmannite,pair-R040091,mask25,946.0,0.01875504,0.007114176,0.007114176,True
+Median,Hausmannite,pair-R040091,mask25,948.0,0.01851712,0.0074017444,0.0074017444,True
+Median,Hausmannite,pair-R040091,mask25,950.0,0.015970223,0.006780941,0.006780941,True
+Median,Hausmannite,pair-R040091,mask25,952.0,0.01630498,0.006110258,0.006110258,True
+Median,Hausmannite,pair-R040091,mask25,954.0,0.010042238,0.005229453,0.005229453,True
+Median,Hausmannite,pair-R040091,mask25,956.0,0.0097361645,0.0048616324,0.0048616324,True
+Median,Hausmannite,pair-R040091,mask25,958.0,0.015060525,0.004464736,0.004464736,True
+Median,Hausmannite,pair-R040091,mask25,960.0,0.02681363,0.0044193077,0.0044193077,True
+Median,Hausmannite,pair-R040091,mask25,962.0,0.02126202,0.004548066,0.004548066,True
+Median,Hausmannite,pair-R040091,mask25,964.0,0.021319306,0.004368714,0.004368714,True
+Median,Hausmannite,pair-R040091,mask25,966.0,0.009369798,0.0040570255,0.0040570255,True
+Median,Hausmannite,pair-R040091,mask25,968.0,0.016163172,0.003595587,0.003595587,True
+Median,Hausmannite,pair-R040091,mask25,970.0,0.013878974,0.0034706618,0.0034706618,True
+Median,Hausmannite,pair-R040091,mask25,972.0,0.016358731,0.003068657,0.003068657,True
+Median,Hausmannite,pair-R040091,mask25,974.0,0.016445663,0.00302626,0.00302626,True
+Median,Hausmannite,pair-R040091,mask25,976.0,0.017285137,0.0029726215,0.0029726215,True
+Median,Hausmannite,pair-R040091,mask25,978.0,0.019339249,0.0029046647,0.0029046647,True
+Median,Hausmannite,pair-R040091,mask25,980.0,0.0135263475,0.002841513,0.002841513,True
+Median,Hausmannite,pair-R040091,mask25,982.0,0.010325336,0.0030578931,0.0030578931,True
+Median,Hausmannite,pair-R040091,mask25,984.0,0.016594648,0.0032387585,0.0032387585,True
+Median,Hausmannite,pair-R040091,mask25,986.0,0.014457822,0.003518189,0.003518189,True
+Median,Hausmannite,pair-R040091,mask25,988.0,0.021615123,0.0037307788,0.0037307788,True
+Median,Hausmannite,pair-R040091,mask25,990.0,0.012623657,0.0043546967,0.0043546967,True
+Median,Hausmannite,pair-R040091,mask25,992.0,0.011363294,0.0031745282,0.0031745282,True
+Median,Hausmannite,pair-R040091,mask25,994.0,0.008672723,0.0028442724,0.0028442724,True
+Median,Hausmannite,pair-R040091,mask25,996.0,0.007673261,0.002330757,0.002330757,True
+Median,Hausmannite,pair-R040091,mask25,998.0,0.0042475727,0.0021095115,0.0021095115,True
+Median,Hausmannite,pair-R040091,mask25,1000.0,0.009969851,0.0021981436,0.0021981436,True
+Median,Hausmannite,pair-R040091,mask25,1002.0,0.01719437,0.002337345,0.002337345,True
+Median,Hausmannite,pair-R040091,mask25,1004.0,0.007256933,0.0024945464,0.0024945464,True
+Median,Hausmannite,pair-R040091,mask25,1006.0,0.0028256194,0.0028601412,0.0028601412,True
+Median,Hausmannite,pair-R040091,mask25,1008.0,0.0057177553,0.0030398688,0.0030398688,True
+Median,Hausmannite,pair-R040091,mask25,1010.0,0.0019710734,0.003569893,0.003569893,True
+Median,Hausmannite,pair-R040091,mask25,1012.0,0.006130259,0.0035533388,0.0035533388,True
+Median,Hausmannite,pair-R040091,mask25,1014.0,0.00892292,0.0037312391,0.0037312391,True
+Median,Hausmannite,pair-R040091,mask25,1016.0,0.011605358,0.0039233267,0.0039233267,True
+Median,Hausmannite,pair-R040091,mask25,1018.0,0.0066223945,0.004129294,0.004129294,True
+Median,Hausmannite,pair-R040091,mask25,1020.0,0.0054162354,0.0044751302,0.0044751302,True
+Median,Hausmannite,pair-R040091,mask25,1022.0,0.0057166237,0.0050843568,0.0050843568,True
+Median,Hausmannite,pair-R040091,mask25,1024.0,0.0023502498,0.0056786947,0.0056786947,True
+Median,Hausmannite,pair-R040091,mask25,1026.0,0.0074623423,0.0065560164,0.0065560164,True
+Median,Hausmannite,pair-R040091,mask25,1028.0,0.01322151,0.0076062307,0.0076062307,True
+Median,Hausmannite,pair-R040091,mask25,1030.0,0.011729531,0.008020314,0.008020314,True
+Median,Hausmannite,pair-R040091,mask25,1032.0,0.01159595,0.007871278,0.007871278,True
+Median,Hausmannite,pair-R040091,mask25,1034.0,0.0021387844,0.0072510024,0.0072510024,True
+Median,Hausmannite,pair-R040091,mask25,1036.0,0.0028212836,0.0071717026,0.0071717026,True
+Median,Hausmannite,pair-R040091,mask25,1038.0,0.0059634424,0.0075395415,0.0075395415,True
+Median,Hausmannite,pair-R040091,mask25,1040.0,0.016360477,0.008593261,0.008593261,True
+Median,Hausmannite,pair-R040091,mask25,1042.0,0.011088441,0.009949221,0.009949221,True
+Median,Hausmannite,pair-R040091,mask25,1044.0,0.013461496,0.012244242,0.012244242,True
+Median,Hausmannite,pair-R040091,mask25,1046.0,0.0036908214,0.015199266,0.015199266,True
+Median,Hausmannite,pair-R040091,mask25,1048.0,0.0029632095,0.02021236,0.02021236,True
+Median,Hausmannite,pair-R040091,mask25,1050.0,0.005994343,0.027786879,0.027786879,True
+Median,Hausmannite,pair-R040091,mask25,1052.0,0.012391538,0.036361035,0.036361035,True
+Median,Hausmannite,pair-R040091,mask25,1054.0,0.012791793,0.04715715,0.04715715,True
+Median,Hausmannite,pair-R040091,mask25,1056.0,0.019327614,0.058308583,0.058308583,True
+Median,Hausmannite,pair-R040091,mask25,1058.0,0.005242745,0.06788544,0.06788544,True
+Median,Hausmannite,pair-R040091,mask25,1060.0,0.0017243245,0.06439236,0.06439236,True
+Median,Hausmannite,pair-R040091,mask25,1062.0,0.0014051438,0.0533093,0.0533093,True
+Median,Hausmannite,pair-R040091,mask25,1064.0,0.0009878004,0.039389797,0.039389797,True
+Median,Hausmannite,pair-R040091,mask25,1066.0,0.009088806,0.029262802,0.029262802,True
+Median,Hausmannite,pair-R040091,mask25,1068.0,0.012447496,0.022816623,0.022816623,True
+Median,Hausmannite,pair-R040091,mask25,1070.0,0.009623573,0.018618869,0.018618869,True
+Median,Hausmannite,pair-R040091,mask25,1072.0,0.008216991,0.014589848,0.014589848,True
+Median,Hausmannite,pair-R040091,mask25,1074.0,0.011180312,0.011800108,0.011800108,True
+Median,Hausmannite,pair-R040091,mask25,1076.0,0.003652592,0.009540321,0.009540321,True
+Median,Hausmannite,pair-R040091,mask25,1078.0,0.005957276,0.008588222,0.008588222,True
+Median,Hausmannite,pair-R040091,mask25,1080.0,0.012911544,0.007962064,0.007962064,True
+Median,Hausmannite,pair-R040091,mask25,1082.0,0.01430068,0.007466174,0.007466174,True
+Median,Hausmannite,pair-R040091,mask25,1084.0,0.0073168776,0.007842223,0.007842223,True
+Median,Hausmannite,pair-R040091,mask25,1086.0,0.004684034,0.007967688,0.007967688,True
+Median,Hausmannite,pair-R040091,mask25,1088.0,0.007245698,0.0096936785,0.0096936785,True
+Median,Hausmannite,pair-R040091,mask25,1090.0,0.006281278,0.0101453625,0.0101453625,True
+Median,Hausmannite,pair-R040091,mask25,1092.0,0.0076048407,0.010527683,0.010527683,True
+Median,Hausmannite,pair-R040091,mask25,1094.0,0.014894101,0.011267999,0.011267999,True
+Median,Hausmannite,pair-R040091,mask25,1096.0,0.014924767,0.011747713,0.011747713,True
+Median,Hausmannite,pair-R040091,mask25,1098.0,0.01684868,0.010679459,0.010679459,True
+Median,Hausmannite,pair-R040091,mask25,1100.0,0.0044983886,0.008044625,0.008044625,True
+Median,Hausmannite,pair-R040091,mask25,1102.0,0.0077640694,0.00579823,0.00579823,True
+Median,Hausmannite,pair-R040091,mask25,1104.0,0.0147550255,0.004393311,0.004393311,True
+Median,Hausmannite,pair-R040091,mask25,1106.0,0.022695921,0.003169357,0.003169357,True
+Median,Hausmannite,pair-R040091,mask25,1108.0,0.022759568,0.0022147999,0.0022147999,True
+Median,Hausmannite,pair-R040091,mask25,1110.0,0.020099292,0.0020416253,0.0020416253,True
+Median,Hausmannite,pair-R040091,mask25,1112.0,0.014918652,0.0017074501,0.0017074501,True
+Median,Hausmannite,pair-R040091,mask25,1114.0,0.01545187,0.0015522187,0.0015522187,True
+Median,Hausmannite,pair-R040091,mask25,1116.0,0.015290191,0.0014085441,0.0014085441,True
+Median,Hausmannite,pair-R040091,mask25,1118.0,0.017658757,0.0012058367,0.0012058367,True
+Median,Hausmannite,pair-R040091,mask25,1120.0,0.020741401,0.001133368,0.001133368,True
+Median,Hausmannite,pair-R040091,mask25,1122.0,0.02741722,0.0010846475,0.0010846475,True
+Median,Hausmannite,pair-R040091,mask25,1124.0,0.021084547,0.0010197149,0.0010197149,True
+Median,Hausmannite,pair-R040091,mask25,1126.0,0.010775398,0.00087532675,0.00087532675,True
+Median,Hausmannite,pair-R040091,mask25,1128.0,0.008082475,0.00091457285,0.00091457285,True
+Median,Hausmannite,pair-R040091,mask25,1130.0,0.014672707,0.0007487444,0.0007487444,True
+Median,Hausmannite,pair-R040091,mask25,1132.0,0.01275473,0.00067265413,0.00067265413,True
+Median,Hausmannite,pair-R040091,mask25,1134.0,0.022846384,0.00067382504,0.00067382504,True
+Median,Hausmannite,pair-R040091,mask25,1136.0,0.018497355,0.000581421,0.000581421,True
+Median,Hausmannite,pair-R040091,mask25,1138.0,0.012766979,0.00055298966,0.00055298966,True
+Median,Hausmannite,pair-R040091,mask25,1140.0,0.009096452,0.00050057075,0.00050057075,True
+Median,Hausmannite,pair-R040091,mask25,1142.0,0.007879574,0.0004474875,0.0004474875,True
+Median,Hausmannite,pair-R040091,mask25,1144.0,0.013833071,0.00035581444,0.00035581444,True
+Median,Hausmannite,pair-R040091,mask25,1146.0,0.027867984,0.0003284263,0.0003284263,True
+Median,Hausmannite,pair-R040091,mask25,1148.0,0.013428137,0.00031135604,0.00031135604,True
+Median,Hausmannite,pair-R040091,mask25,1150.0,0.02362656,0.00030877194,0.00030877194,True
+Median,Hausmannite,pair-R040091,mask25,1152.0,0.018387914,0.00018067204,0.00018067204,True
+Median,Hausmannite,pair-R040091,mask25,1154.0,0.00587944,0.00020129088,0.00020129088,True
+Median,Hausmannite,pair-R040091,mask25,1156.0,0.013894183,0.00023178941,0.00023178941,True
+Median,Hausmannite,pair-R040091,mask25,1158.0,0.005596903,0.00018086712,0.00018086712,True
+Median,Hausmannite,pair-R040091,mask25,1160.0,0.020078732,0.00022118067,0.00022118067,True
+Median,Hausmannite,pair-R040091,mask25,1162.0,0.022141755,0.0001405803,0.0001405803,True
+Median,Hausmannite,pair-R040091,mask25,1164.0,0.017962486,0.00016798028,0.00016798028,True
+Median,Hausmannite,pair-R040091,mask25,1166.0,0.015714625,0.00016848193,0.00016848193,True
+Median,Hausmannite,pair-R040091,mask25,1168.0,0.008694357,9.171891e-05,9.171891e-05,True
+Median,Hausmannite,pair-R040091,mask25,1170.0,0.00723775,0.0001190507,0.0001190507,True
+Median,Hausmannite,pair-R040091,mask25,1172.0,0.011440011,0.00010623773,0.00010623773,True
+Median,Hausmannite,pair-R040091,mask25,1174.0,0.012326906,6.7736015e-05,6.7736015e-05,True
+Median,Hausmannite,pair-R040091,mask25,1176.0,0.02358187,0.00019283639,0.00019283639,True
+Median,Hausmannite,pair-R040091,mask25,1178.0,0.01638335,9.7904725e-05,9.7904725e-05,True
+Median,Hausmannite,pair-R040091,mask25,1180.0,0.006349162,0.0001251537,0.0001251537,True
+Median,Hausmannite,pair-R040091,mask25,1182.0,0.0010262874,7.088547e-05,7.088547e-05,True
+Median,Hausmannite,pair-R040091,mask25,1184.0,0.0062400843,0.00013657981,0.00013657981,True
+Median,Hausmannite,pair-R040091,mask25,1186.0,0.018361453,8.513903e-05,8.513903e-05,True
+Median,Hausmannite,pair-R040091,mask25,1188.0,0.021297306,0.00013945074,0.00013945074,True
+Median,Hausmannite,pair-R040091,mask25,1190.0,0.021774303,0.00015596485,0.00015596485,True
+Median,Hausmannite,pair-R040091,mask25,1192.0,0.014422762,9.2216585e-05,9.2216585e-05,True
+Median,Hausmannite,pair-R040091,mask25,1194.0,0.009816951,8.289144e-05,8.289144e-05,True
+Median,Hausmannite,pair-R040091,mask25,1196.0,0.0051364396,3.4411187e-05,3.4411187e-05,True
+Median,Hausmannite,pair-R040091,mask25,1198.0,0.0147968875,4.5046778e-05,4.5046778e-05,True
+Median,Hausmannite,pair-R040091,mask25,1200.0,0.011087693,5.574929e-05,5.574929e-05,True
+Median,Hausmannite,pair-R040091,mask25,1202.0,0.027987113,0.00015600772,0.00015600772,True
+Median,Hausmannite,pair-R040091,mask25,1204.0,0.017541964,6.4445696e-05,6.4445696e-05,True
+Median,Hausmannite,pair-R040091,mask25,1206.0,0.019112365,0.000100026315,0.000100026315,True
+Median,Hausmannite,pair-R040091,mask25,1208.0,0.012666785,7.950168e-05,7.950168e-05,True
+Median,Hausmannite,pair-R040091,mask25,1210.0,0.007629552,8.580123e-05,8.580123e-05,True
+Median,Hausmannite,pair-R040091,mask25,1212.0,0.0161804,6.374286e-05,6.374286e-05,True
+Median,Hausmannite,pair-R040091,mask25,1214.0,0.023049526,9.605516e-05,9.605516e-05,True
+Median,Hausmannite,pair-R040091,mask25,1216.0,0.03629059,0.00010351849,0.00010351849,True
+Median,Hausmannite,pair-R040091,mask25,1218.0,0.023599721,4.649529e-05,4.649529e-05,True
+Median,Hausmannite,pair-R040091,mask25,1220.0,0.01410011,0.0001476665,0.0001476665,True
+Median,Hausmannite,pair-R040091,mask25,1222.0,0.016269261,0.00015220197,0.00015220197,True
+Median,Hausmannite,pair-R040091,mask25,1224.0,0.021861428,0.000161294,0.000161294,True
+Median,Hausmannite,pair-R040091,mask25,1226.0,0.022712836,0.00011888121,0.00011888121,True
+Median,Hausmannite,pair-R040091,mask25,1228.0,0.024600292,7.23515e-05,7.23515e-05,True
+Median,Hausmannite,pair-R040091,mask25,1230.0,0.020848837,7.5486096e-05,7.5486096e-05,True
+Median,Hausmannite,pair-R040091,mask25,1232.0,0.0246613,8.568644e-05,8.568644e-05,True
+Median,Hausmannite,pair-R040091,mask25,1234.0,0.0067121685,9.86536e-05,9.86536e-05,True
+Median,Hausmannite,pair-R040091,mask25,1236.0,0.009671946,0.000120001234,0.000120001234,True
+Median,Hausmannite,pair-R040091,mask25,1238.0,0.017243158,0.00011630634,0.00011630634,True
+Median,Hausmannite,pair-R040091,mask25,1240.0,0.027335642,5.4258373e-05,5.4258373e-05,True
+Median,Hausmannite,pair-R040091,mask25,1242.0,0.028156249,0.00012544272,0.00012544272,True
+Median,Hausmannite,pair-R040091,mask25,1244.0,0.023306904,0.00010814745,0.00010814745,True
+Median,Hausmannite,pair-R040091,mask25,1246.0,0.011728764,0.00013538441,0.00013538441,True
+Median,Hausmannite,pair-R040091,mask25,1248.0,0.010787279,7.5605225e-05,7.5605225e-05,True
+Median,Hausmannite,pair-R040091,mask25,1250.0,0.013675337,8.582715e-05,8.582715e-05,True
+Median,Hausmannite,pair-R040091,mask25,1252.0,0.028124826,0.00020824553,0.00020824553,True
+Median,Hausmannite,pair-R040091,mask25,1254.0,0.0323143,0.00016234056,0.00016234056,True
+Median,Hausmannite,pair-R040091,mask25,1256.0,0.023418268,0.00013558347,0.00013558347,True
+Median,Hausmannite,pair-R040091,mask25,1258.0,0.023153692,0.00014566626,0.00014566626,True
+Median,Hausmannite,pair-R040091,mask25,1260.0,0.016947214,0.00014839595,0.00014839595,True
+Median,Hausmannite,pair-R040091,mask25,1262.0,0.012332387,9.966975e-05,9.966975e-05,True
+Median,Hausmannite,pair-R040091,mask25,1264.0,0.013213747,0.000221254,0.000221254,True
+Median,Hausmannite,pair-R040091,mask25,1266.0,0.021074679,0.00013068494,0.00013068494,True
+Median,Hausmannite,pair-R040091,mask25,1268.0,0.027039526,0.00021495517,0.00021495517,True
+Median,Hausmannite,pair-R040091,mask25,1270.0,0.030655041,0.0001905488,0.0001905488,True
+Median,Hausmannite,pair-R040091,mask25,1272.0,0.020005818,0.0002043721,0.0002043721,True
+Median,Hausmannite,pair-R040091,mask25,1274.0,0.01667012,0.00016658359,0.00016658359,True
+Median,Hausmannite,pair-R040091,mask25,1276.0,0.01439883,0.00019310927,0.00019310927,True
+Median,Hausmannite,pair-R040091,mask25,1278.0,0.011600071,0.0001766299,0.0001766299,True
+Median,Hausmannite,pair-R040091,mask25,1280.0,0.029804014,0.00015692007,0.00015692007,True
+Median,Hausmannite,pair-R040091,mask25,1282.0,0.02933446,0.0001268169,0.0001268169,True
+Median,Hausmannite,pair-R040091,mask25,1284.0,0.024417711,0.000119797776,0.000119797776,True
+Median,Hausmannite,pair-R040091,mask25,1286.0,0.017182665,0.00015331652,0.00015331652,True
+Median,Hausmannite,pair-R040091,mask25,1288.0,0.010573004,0.00012071748,0.00012071748,True
+Median,Hausmannite,pair-R040091,mask25,1290.0,0.015153741,8.972305e-05,8.972305e-05,True
+Median,Hausmannite,pair-R040091,mask25,1292.0,0.026785158,9.4488874e-05,9.4488874e-05,True
+Median,Hausmannite,pair-R040091,mask25,1294.0,0.029340822,0.000164524,0.000164524,True
+Median,Hausmannite,pair-R040091,mask25,1296.0,0.032419883,0.00012438434,0.00012438434,True
+Median,Hausmannite,pair-R040091,mask25,1298.0,0.020120738,0.00013765848,0.00013765848,True
+Median,Hausmannite,pair-R040091,mask25,1300.0,0.010137381,0.00013929827,0.00013929827,True
+Median,Hausmannite,pair-R040091,mask25,1302.0,0.010742066,0.000122034595,0.000122034595,True
+Median,Hausmannite,pair-R040091,mask25,1304.0,0.016691465,0.00012300682,0.00012300682,True
+Median,Hausmannite,pair-R040091,mask25,1306.0,0.017256292,9.7618286e-05,9.7618286e-05,True
+Median,Hausmannite,pair-R040091,mask25,1308.0,0.017934714,7.556589e-05,7.556589e-05,True
+Median,Hausmannite,pair-R040091,mask25,1310.0,0.024088737,7.97707e-05,7.97707e-05,True
+Median,Hausmannite,pair-R040091,mask25,1312.0,0.012461971,9.890467e-05,9.890467e-05,True
+Median,Hausmannite,pair-R040091,mask25,1314.0,0.0033648037,0.00010808435,0.00010808435,True
+Median,Hausmannite,pair-R040091,mask25,1316.0,0.0011854889,0.00021514039,0.00021514039,True
+Median,Hausmannite,pair-R040091,mask25,1318.0,0.010405466,0.00017066435,0.00017066435,True
+Median,Hausmannite,pair-R040091,mask25,1320.0,0.012050416,0.0001817919,0.0001817919,True
+Median,Hausmannite,pair-R040091,mask25,1322.0,0.020826453,0.00024599882,0.00024599882,True
+Median,Hausmannite,pair-R040091,mask25,1324.0,0.015855888,0.00026385946,0.00026385946,True
+Median,Hausmannite,pair-R040091,mask25,1326.0,0.0014680409,0.0002378456,0.0002378456,True
+Median,Hausmannite,pair-R040091,mask25,1328.0,0.0027309456,0.00014396856,0.00014396856,True
+Median,Hausmannite,pair-R040091,mask25,1330.0,0.0019420987,0.0002060092,0.0002060092,True
+Median,Hausmannite,pair-R040091,mask25,1332.0,0.012691708,0.00022477376,0.00022477376,True
+Median,Hausmannite,pair-R040091,mask25,1334.0,0.011486289,0.00018170988,0.00018170988,True
+Median,Hausmannite,pair-R040091,mask25,1336.0,0.017848527,0.0002106355,0.0002106355,True
+Median,Hausmannite,pair-R040091,mask25,1338.0,0.009751024,0.0002031213,0.0002031213,True
+Median,Hausmannite,pair-R040091,mask25,1340.0,0.004764304,0.0002593613,0.0002593613,True
+Median,Hausmannite,pair-R040091,mask25,1342.0,0.0068819905,0.0003259358,0.0003259358,True
+Median,Hausmannite,pair-R040091,mask25,1344.0,0.0017589311,0.0002791917,0.0002791917,True
+Median,Hausmannite,pair-R040091,mask25,1346.0,0.010289891,0.0003408367,0.0003408367,True
+Median,Hausmannite,pair-R040091,mask25,1348.0,0.016316274,0.00038012626,0.00038012626,True
+Median,Hausmannite,pair-R040091,mask25,1350.0,0.0047795563,0.0004097502,0.0004097502,True
+Median,Hausmannite,pair-R040091,mask25,1352.0,0.005420091,0.0004966182,0.0004966182,True
+Median,Hausmannite,pair-R040091,mask25,1354.0,0.0038961666,0.0004969513,0.0004969513,True
+Median,Hausmannite,pair-R040091,mask25,1356.0,0.0029173328,0.0005133181,0.0005133181,True
+Median,Hausmannite,pair-R040091,mask25,1358.0,0.0026154502,0.0005802612,0.0005802612,True
+Median,Hausmannite,pair-R040091,mask25,1360.0,0.010571845,0.0006892908,0.0006892908,True
+Median,Hausmannite,pair-R040091,mask25,1362.0,0.016985925,0.00078653486,0.00078653486,True
+Median,Hausmannite,pair-R040091,mask25,1364.0,0.014078406,0.0007422693,0.0007422693,True
+Median,Hausmannite,pair-R040091,mask25,1366.0,0.008892831,0.0007037319,0.0007037319,True
+Median,Hausmannite,pair-R040091,mask25,1368.0,0.0,0.00067783153,0.00067783153,True
+Median,Hausmannite,pair-R040091,mask25,1370.0,0.0011694987,0.00066359865,0.00066359865,True
+Median,Hausmannite,pair-R040091,mask25,1372.0,0.006534772,0.0005721295,0.0005721295,True
+Median,Hausmannite,pair-R040091,mask25,1374.0,0.008733372,0.00059310807,0.00059310807,True
+Median,Hausmannite,pair-R040091,mask25,1376.0,0.014515986,0.0005498109,0.0005498109,True
+Median,Hausmannite,pair-R040091,mask25,1378.0,0.011761,0.00047783283,0.00047783283,True
+Median,Hausmannite,pair-R040091,mask25,1380.0,0.005296605,0.00044592458,0.00044592458,True
+Median,Hausmannite,pair-R040091,mask25,1382.0,0.002713267,0.0003696692,0.0003696692,True
+Median,Hausmannite,pair-R040091,mask25,1384.0,0.0026874589,0.00035529686,0.00035529686,True
+Median,Hausmannite,pair-R040091,mask25,1386.0,0.013170653,0.00030136618,0.00030136618,True
+Median,Hausmannite,pair-R040091,mask25,1388.0,0.021807903,0.00025986525,0.00025986525,True
+Median,Hausmannite,pair-R040091,mask25,1390.0,0.014986366,0.00028480272,0.00028480272,True
+Median,Hausmannite,pair-R040091,mask25,1392.0,0.014885617,0.00026441948,0.00026441948,True
+Median,Hausmannite,pair-R040091,mask25,1394.0,0.006440581,0.00021937894,0.00021937894,True
+Median,Hausmannite,pair-R040091,mask25,1396.0,0.0020748454,0.00017338154,0.00017338154,True
+Median,Hausmannite,pair-R040091,mask25,1398.0,0.006122044,0.00021708845,0.00021708845,True
+Median,Hausmannite,pair-R040091,mask25,1400.0,0.013075346,0.00017341827,0.00017341827,True
+Median,Hausmannite,pair-R040091,mask25,1402.0,0.01761319,0.00020413997,0.00020413997,True
+Median,Hausmannite,pair-R040091,mask25,1404.0,0.017994413,0.00021416906,0.00021416906,True
+Median,Hausmannite,pair-R040091,mask25,1406.0,0.009983465,0.00021278039,0.00021278039,True
+Median,Hausmannite,pair-R040091,mask25,1408.0,0.0061677312,0.00026764208,0.00026764208,True
+Median,Hausmannite,pair-R040091,mask25,1410.0,0.0026104911,0.0003560186,0.0003560186,True
+Median,Hausmannite,pair-R040091,mask25,1412.0,0.0017172877,0.00016384205,0.00016384205,True
+Median,Hausmannite,pair-R040091,mask25,1414.0,0.023555169,0.00016355366,0.00016355366,True
+Median,Hausmannite,pair-R040091,mask25,1416.0,0.010813694,0.00010440399,0.00010440399,True
+Median,Hausmannite,pair-R040091,mask25,1418.0,0.01362991,0.0001532486,0.0001532486,True
+Median,Hausmannite,pair-R040091,mask25,1420.0,0.011093235,7.469489e-05,7.469489e-05,True
+Median,Hausmannite,pair-R040091,mask25,1422.0,0.005346382,5.503734e-05,5.503734e-05,True
+Median,Hausmannite,pair-R040091,mask25,1424.0,0.007991508,0.00023465673,0.00023465673,True
+Median,Hausmannite,pair-R040091,mask25,1426.0,0.015622901,0.00036273274,0.00036273274,True
+Median,Hausmannite,pair-R040091,mask25,1428.0,0.019226301,0.0019365372,0.0019365372,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,180.0,0.06486069,0.0977976,0.0977976,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,182.0,0.06094137,0.0941035,0.0941035,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,184.0,0.056421906,0.09257122,0.09257122,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,186.0,0.05099336,0.09561508,0.09561508,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,188.0,0.04833026,0.098869756,0.098869756,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,190.0,0.039172363,0.104209565,0.104209565,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,192.0,0.032394104,0.10605526,0.10605526,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,194.0,0.03135151,0.106012814,0.106012814,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,196.0,0.02162235,0.004741325,0.004741325,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,198.0,0.017462904,0.011893231,0.011893231,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,200.0,0.01348417,0.007796921,0.007796921,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,202.0,0.012544015,0.0059255986,0.0059255986,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,204.0,0.013873517,0.007934086,0.007934086,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,206.0,0.015662901,0.011750744,0.011750744,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,208.0,0.019410726,0.009479881,0.009479881,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,210.0,0.016737461,0.010146848,0.010146848,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,212.0,0.015304824,0.014117675,0.014117675,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,214.0,0.023357924,0.010799833,0.010799833,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,216.0,0.02120423,0.020552687,0.020552687,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,218.0,0.033129968,0.024412384,0.024412384,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,220.0,0.02644999,0.028499622,0.028499622,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,222.0,0.031668242,0.035400968,0.035400968,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,224.0,0.035225105,0.037989825,0.037989825,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,226.0,0.039009083,0.03794459,0.03794459,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,228.0,0.046356138,0.044209566,0.044209566,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,230.0,0.04745752,0.05546915,0.05546915,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,232.0,0.044189066,0.06346949,0.06346949,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,234.0,0.037656114,0.073518194,0.073518194,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,236.0,0.03898788,0.079383716,0.079383716,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,238.0,0.034077454,0.09578183,0.09578183,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,240.0,0.03345992,0.10514125,0.10514125,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,242.0,0.030754339,0.12497273,0.12497273,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,244.0,0.023097094,0.14030194,0.14030194,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,246.0,0.019209722,0.14548984,0.14548984,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,248.0,0.016448658,0.16536762,0.16536762,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,250.0,0.017785242,0.15951484,0.15951484,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,252.0,0.014303188,0.15862893,0.15862893,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,254.0,0.008726277,0.15328424,0.15328424,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,256.0,0.00575944,0.14619167,0.14619167,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,258.0,0.0030946562,0.13399568,0.13399568,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,260.0,0.0017718786,0.12757716,0.12757716,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,262.0,0.0004911,0.109422624,0.109422624,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,264.0,0.0015296672,0.10343253,0.10343253,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,266.0,0.004210674,0.08980849,0.08980849,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,268.0,0.011143317,0.07997265,0.07997265,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,270.0,0.014528055,0.07629585,0.07629585,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,272.0,0.01569242,0.063938454,0.063938454,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,274.0,0.015904387,0.04513814,0.04513814,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,276.0,0.014721096,0.047978844,0.047978844,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,278.0,0.009055558,0.032917716,0.032917716,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,280.0,0.013282565,0.031252313,0.031252313,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,282.0,0.010009552,0.027600586,0.027600586,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,284.0,0.0106548825,0.009186458,0.009186458,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,286.0,0.0031704605,0.014119807,0.014119807,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,288.0,0.0015888107,0.0050237766,0.0050237766,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,290.0,0.0008971791,0.005978017,0.005978017,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,292.0,0.0026531972,0.0031173113,0.0031173113,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,294.0,0.0038065803,0.007775967,0.007775967,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,296.0,0.013445494,0.0013430032,0.0013430032,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,298.0,0.013022499,0.0040948233,0.0040948233,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,300.0,0.02439414,0.004228193,0.004228193,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,302.0,0.025041718,0.008019867,0.008019867,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,304.0,0.034654234,0.003766013,0.003766013,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,306.0,0.045540344,0.002931935,0.002931935,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,308.0,0.06294143,0.002999093,0.002999093,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,310.0,0.058996867,0.0051275496,0.0051275496,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,312.0,0.072472796,0.010109751,0.010109751,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,314.0,0.07682991,0.009070492,0.009070492,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,316.0,0.08376805,0.010245394,0.010245394,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,318.0,0.08222029,0.014280207,0.014280207,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,320.0,0.07700266,0.01851384,0.01851384,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,322.0,0.07400108,0.026032815,0.026032815,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,324.0,0.06921679,0.02348933,0.02348933,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,326.0,0.07099669,0.038805973,0.038805973,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,328.0,0.062519744,0.038503565,0.038503565,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,330.0,0.05955493,0.04473056,0.04473056,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,332.0,0.056816094,0.050525922,0.050525922,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,334.0,0.05687924,0.05953117,0.05953117,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,336.0,0.053266007,0.06316276,0.06316276,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,338.0,0.055572446,0.074090354,0.074090354,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,340.0,0.052609395,0.08263562,0.08263562,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,342.0,0.04833112,0.09466419,0.09466419,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,344.0,0.049754757,0.105002195,0.105002195,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,346.0,0.058741562,0.110409744,0.110409744,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,348.0,0.05744851,0.12588389,0.12588389,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,350.0,0.05633447,0.14880319,0.14880319,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,352.0,0.05658653,0.16277157,0.16277157,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,354.0,0.060660705,0.17687263,0.17687263,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,356.0,0.06966053,0.1916657,0.1916657,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,358.0,0.07073547,0.2140167,0.2140167,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,360.0,0.07977234,0.23197164,0.23197164,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,362.0,0.086977415,0.25398448,0.25398448,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,364.0,0.09809512,0.27864346,0.27864346,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,366.0,0.10826114,0.30598795,0.30598795,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,368.0,0.12809491,0.33447912,0.33447912,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,370.0,0.14686644,0.35682645,0.35682645,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,372.0,0.15865344,0.38481107,0.38481107,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,374.0,0.17907296,0.4306003,0.4306003,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,376.0,0.20136778,0.46062735,0.46062735,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,378.0,0.2306501,0.50067,0.50067,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,380.0,0.25525987,0.54377943,0.54377943,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,382.0,0.27629527,0.5991445,0.5991445,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,384.0,0.29991946,0.65346026,0.65346026,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,386.0,0.33464748,0.719512,0.719512,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,388.0,0.36778313,0.763993,0.763993,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,390.0,0.4115528,0.8505007,0.8505007,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,392.0,0.45839483,0.91728204,0.91728204,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,394.0,0.5130856,1.0070422,1.0070422,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,396.0,0.5740959,1.1029762,1.1029762,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,398.0,0.65085095,1.1581731,1.1581731,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,400.0,0.73770505,1.2157315,1.2157315,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,402.0,0.8096849,1.2365636,1.2365636,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,404.0,0.88918936,1.2615618,1.2615618,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,406.0,0.9700277,1.2157178,1.2157178,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,408.0,0.99936295,1.1583117,1.1583117,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,410.0,1.0,1.0921874,1.0921874,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,412.0,0.98872185,0.98034436,0.98034436,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,414.0,0.92722255,0.90741795,0.90741795,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,416.0,0.87300646,0.80501425,0.80501425,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,418.0,0.7982045,0.72488064,0.72488064,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,420.0,0.73443663,0.65157145,0.65157145,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,422.0,0.68854123,0.57812226,0.57812226,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,424.0,0.63635457,0.5105722,0.5105722,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,426.0,0.57803255,0.4491971,0.4491971,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,428.0,0.53109455,0.384616,0.384616,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,430.0,0.48730662,0.33001235,0.33001235,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,432.0,0.45872548,0.30400574,0.30400574,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,434.0,0.42509636,0.25633478,0.25633478,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,436.0,0.39377254,0.2344406,0.2344406,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,438.0,0.36887795,0.20932795,0.20932795,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,440.0,0.34908876,0.18986748,0.18986748,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,442.0,0.34580255,0.17493474,0.17493474,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,444.0,0.33913466,0.16298552,0.16298552,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,446.0,0.34519783,0.15614648,0.15614648,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,448.0,0.36093616,0.1456589,0.1456589,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,450.0,0.3874013,0.1486345,0.1486345,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,452.0,0.42242366,0.15954904,0.15954904,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,454.0,0.44705468,0.15449506,0.15449506,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,456.0,0.45271847,0.17473885,0.17473885,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,458.0,0.48133478,0.20081212,0.20081212,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,460.0,0.46407434,0.2296792,0.2296792,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,462.0,0.4259031,0.26732215,0.26732215,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,464.0,0.3880271,0.29193205,0.29193205,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,466.0,0.34268808,0.32379276,0.32379276,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,468.0,0.30926946,0.32718104,0.32718104,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,470.0,0.28354585,0.35410985,0.35410985,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,472.0,0.25589177,0.3707582,0.3707582,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,474.0,0.231182,0.39628842,0.39628842,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,476.0,0.22281738,0.4548524,0.4548524,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,478.0,0.21843411,0.5275369,0.5275369,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,480.0,0.22287561,0.6013401,0.6013401,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,482.0,0.21844488,0.67267406,0.67267406,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,484.0,0.24578631,0.7122509,0.7122509,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,486.0,0.27526903,0.7044127,0.7044127,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,488.0,0.30922115,0.6667845,0.6667845,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,490.0,0.36939114,0.575125,0.575125,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,492.0,0.4116195,0.48853707,0.48853707,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,494.0,0.44883877,0.4040821,0.4040821,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,496.0,0.45020732,0.31399947,0.31399947,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,498.0,0.42070457,0.25423896,0.25423896,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,500.0,0.3561771,0.19697323,0.19697323,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,502.0,0.28630427,0.1558271,0.1558271,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,504.0,0.22456318,0.12629667,0.12629667,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,506.0,0.17281613,0.10338199,0.10338199,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,508.0,0.12672646,0.0841195,0.0841195,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,510.0,0.10164091,0.07607505,0.07607505,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,512.0,0.068171084,0.058540106,0.058540106,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,514.0,0.057431202,0.058890097,0.058890097,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,516.0,0.048802774,0.04891897,0.04891897,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,518.0,0.039074957,0.043761168,0.043761168,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,520.0,0.02923157,0.03944519,0.03944519,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,522.0,0.021459272,0.032351576,0.032351576,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,524.0,0.014573524,0.030335847,0.030335847,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,526.0,0.017579567,0.02773646,0.02773646,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,528.0,0.010233247,0.027650971,0.027650971,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,530.0,0.010486155,0.027957253,0.027957253,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,532.0,0.002307104,0.017244508,0.017244508,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,534.0,0.0002297357,0.020882618,0.020882618,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,536.0,0.0031526352,0.013562602,0.013562602,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,538.0,0.00062304584,0.014261198,0.014261198,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,540.0,0.002314358,0.014175065,0.014175065,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,542.0,0.0006328798,0.011182784,0.011182784,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,544.0,0.00085135456,0.008264575,0.008264575,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,546.0,0.0027358271,0.009011877,0.009011877,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,548.0,0.004797953,0.007274432,0.007274432,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,550.0,0.0008786059,0.008326687,0.008326687,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,552.0,0.0016600111,0.0012212443,0.0012212443,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,554.0,0.0032630293,0.0010526031,0.0010526031,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,556.0,0.00024373576,0.004773493,0.004773493,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,558.0,0.003398742,0.0009045123,0.0009045123,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,560.0,0.0077112936,0.0015402813,0.0015402813,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,562.0,0.0015993993,0.006021683,0.006021683,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,564.0,0.0024387792,0.002296692,0.002296692,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,566.0,0.005339271,0.007068179,0.007068179,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,568.0,0.0035245009,0.005027545,0.005027545,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,570.0,0.00082742784,0.0056351414,0.0056351414,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,572.0,0.0026075041,0.002128183,0.002128183,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,574.0,0.002578098,0.0034044036,0.0034044036,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,576.0,0.0025861613,0.0076632225,0.0076632225,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,578.0,0.0034630178,0.011987072,0.011987072,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,580.0,0.00485056,0.014939173,0.014939173,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,582.0,0.0073106145,0.023605367,0.023605367,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,584.0,0.009723081,0.02359678,0.02359678,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,586.0,0.012734935,0.029052686,0.029052686,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,588.0,0.012457067,0.040756863,0.040756863,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,590.0,0.016366184,0.04295044,0.04295044,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,592.0,0.019109216,0.04858692,0.04858692,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,594.0,0.022633897,0.06259161,0.06259161,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,596.0,0.027907236,0.08025539,0.08025539,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,598.0,0.028352698,0.092354305,0.092354305,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,600.0,0.03488891,0.1051056,0.1051056,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,602.0,0.03514023,0.11642584,0.11642584,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,604.0,0.047201075,0.14095165,0.14095165,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,606.0,0.046828743,0.15283063,0.15283063,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,608.0,0.047345776,0.16314942,0.16314942,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,610.0,0.05275324,0.15836693,0.15836693,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,612.0,0.0546364,0.16651197,0.16651197,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,614.0,0.056583583,0.16480252,0.16480252,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,616.0,0.05669317,0.16036278,0.16036278,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,618.0,0.055046763,0.15101759,0.15101759,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,620.0,0.057603847,0.14073244,0.14073244,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,622.0,0.05621732,0.14875464,0.14875464,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,624.0,0.054100573,0.13987361,0.13987361,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,626.0,0.059800092,0.119319655,0.119319655,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,628.0,0.0540537,0.108751655,0.108751655,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,630.0,0.054537818,0.08561211,0.08561211,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,632.0,0.050642014,0.07027811,0.07027811,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,634.0,0.046263844,0.06194284,0.06194284,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,636.0,0.04423802,0.051127966,0.051127966,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,638.0,0.047527917,0.044700578,0.044700578,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,640.0,0.04629532,0.047563888,0.047563888,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,642.0,0.04182832,0.047578294,0.047578294,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,644.0,0.03938734,0.049088784,0.049088784,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,646.0,0.04022437,0.050609365,0.050609365,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,648.0,0.041910857,0.04615812,0.04615812,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,650.0,0.039172955,0.04139337,0.04139337,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,652.0,0.03705611,0.04745702,0.04745702,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,654.0,0.028727647,0.03516418,0.03516418,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,656.0,0.02845617,0.023557328,0.023557328,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,658.0,0.02828525,0.024997344,0.024997344,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,660.0,0.024439799,0.017971672,0.017971672,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,662.0,0.02233353,0.0052447706,0.0052447706,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,664.0,0.026796365,0.013796918,0.013796918,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,666.0,0.023614623,0.012562517,0.012562517,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,668.0,0.025551291,0.0040753945,0.0040753945,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,670.0,0.019001344,0.007848807,0.007848807,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,672.0,0.01838912,0.0066142525,0.0066142525,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,674.0,0.019110119,0.0049706562,0.0049706562,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,676.0,0.01478897,0.0100661665,0.0100661665,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,678.0,0.017273815,0.008282671,0.008282671,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,680.0,0.015007279,0.0032284714,0.0032284714,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,682.0,0.018625526,0.008671059,0.008671059,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,684.0,0.01542067,0.007009525,0.007009525,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,686.0,0.015123579,0.007965678,0.007965678,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,688.0,0.011525561,0.0048959013,0.0048959013,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,690.0,0.016415602,0.0077222893,0.0077222893,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,692.0,0.01617358,0.0050083306,0.0050083306,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,694.0,0.011796199,0.0113320565,0.0113320565,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,696.0,0.011655062,0.01371748,0.01371748,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,698.0,0.012916048,0.0064520696,0.0064520696,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,700.0,0.013568936,0.011705739,0.011705739,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,702.0,0.011141688,0.0045507327,0.0045507327,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,704.0,0.01280904,0.015445074,0.015445074,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,706.0,0.014371707,0.014785623,0.014785623,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,708.0,0.0130197825,0.00497804,0.00497804,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,710.0,0.011487479,0.00728042,0.00728042,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,712.0,0.0097963605,0.017087704,0.017087704,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,714.0,0.0101663,0.014762269,0.014762269,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,716.0,0.012190572,0.004882408,0.004882408,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,718.0,0.0121617,0.014241109,0.014241109,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,720.0,0.010934212,0.01089951,0.01089951,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,722.0,0.010781002,0.013910305,0.013910305,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,724.0,0.015026738,0.009849761,0.009849761,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,726.0,0.007730696,0.021475807,0.021475807,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,728.0,0.010788258,0.009611518,0.009611518,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,730.0,0.007372055,0.016815286,0.016815286,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,732.0,0.011098246,0.0137223415,0.0137223415,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,734.0,0.01445535,0.012130355,0.012130355,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,736.0,0.011921058,0.011521136,0.011521136,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,738.0,0.01650053,0.0049766027,0.0049766027,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,740.0,0.012372938,0.017583512,0.017583512,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,742.0,0.013368195,0.014496615,0.014496615,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,744.0,0.011618542,0.010744784,0.010744784,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,746.0,0.011178313,0.0078183925,0.0078183925,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,748.0,0.013120821,0.016044915,0.016044915,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,750.0,0.0145612415,0.008488988,0.008488988,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,752.0,0.016285151,0.013781294,0.013781294,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,754.0,0.016878948,0.015092098,0.015092098,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,756.0,0.016895624,0.013728661,0.013728661,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,758.0,0.015974034,0.021561366,0.021561366,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,760.0,0.015785633,0.018352762,0.018352762,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,762.0,0.018051514,0.010053732,0.010053732,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,764.0,0.01779407,0.015118252,0.015118252,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,766.0,0.019627972,0.016016208,0.016016208,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,768.0,0.016125223,0.02171823,0.02171823,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,770.0,0.024985552,0.007342749,0.007342749,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,772.0,0.021318618,0.021126667,0.021126667,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,774.0,0.025722671,0.011609792,0.011609792,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,776.0,0.025116751,0.014594806,0.014594806,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,778.0,0.02737803,0.010999989,0.010999989,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,780.0,0.03079693,0.012068826,0.012068826,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,782.0,0.033260543,0.019029967,0.019029967,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,784.0,0.038067725,0.015131632,0.015131632,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,786.0,0.03745384,0.01095194,0.01095194,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,788.0,0.03793819,0.016383719,0.016383719,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,790.0,0.03569184,0.015338047,0.015338047,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,792.0,0.03442694,0.02045356,0.02045356,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,794.0,0.031687364,0.018985873,0.018985873,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,796.0,0.02802311,0.007153334,0.007153334,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,798.0,0.022303712,0.009572045,0.009572045,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,800.0,0.024486646,0.015273898,0.015273898,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,802.0,0.0196304,0.009154219,0.009154219,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,804.0,0.022545904,0.017904572,0.017904572,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,806.0,0.018050218,0.020233601,0.020233601,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,808.0,0.011430813,0.014309095,0.014309095,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,810.0,0.013633429,0.017064419,0.017064419,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,812.0,0.008814954,0.026570855,0.026570855,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,814.0,0.009462905,0.016195029,0.016195029,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,816.0,0.005866803,0.02042951,0.02042951,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,818.0,0.007812909,0.015441192,0.015441192,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,820.0,0.008178265,0.009226149,0.009226149,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,822.0,0.0043650684,0.010958481,0.010958481,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,824.0,0.0005020506,0.01590965,0.01590965,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,826.0,0.0026715787,0.015463224,0.015463224,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,828.0,0.0024481623,0.018089352,0.018089352,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,830.0,0.003430733,0.021244597,0.021243442,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,832.0,0.0037619616,0.009568505,0.009565922,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,834.0,0.0018664203,0.024303628,0.024256416,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,836.0,0.0024228522,0.013770441,0.013696824,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,838.0,0.004694806,0.013030605,0.012893101,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,840.0,0.0017551353,0.028134577,0.027426682,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,842.0,0.0013125467,0.014196273,0.013738067,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,844.0,0.004042284,0.02214236,0.020538814,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,846.0,0.0011102684,0.021929134,0.019560192,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,848.0,0.0029228902,0.020855263,0.017767334,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,850.0,0.0044279736,0.013232226,0.010953377,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,852.0,0.0004144583,0.02537823,0.018743318,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,854.0,0.003220312,0.025660688,0.0170643,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,856.0,0.002483161,0.01497371,0.009052923,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,858.0,0.004620726,0.015043837,0.009215629,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,860.0,0.0033349106,0.015897315,0.0073495354,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,862.0,0.00012113617,0.022241404,0.008328704,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,864.0,0.0034108222,0.017974088,0.005220846,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,866.0,0.0015637764,0.013230961,0.0044041793,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,868.0,0.0045495634,0.01745275,0.003861197,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,870.0,0.0010916779,0.007595536,0.001295784,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,872.0,0.003260133,0.013728291,0.003659578,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,874.0,0.00284637,0.008535138,0.0036227866,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,876.0,0.0002733414,0.007133629,0.0034912012,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,878.0,0.0007516335,0.011937565,0.0059268246,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,880.0,0.00053959247,0.0053092428,0.00409193,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,882.0,0.0011178596,0.012906362,0.0041887998,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,884.0,0.0011191105,0.008372249,0.002561451,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,886.0,0.001065076,0.006051813,0.0028023345,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,888.0,0.003366888,0.011613921,0.0014071439,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,890.0,0.0024116826,0.001714457,0.0017887161,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,892.0,0.0024893153,0.009522426,0.0027707745,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,894.0,0.0,0.0029830278,0.001813392,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,896.0,0.0013413387,0.0022702517,0.0018697868,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,898.0,0.0016567442,0.012019315,0.0028228525,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,900.0,0.0051008104,0.005949798,0.0018300427,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,902.0,0.0016744486,0.010923233,0.000945835,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,904.0,0.0023241288,0.0015659677,0.002106813,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,906.0,0.0024262802,0.0099154785,0.0028534161,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,908.0,0.0018735674,0.014597033,0.013081951,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,910.0,0.004359104,0.0032366945,0.01425202,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,912.0,0.00054178137,0.011088435,0.017854158,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,914.0,0.0007433317,0.018705638,0.012254735,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,916.0,0.0018274351,0.008405669,0.0032174946,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,918.0,0.0012115795,0.01114868,0.0030127577,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,920.0,0.0034526289,0.007457017,0.003451215,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,922.0,0.00388017,0.0054363804,0.0048144734,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,924.0,0.0050023207,0.0047682887,0.0047871796,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,926.0,0.0053911894,0.0068553546,0.002401544,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,928.0,0.0010558671,0.0075815376,0.0031261975,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,930.0,0.0021686514,0.0077422624,0.0041046203,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,932.0,0.0048491447,0.0047702705,0.004399079,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,934.0,0.006998261,0.0116456365,0.0021527263,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,936.0,0.001726693,0.009730581,0.0045756213,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,938.0,0.0015449567,0.0041042664,0.003257808,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,940.0,0.0061888597,0.0017672952,0.0054694605,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,942.0,0.00783584,0.0018906518,0.005795259,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,944.0,0.0059623737,0.0052968636,0.003817216,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,946.0,0.0038933458,0.009768615,0.0039690277,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,948.0,0.004571744,0.013422835,0.007257489,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,950.0,0.004342106,0.013742253,0.007845364,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,952.0,0.011090795,0.011159014,0.007894131,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,954.0,0.008238351,0.0072621815,0.007677132,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,956.0,0.005799149,0.0027873993,0.006136616,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,958.0,0.008742645,0.0022549634,0.011046701,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,960.0,0.008764406,0.0035734407,0.011000274,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,962.0,0.00996892,0.0041150576,0.0094030155,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,964.0,0.013276527,0.007697314,0.013962705,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,966.0,0.008356858,0.0056093647,0.012616002,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,968.0,0.014515338,0.003466325,0.01569517,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,970.0,0.015590603,0.003228692,0.020125115,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,972.0,0.013486892,0.002973056,0.023812344,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,974.0,0.01737415,0.0035928986,0.024884988,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,976.0,0.015026678,0.0067272736,0.02644625,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,978.0,0.018962374,0.008805674,0.030227771,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,980.0,0.015988242,0.00696248,0.03241774,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,982.0,0.021417102,0.024325576,0.034875527,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,984.0,0.026201298,0.01012786,0.038224548,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,986.0,0.027465625,0.02840341,0.035674095,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,988.0,0.026980322,0.024226254,0.041793365,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,990.0,0.023107113,0.028737392,0.043067727,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,992.0,0.029305814,0.033498008,0.04521934,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,994.0,0.026675096,0.0339501,0.04533789,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,996.0,0.027033612,0.0406746,0.0469768,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,998.0,0.026191019,0.03898411,0.047871325,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1000.0,0.029512294,0.05258376,0.05263725,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1002.0,0.030899933,0.04136043,0.055084933,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1004.0,0.031377047,0.044850986,0.053011917,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1006.0,0.028540818,0.0413776,0.055767275,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1008.0,0.030169608,0.050745584,0.056023303,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1010.0,0.030616831,0.045597646,0.05768416,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1012.0,0.02288488,0.04691577,0.059681688,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1014.0,0.03236487,0.048754226,0.05685035,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1016.0,0.03159344,0.05009815,0.057281483,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1018.0,0.035575747,0.048205096,0.058218546,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1020.0,0.033198535,0.054155994,0.05652573,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1022.0,0.03579853,0.053411115,0.05740345,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1024.0,0.035393342,0.057685077,0.05372614,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1026.0,0.03629195,0.064209916,0.052705135,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1028.0,0.032174803,0.06998084,0.052034,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1030.0,0.032634813,0.06768891,0.049147625,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1032.0,0.036264192,0.06581247,0.049044527,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1034.0,0.03403086,0.068167776,0.046412535,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1036.0,0.035711452,0.068260156,0.045356013,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1038.0,0.033803977,0.064553246,0.042896677,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1040.0,0.038084157,0.07205951,0.04402733,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1042.0,0.03902064,0.06781805,0.04000679,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1044.0,0.031492725,0.06596703,0.039238468,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1046.0,0.038862742,0.06628065,0.03863592,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1048.0,0.034999482,0.07486311,0.037723105,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1050.0,0.03823765,0.06089911,0.035651512,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1052.0,0.04000615,0.07189572,0.039913658,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1054.0,0.034766056,0.06687248,0.039716676,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1056.0,0.03727504,0.06805018,0.041478667,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1058.0,0.034091916,0.066546366,0.04647578,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1060.0,0.04034845,0.06571219,0.049253535,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1062.0,0.038605012,0.072167136,0.052713204,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1064.0,0.03282429,0.06177554,0.061605737,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1066.0,0.041624226,0.062338594,0.066097885,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1068.0,0.04213617,0.059400007,0.0728285,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1070.0,0.043688826,0.0585959,0.07701662,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1072.0,0.04882507,0.059955895,0.081234686,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1074.0,0.05491461,0.071112335,0.09101362,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1076.0,0.058715146,0.06858171,0.0951189,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1078.0,0.060846787,0.08303418,0.103711486,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1080.0,0.06277228,0.07927392,0.10927319,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1082.0,0.06856401,0.08544187,0.11765612,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1084.0,0.07273068,0.09322513,0.12499281,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1086.0,0.0743069,0.09577116,0.1290281,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1088.0,0.086542845,0.09047886,0.1364607,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1090.0,0.09014022,0.082667634,0.14418082,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1092.0,0.095295876,0.081851274,0.14323989,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1094.0,0.0920852,0.087927274,0.15086876,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1096.0,0.099773966,0.089278504,0.15434572,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1098.0,0.1072998,0.10551082,0.1572731,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1100.0,0.10235449,0.10068001,0.15889435,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1102.0,0.11015579,0.09670057,0.15816955,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1104.0,0.11116549,0.101624735,0.16437224,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1106.0,0.1174084,0.10231531,0.16264859,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1108.0,0.11918586,0.097163126,0.16702384,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1110.0,0.12021064,0.09942694,0.16044705,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1112.0,0.120002195,0.0928402,0.15798795,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1114.0,0.11949822,0.10302197,0.16152295,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1116.0,0.11736095,0.09879126,0.1602851,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1118.0,0.12672372,0.10218142,0.15770406,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1120.0,0.12330116,0.100148566,0.15235257,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1122.0,0.12729403,0.10786941,0.15421456,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1124.0,0.12867065,0.09543574,0.14712366,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1126.0,0.13010937,0.09795656,0.14060068,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1128.0,0.12980993,0.09492365,0.13269214,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1130.0,0.12571727,0.0923899,0.12652628,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1132.0,0.116251916,0.09733158,0.1234136,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1134.0,0.120732814,0.10073246,0.12042776,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1136.0,0.122401915,0.095145464,0.11217844,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1138.0,0.11969051,0.10082761,0.10112363,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1140.0,0.125891,0.097298324,0.1017395,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1142.0,0.118437015,0.09408257,0.0958113,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1144.0,0.12369445,0.089803,0.08534266,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1146.0,0.12526812,0.09221495,0.08340487,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1148.0,0.11581608,0.084638014,0.07800335,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1150.0,0.12624861,0.07863812,0.07140892,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1152.0,0.12252125,0.085425235,0.06440207,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1154.0,0.12127177,0.0810753,0.06066223,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1156.0,0.12904985,0.08572132,0.059214547,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1158.0,0.12212593,0.07669889,0.051500555,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1160.0,0.12460097,0.08572824,0.04852187,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1162.0,0.12111186,0.07589979,0.044194445,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1164.0,0.1146104,0.07837781,0.040440023,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1166.0,0.11937101,0.06439097,0.036324773,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1168.0,0.1111524,0.077118784,0.02942185,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1170.0,0.105882265,0.07410547,0.028262243,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1172.0,0.10266259,0.0669977,0.02709524,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1174.0,0.09785064,0.0641353,0.02052036,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1176.0,0.08853398,0.060095865,0.018589903,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1178.0,0.08385917,0.057593312,0.019635122,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1180.0,0.07935071,0.048155125,0.01563934,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1182.0,0.07447335,0.046731245,0.010065589,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1184.0,0.065900914,0.04464768,0.01185915,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1186.0,0.06149569,0.04170072,0.008842987,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1188.0,0.054830622,0.03709423,0.010792228,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1190.0,0.049470086,0.03381502,0.008609949,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1192.0,0.04095389,0.030257696,0.007911458,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1194.0,0.040503144,0.020863755,0.006663409,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1196.0,0.037060425,0.028301876,0.0013842377,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1198.0,0.027180158,0.018503776,0.0046674586,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1200.0,0.02276369,0.02502371,0.0006919002,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1202.0,0.0259609,0.023417471,0.0030910256,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1204.0,0.024282746,0.014398431,0.0036366328,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1206.0,0.019705683,0.013752845,0.0037444858,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1208.0,0.016541751,0.0012913903,0.0013438583,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1210.0,0.014037172,0.0034297912,0.0017101932,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1212.0,0.011189394,0.01368183,0.0010384116,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1214.0,0.011541588,0.0047938703,0.00051380007,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1216.0,0.009628565,0.00659445,0.00069191796,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1218.0,0.0063644233,0.010316038,0.0033684492,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1220.0,0.008876554,0.003377348,0.0014844529,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1222.0,0.011256672,0.0032696717,0.0019719815,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1224.0,0.010514914,0.0035057971,0.0015574001,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1226.0,0.007967378,0.0025188471,0.0019566463,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1228.0,0.0069283694,0.010380519,0.00017510942,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1230.0,0.0046916814,0.0028685862,0.003889539,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1232.0,0.010589627,0.0008662047,0.0033197105,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1234.0,0.008620835,0.011703154,0.0022215014,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1236.0,0.0063930615,0.008875867,0.0030090536,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1238.0,0.003876899,0.0071494645,0.0048893658,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1240.0,0.00961801,0.011719201,0.0016319322,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1242.0,0.0044937073,0.005805597,0.0025070077,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1244.0,0.007062809,0.0031344842,0.0012519384,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1246.0,0.0014395387,0.013947186,0.0008556267,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1248.0,0.007670516,0.004899016,0.0006725669,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1250.0,0.0014197608,0.013181054,0.0011497976,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1252.0,0.0044443444,0.011470666,0.0009892422,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1254.0,0.004060775,0.011266541,0.0007422871,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1256.0,0.007391084,0.011512326,0.00030548155,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1258.0,0.0029496823,0.00752881,0.0027007428,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1260.0,0.008805205,0.008154204,0.0005237251,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1262.0,0.0036012141,0.009960277,0.0031509064,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1264.0,0.008203012,0.01111278,0.0027571276,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1266.0,0.0015282814,0.020245502,0.002073212,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1268.0,0.0019280551,0.012790705,0.0027964783,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1270.0,0.0062126797,0.016218826,0.0035090426,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1272.0,0.0046940707,0.0071070744,0.005304109,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1274.0,0.004522274,0.019296901,0.0040418543,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1276.0,0.006116247,0.019006325,0.002796942,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1278.0,0.0025471565,0.0135283815,0.0071061216,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1280.0,0.0013950117,0.02162973,0.005724905,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1282.0,0.004256502,0.0062081995,0.0066612167,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1284.0,0.004540361,0.01400614,0.007477644,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1286.0,0.00034699752,0.02382587,0.006392606,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1288.0,0.0014866133,0.014924585,0.0063803685,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1290.0,0.005789931,0.00697591,0.011468906,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1292.0,0.0022449878,0.009173214,0.010048107,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1294.0,0.00030485578,0.011867393,0.010811362,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1296.0,0.005816386,0.013974921,0.009065353,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1298.0,1.6728047e-05,0.016125962,0.0119271455,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1300.0,0.0011140512,0.013373096,0.011450214,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1302.0,0.0015370897,0.008650603,0.011760398,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1304.0,0.0002844242,0.014848133,0.011066196,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1306.0,0.0036016682,0.0070311227,0.0124901775,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1308.0,0.0058345865,0.017756393,0.014626156,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1310.0,0.0018759782,0.0278173,0.015293932,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1312.0,0.006075005,0.017775211,0.016148401,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1314.0,0.0009839436,0.029410508,0.012869614,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1316.0,0.0050760177,0.022999028,0.01418229,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1318.0,0.0025094629,0.025764484,0.015943639,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1320.0,0.0018968723,0.033706475,0.012537812,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1322.0,0.006758474,0.013629156,0.015765037,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1324.0,0.002544594,0.03693409,0.0160902,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1326.0,0.007152439,0.03011692,0.016382324,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1328.0,0.00097299746,0.008677489,0.0151208555,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1330.0,0.0044814292,0.025971344,0.010576698,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1332.0,0.007493051,0.011969116,0.013346087,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1334.0,0.005196416,0.013344474,0.015712585,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1336.0,0.0056371805,0.006452526,0.013718355,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1338.0,0.008586976,0.004254608,0.013530405,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1340.0,0.0018999086,0.0027792123,0.0059951344,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1342.0,0.0020749497,0.0036051562,0.007204833,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1344.0,0.0035100195,0.009779852,0.010220566,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1346.0,0.0016935802,0.010998883,0.005737276,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1348.0,0.0044757663,0.0032369022,0.009385167,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1350.0,0.0039311773,0.014068175,0.012355799,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1352.0,0.0019060173,0.01412191,0.009330599,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1354.0,0.0063849105,0.02838317,0.01184845,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1356.0,0.006617068,0.018672884,0.009856486,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1358.0,0.0065923585,0.012868342,0.008389008,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1360.0,0.0025113216,0.02855802,0.004233858,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1362.0,0.0026089724,0.021688579,0.006909266,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1364.0,0.005720436,0.014877135,0.0045501194,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1366.0,0.002759671,0.013597242,0.00723708,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1368.0,0.0020333962,0.020840742,0.0052889693,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1370.0,0.0012031571,0.020161683,0.007163354,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1372.0,0.0015701066,0.018773636,0.004134267,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1374.0,0.0026680736,0.010149799,0.0052674636,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1376.0,0.008303184,0.025472643,0.0064696786,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1378.0,0.0064988737,0.0055470937,0.0020816757,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1380.0,0.009501478,0.016724704,0.0056316988,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1382.0,0.008626234,0.023625355,0.0044603446,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1384.0,0.014208242,0.014883656,0.0024722475,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1386.0,0.0075781383,0.015335221,0.0071111317,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1388.0,0.0036579524,0.0243458,0.0058714077,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1390.0,0.012135849,0.007885837,0.0024613317,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1392.0,0.009414117,0.017160911,0.0060400614,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1394.0,0.0073908344,0.014095739,0.008490618,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1396.0,0.0066866186,0.014577143,0.009644501,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1398.0,0.007327034,0.018027112,0.01143716,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1400.0,0.008594578,0.020084718,0.014209579,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1402.0,0.0021128152,0.017879767,0.013600922,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1404.0,0.009125211,0.015289459,0.012344942,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1406.0,0.003641811,0.016675295,0.014185615,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1408.0,0.0026561448,0.020844594,0.018692035,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1410.0,0.009488903,0.009929869,0.009431481,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1412.0,0.0132167125,0.020966059,0.020002363,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1414.0,0.0061776293,0.017809404,0.017414503,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1416.0,0.010536386,0.014215253,0.014053685,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1418.0,0.0035728517,0.022631269,0.022526726,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1420.0,0.007043747,0.008498589,0.008480595,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1422.0,0.0064198542,0.0032224334,0.0032233647,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1424.0,0.009755127,0.014664965,0.014664073,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1426.0,0.006946911,7.936757e-05,7.936757e-05,True
+Largest loss,Stilbite-Ca,pair-R050012,mask10,1428.0,0.001603337,0.015862754,0.015862754,True

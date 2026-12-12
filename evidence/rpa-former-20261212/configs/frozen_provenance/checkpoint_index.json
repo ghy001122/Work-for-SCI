@@ -1,0 +1,37 @@
+[
+  {
+    "scope": "fold_0",
+    "role": "B",
+    "seed": 2026,
+    "bytes": 1621081212,
+    "sha256": "71c9741ade8c751a3c8898b65438ee5caa0dfdc314b73bec31fbbd5f0915aeb4"
+  },
+  {
+    "scope": "fold_1",
+    "role": "B",
+    "seed": 2026,
+    "bytes": 1621081212,
+    "sha256": "1952c7d811a8b930cf95ebedc358c4e91b2e141814a89c60e8f579ec9ab57dda"
+  },
+  {
+    "scope": "fold_2",
+    "role": "B",
+    "seed": 2026,
+    "bytes": 1621081212,
+    "sha256": "4ee068faf183d888150ba4952ebc04c3907720bf317f9ba01cd55bf4a027d73e"
+  },
+  {
+    "scope": "fold_3",
+    "role": "B",
+    "seed": 2026,
+    "bytes": 1621081212,
+    "sha256": "0ab09ff73cb25c4600ce13ff2bc0b78e38c9bd27124941aae7dce024912dbb63"
+  },
+  {
+    "scope": "full",
+    "role": "B",
+    "seed": 2026,
+    "bytes": 1621081212,
+    "sha256": "aa1f4e4eacc62ed69f40bf7fdda0d11e79b4f2d28d91263d96705c2fedee2186"
+  }
+]

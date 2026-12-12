@@ -6,6 +6,12 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## RPA-Former 的证据快照
+
+内部沿用 88 种、160 件、794 个实测参考峰及原检索图库的 72 个查询。公开快照含两工作点、五工况的发布谱和逐标本／逐物种／逐峰评分，以及幅度、扰动、排序、物理输运和资源消耗的来源。新增 RPA-Former 和匹配 MLP 权重与对应候选随快照提供。独立评分从冻结预测、实测谱和连续有效掩码复算，不依赖冻结 B 的大权重。[复算入口和文件范围](../evidence/rpa-former-20261212/README.md) · [逐文件来源](../evidence/rpa-former-20261212/artifact_manifest.csv)
+
+外部使用原 Table 4 的已揭盲档案。主分析取 303 种／392 件／734 条，其中 532、780、785 nm 各为 379、245、110 条观测。R250003 和 R250132 的降序坐标修复作为敏感性分析，注册总数 305 种／394 件／736 条。种×波长内汇总峰计数，同种各可用波长等权，最后物种等权。缺少独立外部检索库，Top-1 记 NA。[逐观测外部结果](../evidence/rpa-former-20261212/tables/external_observations.csv) · [原观测名册](../evidence/physpec-table4-20261211/external_observations_metadata.csv)
+
 ## LogPhyMoE-Sprint 的证据快照
 
 本轮继续使用原内部 160 件／88 种，四折每折 66 种训练、22 种适配与评分。新增网络只完成 Seed 2026，冻结 B/B_G、S4_B10 和历史 27 候选的三种子记录独立列出。用于复算的原测量谱、连续有效掩码及 72 个检索查询标本均随新快照公开。[公开数据范围与成员](../evidence/logphymoe-sprint-20261212/README.md) · [逐文件来源](../evidence/logphymoe-sprint-20261212/artifact_manifest.csv)

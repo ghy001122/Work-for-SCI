@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-12T11:22:18.029648+00:00",
+  "predictions": {
+    "release_external_p0.npz": "04e8cf5a05dc2faf50a40b7614d98d76ea31fe6fe204642814c4d7b48d7d1cdb",
+    "release_external_p1.npz": "357eb614acd216d22b06d58af6fadb8994fe411fa56c95eacedc043b7bf20bf1"
+  },
+  "role": "Post-unblinding retrospective cross-wavelength analysis",
+  "n": 394,
+  "full88_config_sha256": "0b80e9ae5c1b62844b4fbaf5d6699e2010f2ed44f6cde67bb5be42be8380f954",
+  "new_blind_events": 0
+}

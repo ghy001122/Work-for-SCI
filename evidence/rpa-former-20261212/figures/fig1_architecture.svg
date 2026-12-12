@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="663.3pt" height="272.16pt" viewBox="0 0 663.3 272.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T19:28:34.813742</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 272.16 
+L 663.3 272.16 
+L 663.3 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.4093 140.94432 
+L 149.4072 140.94432 
+Q 159.6744 140.94432 159.6744 137.39616 
+L 159.6744 74.85984 
+Q 159.6744 71.31168 149.4072 71.31168 
+L 29.4093 71.31168 
+Q 19.1421 71.31168 19.1421 74.85984 
+L 19.1421 137.39616 
+Q 19.1421 140.94432 29.4093 140.94432 
+z
+" clip-path="url(#pdf279fdf96)" style="fill: #f6f8f8; stroke: #196277; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 202.6683 140.94432 
+L 380.4192 140.94432 
+Q 390.6864 140.94432 390.6864 137.39616 
+L 390.6864 74.85984 
+Q 390.6864 71.31168 380.4192 71.31168 
+L 202.6683 71.31168 
+Q 192.4011 71.31168 192.4011 74.85984 
+L 192.4011 137.39616 
+Q 192.4011 140.94432 202.6683 140.94432 
+z
+" clip-path="url(#pdf279fdf96)" style="fill: #f6f8f8; stroke: #196277; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 440.0973 140.94432 
+L 624.2652 140.94432 
+Q 634.5324 140.94432 634.5324 137.39616 
+L 634.5324 74.85984 
+Q 634.5324 71.31168 624.2652 71.31168 
+L 440.0973 71.31168 
+Q 429.8301 71.31168 429.8301 74.85984 
+L 429.8301 137.39616 
+Q 429.8301 140.94432 440.0973 140.94432 
+z
+" clip-path="url(#pdf279fdf96)" style="fill: #f6f8f8; stroke: #b45c28; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 202.6683 236.30112 
+L 380.4192 236.30112 
+Q 390.6864 236.30112 390.6864 232.75296 
+L 390.6864 181.30464 
+Q 390.6864 177.75648 380.4192 177.75648 
+L 202.6683 177.75648 
+Q 192.4011 177.75648 192.4011 181.30464 
+L 192.4011 232.75296 
+Q 192.4011 236.30112 202.6683 236.30112 
+z
+" clip-path="url(#pdf279fdf96)" style="fill: #f6f8f8; stroke: #267a69; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 440.0973 236.30112 
+L 624.2652 236.30112 
+Q 634.5324 236.30112 634.5324 232.75296 
+L 634.5324 181.30464 
+Q 634.5324 177.75648 624.2652 177.75648 
+L 440.0973 177.75648 
+Q 429.8301 177.75648 429.8301 181.30464 
+L 429.8301 232.75296 
+Q 429.8301 236.30112 440.0973 236.30112 
+z
+" clip-path="url(#pdf279fdf96)" style="fill: #f6f8f8; stroke: #267a69; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #196277; font: 700 10.2px 'DejaVu Sans'; text-anchor: start" x="32.6178" y="91.702406" transform="rotate(-0 32.6178 91.702406)">Observed IR</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(32.6178 107.118656)">Native axis + mask</text>
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(32.6178 118.055706)">Frozen normalization</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #196277; font: 700 10.2px 'DejaVu Sans'; text-anchor: start" x="205.8768" y="91.702406" transform="rotate(-0 205.8768 91.702406)">Physical anchor A</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(205.8768 107.118656)">Distinct training-species donors</text>
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(205.8768 118.055706)">Amplitude, bounded log transport</text>
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(205.8768 128.992756)">90% donor + 10% frozen B</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #b45c28; font: 700 10.2px 'DejaVu Sans'; text-anchor: start" x="443.3058" y="91.702406" transform="rotate(-0 443.3058 91.702406)">Anchor-Delta Transformer</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(443.3058 107.118656)">Query and donor IR, donor Raman</text>
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(443.3058 118.055706)">Anchor, spectral change, window</text>
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(443.3058 128.992756)">Cross-donor attention; utility score</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #267a69; font: 700 10.2px 'DejaVu Sans'; text-anchor: start" x="205.8768" y="198.147206" transform="rotate(-0 205.8768 198.147206)">Legal actions</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(205.8768 213.563456)">Identity, undo, or one band edit</text>
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(205.8768 224.500506)">At most 18 spectra; no blind-zone edits</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #267a69; font: 700 10.2px 'DejaVu Sans'; text-anchor: start" x="443.3058" y="198.147206" transform="rotate(-0 443.3058 198.147206)">Published spectrum</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(443.3058 213.563456)">Edit above the calibrated threshold</text>
+    <text style="fill: #253340; font: 8.6px 'DejaVu Sans'" transform="translate(443.3058 224.500506)">Otherwise publish A exactly</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 160.392396 106.128 
+Q 174.433492 106.128 187.021144 106.128 
+" style="fill: none; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 183.421144 104.328 
+L 187.021144 106.128 
+L 183.421144 107.928 
+z
+" style="fill: #70808a; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 293.148 143.61145 
+Q 293.148 158.240777 293.148 171.416661 
+" style="fill: none; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 294.948 167.816661 
+L 293.148 171.416661 
+L 291.348 167.816661 
+z
+" style="fill: #70808a; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 387.731188 193.546296 
+Q 416.676483 169.328568 444.507044 146.043508 
+" style="fill: none; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 440.590936 146.97308 
+L 444.507044 146.043508 
+L 442.901037 149.734137 
+z
+" style="fill: #70808a; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 533.7855 143.61145 
+Q 533.7855 158.240777 533.7855 171.416661 
+" style="fill: none; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 535.5855 167.816661 
+L 533.7855 171.416661 
+L 531.9855 167.816661 
+z
+" style="fill: #70808a; stroke: #70808a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #70808a; font: 8.5px 'DejaVu Sans'; text-anchor: start" x="23.634" y="255.816" transform="rotate(-0 23.634 255.816)">Four species-held-out folds   •   Primary operating point fp130   •   Risk is reported after spectrum selection</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="fill: #253340; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="321.3" y="22.263281" transform="rotate(-0 321.3 22.263281)">RPA-Former   |   From measured IR to a single released Raman spectrum</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdf279fdf96">
+   <rect x="10.8" y="39.6" width="641.7" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

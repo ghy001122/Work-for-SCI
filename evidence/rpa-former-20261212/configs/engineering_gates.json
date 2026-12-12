@@ -1,0 +1,18 @@
+{
+  "F-A": {
+    "clean": false,
+    "robust": false,
+    "composite": false
+  },
+  "F-D": {
+    "clean": false,
+    "robust": false,
+    "composite": false
+  },
+  "D_LP-D": {
+    "lite": false
+  },
+  "A_LP-A": {
+    "lite": false
+  }
+}

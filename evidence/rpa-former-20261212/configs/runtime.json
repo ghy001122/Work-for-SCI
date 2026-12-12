@@ -1,0 +1,17 @@
+{
+  "training": {
+    "python": "3.8.10",
+    "torch": "2.0.0+cu118",
+    "cuda": "11.8",
+    "numpy": "1.24.2",
+    "scipy": "1.10.1",
+    "gpu": "Tesla V100-PCIE-32GB"
+  },
+  "offline_replay": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "torch": "2.5.1+cpu"
+  }
+}

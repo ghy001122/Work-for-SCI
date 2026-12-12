@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-12T11:24:50.415710+00:00",
+  "kind": "one retrospective scoring access to previously revealed truth",
+  "forecast_seal": "b693ce2f9114d5919571c55579d2fb18edd5967d870be56dbd804a86e6258955",
+  "normal_parity": {
+    "fp130_B": 2.9802322387695312e-08,
+    "fp130_S4_B10": 1.0134652272952849e-07,
+    "fp100_B": 2.9802322387695312e-08,
+    "fp100_S4_B10": 1.5805326425422095e-07
+  }
+}

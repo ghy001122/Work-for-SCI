@@ -1,0 +1,26 @@
+{
+  "study": "RPA-Former-Final",
+  "published_at_shanghai_date": "2026-12-12",
+  "inherits_public_commit": "3987cf6bed4edf38c2291fd7697171643b1e87a1",
+  "numerical_evidence_and_documentation_files": 222,
+  "bytes_excluding_manifest_and_this_record": 200916307,
+  "new_model_checkpoints": 18,
+  "replay_scope": "Independent scoring of stored released spectra, CPU re-execution of eight locked fold networks, figure regeneration",
+  "included": "Frozen predictions, candidate tensors, score input and masks, fitted front ends, selection decisions, new checkpoints, numerical source tables and figures",
+  "omitted": [
+    "8,303,742,564-byte local review ZIP and the five inherited large B checkpoints",
+    "raw RRUFF archive ZIPs and native deployment input files",
+    "remote task logs, private execution materials, and duplicate transport archives"
+  ],
+  "external_role": "Post-unblinding retrospective of the original Table 4 archive",
+  "original_common_denominators": {
+    "species": 303,
+    "specimens": 392,
+    "observations": 734
+  },
+  "coordinate_repair_denominators": {
+    "species": 305,
+    "specimens": 394,
+    "observations": 736
+  }
+}

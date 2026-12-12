@@ -4,7 +4,13 @@
 
 本研究以同标本的实测红外光谱（IR）为条件，预测规定采集条件下的相对 Raman 谱。目标是在训练未见的矿物种上，同时降低整谱 RMSE、提高峰匹配 F1，并量化找回真峰所需付出的假峰代价。推理使用 IR、观测掩码和波数坐标，供体方法同时访问当前训练库。物种名和标本身份用于配对、隔离与统计。
 
-## 2026-12-12　物理候选与 Transformer 四折完成
+## 2026-12-12　RPA-Former 四折与外部回顾完成
+
+RPA-Former 在原 88 种、160 件的物种隔离四折上检验了缺带幅度修复、共同观测域供体匹配，以及带 Anchor-Delta 编码的候选 Transformer。主工作点 fp130 下，完整模型的正常宏峰 F1 为 **0.21609**，与所选物理锚点持平。四种退化的平均 F1 为 **0.09882**，原单供体对数配准 single_log 为 **0.09140**。物种配对的 95% 描述性区间为 [−0.00161, +0.01665]。三个工程晋级条件均未达到，新增网络止于 Seed 2026。[研究裁决与四表四图](reports/rpa-former.md) · [当前研究进展](docs/progress.md) · [公开复算](evidence/rpa-former-20261212/README.md)
+
+单独替换幅度头后，重度缺带（Mask25）的幅度触界从 **157/160** 降至 **1/160**，零检出从 **80 件** 增至 **103 件**。轻度缺带（Mask10）的 F1 从 **0.08804** 升至 **0.15903**。在已揭盲的共同外部队列 303 种／392 件／734 条观测上，完整模型和 single_log 的并集 F1 分别为 **0.10581** 和 **0.11217**。原 Table 4 的预登记结论见下文。[逐折幅度诊断](evidence/rpa-former-20261212/tables/step1_amplitude_diagnostic.csv) · [外部与风险源表](evidence/rpa-former-20261212/tables/table4_retrospective_risk.csv)
+
+## 2026-12-12　上一轮 LogPhyMoE-Sprint
 
 完成查询 IR 条件化的 LogPhyMoE-Former、同输入 MLP、PhyLite，以及缺带、噪声与已揭盲外部回顾。内部 Seed 2026、88 种／160 件、fp130 上，Transformer 的宏峰 F1 为 **0.18426**，S4_B10 为 **0.18223**，训练侧预选确定性对照为 **0.20578**。Transformer 相对 S4_B10 净多命中 6 个真峰，Top-1 从 43.42% 升至 47.37%，RMSE 从 0.12437 升至 0.12464。三条工程晋级线均未通过，按协议结束新增网络的扩种子。[本轮结果与局限](reports/logphymoe-sprint.md) · [四张源表](evidence/logphymoe-sprint-20261212/tables/table1_main_comparison.csv) · [公开证据与复算](evidence/logphymoe-sprint-20261212/README.md)
 
@@ -35,6 +41,7 @@ S4_B10 从训练库检索一条供体谱，经重排与幅度标定后与 10% �
 
 | 阅读目的 | 入口 |
 |---|---|
+| 查看最新的退化诊断、强对照与外部回顾 | [RPA-Former 结果](reports/rpa-former.md) · [执行协议](evidence/rpa-former-20261212/PROTOCOL.md) · [离线复算](evidence/rpa-former-20261212/README.md) |
 | 核实 Table 4 的独立检验和分母 | [研究结论](reports/table4-external.md) · [登记协议摘录](evidence/physpec-table4-20261211/protocol.json) · [逐物种配对值](evidence/physpec-table4-20261211/external/paired_species.csv) |
 | 理解队列、供体与模型选择 | [研究进程](docs/progress.md) · [背景与方法](docs/background-and-methods.md) · [开发阶段报告](reports/physpec-bridge.md) |
 | 查明数据、采集条件、分折和评价规则 | [数据与证据](docs/data-and-evidence.md) · [评估协议](docs/study-protocol.md) · [研究规则](docs/research-rules.md) |

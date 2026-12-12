@@ -1,6 +1,6 @@
 # 研究进程与主张状态
 
-更新于 2026-12-12。**LogPhyMoE-Sprint 四折和一次外部回顾已完成。** 三条工程晋级线均未通过，按协议结束新增网络的扩种子，已有结果可进入论文组织。相对 S4_B10 的真峰和检索收益伴随 RMSE 增加，预选确定性对照仍有更高 F1。旧 Table 4 的首次外部检验及其配对结论按原登记口径保留。[新结果](../reports/logphymoe-sprint.md) · [公开复算](../evidence/logphymoe-sprint-20261212/README.md) · [旧 Table 4](../reports/table4-external.md)
+更新于 2026-12-12。**RPA-Former 已完成 Seed 2026 四折、全 88 种部署和外部回顾。** 工程晋级线未通过。当前进入论文证据组织，重点是同标本基准、幅度触界在退化工况下与检峰的关系，以及有强物理锚点时神经编辑的实测边界。[RPA-Former 结果](../reports/rpa-former.md) · [公开复算](../evidence/rpa-former-20261212/README.md) · [原 Table 4](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -22,15 +22,23 @@
 | LogPhyMoE 训练侧诊断 | Fold-0 的 66 种／120 件按三组留出，2×3 候选诊断、三组置换与候选效用事后最优。各折独立选择相同框架的合法候选分支。 | [六格与源表](../evidence/logphymoe-sprint-20261212/reports/STEP1_DIAGNOSTIC.md) |
 | LogPhyMoE 神经与轻量四折 | Seed 2026 完成 Transformer、等信息 MLP、Lite 和两档发布。Transformer F1 为 0.18426，MLP 为 0.18822，预选确定性对照为 0.20578。Lite 的 FP 与 Top-1 未通过替代门槛。 | [主表](../evidence/logphymoe-sprint-20261212/tables/table1_main_comparison.csv) · [模型选择](../evidence/logphymoe-sprint-20261212/reports/MODEL_SELECTION.md) |
 | 锁定后压力与外部回顾 | 五种输入条件×三方法×两工作点。旧共同队列新模型 F1 为 0.11450，另列两件坐标修复。全部外部结果属于已揭盲档案的回顾。 | [源表与分母](../evidence/logphymoe-sprint-20261212/tables/table3_stress_and_retrospective.csv) |
-| 本轮论文资产与复算 | 四表四图、25 检查点、4,073 项数值核对、20,952 物理映射重建、2,560 个权重发布决定重放。停止扩种子并进入论文组织。 | [研究裁决](../reports/logphymoe-sprint.md) · [复算入口](../evidence/logphymoe-sprint-20261212/README.md) |
+| LogPhyMoE-Sprint 论文资产与复算 | 四表四图、25 检查点、4,073 项数值核对、20,952 物理映射重建、2,560 个权重发布决定重放。 | [研究裁决](../reports/logphymoe-sprint.md) · [复算入口](../evidence/logphymoe-sprint-20261212/README.md) |
+| RPA-Former 幅度与观测一致检索 | 沿用冻结供体身份的幅度修复在 Mask10 改善了检峰。Mask25 触界从 157 降到 1，零检出从 80 增到 103。共同域检索在四折中的一折入选。 | [幅度诊断](../evidence/rpa-former-20261212/reports/STEP1_DIAGNOSTIC.md) |
+| RPA-Former 四折与部署 | 两个工作点、五工况和匹配 MLP 齐备。完整模型与所选锚点的正常 F1 持平，神经增量未过晋级线。全 88 种部署再次实例化强确定性对照，并在 303 种共同外部队列上回顾评分。 | [主表](../evidence/rpa-former-20261212/tables/table1_main_comparison.csv) · [外部源表](../evidence/rpa-former-20261212/tables/table4_retrospective_risk.csv) |
 
-## LogPhyMoE-Sprint 的当前证据
+## RPA-Former 的当前证据
+
+fp130 下完整模型 F 的正常宏峰 F1 为 0.21609，锚点 A 为 0.21609，single_log D 为 0.21679。F 的四退化平均 F1 相对 D 高 0.00742，95% 描述性区间 [−0.00161, +0.01665]。相对 A 的差为 −0.00035。正常时只编辑 3/160 件，相对 A 净增真峰为零。匹配 MLP 的四退化平均 F1 为 0.10161，完整模型为 0.09882。固定背景交换未通过轻量晋级，主方法继续使用冻结 B。[稳健性源表](../evidence/rpa-former-20261212/tables/table2_robustness.csv) · [配对对照与成本](../evidence/rpa-former-20261212/tables/table3_physics_ablation_efficiency.csv)
+
+全 88 种部署按原选择规则确定的 C 与 D 同为单供体分带对数配准，A 也选出相同谱。在 303 种／392 件／734 条原共同外部队列上，完整模型的并集 F1 为 0.10581，D 为 0.11217。差值的描述性区间跨零。两例坐标修复另报 305 种／394 件／736 条。单一 IR 距离的外部风险排序优于融合分。新预测与风险分封存后才读取本轮评分所用的历史外部测量，证据属已揭盲档案的回顾。[外部配对和覆盖分母](../evidence/rpa-former-20261212/tables/table4_retrospective_risk.csv) · [访问记录](../evidence/rpa-former-20261212/configs/RETROSPECTIVE_ACCESS.json)
+
+## LogPhyMoE-Sprint 的历史证据
 
 相对 S4_B10，Transformer 宏峰 F1 差 +0.00203，描述性 95% 物种配对区间 [−0.03506,+0.03783]，新增／丢失真峰为 12／6，Top-1 高 3.95 个百分点。相对预选确定性对照，F1 差 −0.02152，区间 [−0.06985,+0.02141]。同候选池 Transformer 相对 MLP 的 F1 差为 −0.00396。真实 IR 置换和几何匹配结果支持条件信息与约束候选的作用，对数、跨供体和注意力各自的稳定增益仍待证据。[配对差及胜平负](../evidence/logphymoe-sprint-20261212/tables/table2_core_ablation.csv)
 
 本轮仅新增训练 Seed 2026。未通过晋级和 Lite 替代门槛后按原指令收口，下一步可组织基准重审、受约束候选选择、真峰得失和部署代价的论文主张。外部回顾显示 F1 小幅增加，同时 RMSE 与实际误报增加。旧目标的格式访问和两件降序坐标修复均留有记录。[执行与偏差](../evidence/logphymoe-sprint-20261212/reports/EXECUTION_SUMMARY.md)
 
-当前外部回顾表比较 B、S4_B10 与唯一锁定的神经模型。内部训练侧预选的强确定性配准尚缺对应的全量外部配对结果，这限制了对神经选择迁移增量的归因。补齐该对照是否值得开展，可依据现有冻结规则单独裁定。[已完成的外部比较](../evidence/logphymoe-sprint-20261212/tables/retrospective.csv)
+该轮外部表比较 B、S4_B10 与锁定的神经模型。后续 RPA-Former 按冻结规则在全开发库上实例化强确定性对照，并为新模型提供同一外部队列的配对差。[Sprint 外部回顾](../evidence/logphymoe-sprint-20261212/tables/retrospective.csv) · [RPA-Former 全量强对照](../evidence/rpa-former-20261212/configs/full_controls.json)
 
 ## 旧 Table 4 与 PhySpec 阶段的证据
 
@@ -49,4 +57,4 @@
 
 正文以同一 RRUFF 档案中未见物种的宏峰 F1 为核心，同时给出基线、误报、召回、RMSE 和两个激发条件下的相对峰高误差。补充材料保留全角色结果、逐物种配对值、质量敏感性、失败分母和不可估计项。历史输入 A 档用于解释冻结输入的经验可比性。新档案或新实验室泛化、同等误报下的优势及困难峰归因仍有待独立证据。
 
-本轮 736 条目标均已揭盲。后续任何使用这些结果调整模型或阈值的分析，都应标明其开发用途。开发期的 2027、2028 同种子 B200+50 预算对照仍按原缺项记录。[开发证据](../reports/physpec-bridge.md) · [外部登记、配对与结论](../reports/table4-external.md)
+原 Table 4 的 736 条目标均已揭盲。后续任何使用这些结果调整模型或阈值的分析，都应标明其开发用途。开发期的 2027、2028 同种子 B200+50 预算对照仍按原缺项记录。[开发证据](../reports/physpec-bridge.md) · [外部登记、配对与结论](../reports/table4-external.md)
