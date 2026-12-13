@@ -1,0 +1,48 @@
+internal 0.0
+obs 11.6
+pair_tables 14.7
+cross_table 67.9
+menu_analysis 73.5
+risk_tables 94.3
+finish 126.5
+{
+  "replay": "external measured observations",
+  "verified": {
+    "amplitude_grid.csv": 19200,
+    "amplitude_scan.csv": 24,
+    "candidate_ledger.csv": 4800,
+    "candidate_reachability.csv": 12800,
+    "cross_effects.csv": 240,
+    "cross_scores.csv": 48,
+    "cross_species.csv": 3282,
+    "diversity_means.csv": 30,
+    "expert_diversity.csv": 4800,
+    "external_scores.csv": 224,
+    "external_species.csv": 49952,
+    "internal_samples.csv": 29600,
+    "internal_scores.csv": 185,
+    "internal_species.csv": 16280,
+    "mechanism_cross_replay.csv": 1920,
+    "menu_samples.csv": 12800,
+    "menu_scores.csv": 80,
+    "native_cost.csv": 5,
+    "native_queries.csv": 200,
+    "paired.csv": 2080,
+    "paired_species.csv": 64688,
+    "physical_checks.csv": 120,
+    "reachability.csv": 48,
+    "risk_curves.csv": 15860,
+    "risk_inputs.csv": 2388,
+    "risk_results.csv": 344,
+    "route_decisions.csv": 9600,
+    "routing_effects.csv": 60,
+    "SI_transfer305.csv": 576,
+    "Table1_clean.csv": 45,
+    "Table2_robustness.csv": 290,
+    "Table3_mechanisms.csv": 1875,
+    "Table4_transfer.csv": 580,
+    "truth_reachability.csv": 15880
+  },
+  "errors": [],
+  "seconds": 129.86
+}

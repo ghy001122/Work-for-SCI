@@ -1,0 +1,63 @@
+{
+  "snapshot": "PhysRoute-Former / IR to relative Raman spectra of unseen minerals",
+  "date": "2026-12-13",
+  "scientific_run": "PhysRoute-Former-Final",
+  "parent": "288abb004bf6684e5439ee96951d5172b23ba13c",
+  "split_seed": 2026,
+  "primary": "fp130",
+  "secondary": "fp100",
+  "stage": "species-disjoint development and retrospective transfer; model development closed",
+  "data": "Derived arrays from paired measurements and exact archived predictions. See docs/data-and-evidence.md for sources.",
+  "internal": {
+    "species": 88,
+    "specimens": 160,
+    "folds": 4,
+    "calibration": "11/11 bidirectional",
+    "views": 5,
+    "reference_peaks": 794
+  },
+  "external": {
+    "status": "previously revealed, same archive; no external adaptation",
+    "common": [
+      303,
+      392,
+      734
+    ],
+    "sensitivity": [
+      305,
+      394,
+      736
+    ],
+    "order": "species/specimens/observations",
+    "repaired": [
+      "R250003",
+      "R250132"
+    ]
+  },
+  "checks": {
+    "independent_ledger": "validation/core.json",
+    "csv_replay": "validation/public_replay.json",
+    "weight_replay": "validation/weights_cpu.json"
+  },
+  "shared": "inherited_inputs.csv lists scoring dependencies already in this repository. Retain the adjacent RPA snapshot.",
+  "inventory": "artifact_manifest.csv covers this directory except the manifest itself; hashes are of repository bytes.",
+  "includes": [
+    "20 neural and 4 MLP selection checkpoints; 8 fold refits and 2 deployment refits",
+    "physical heads and candidate, calibration, release and diagnostic arrays",
+    "35 CSVs, figures, figure inputs, locks, trials and scientific code",
+    "replay from released spectra and from refitted router weights on frozen candidate inputs"
+  ],
+  "excludes": [
+    "original acquisition archives, private task instructions and runtime/remote orchestration",
+    "inherited B/B_G training weights, transient training caches, native GPU environment and inputs for raw retraining",
+    "no new blind data, prospective test, or seed 2027/2028 training"
+  ],
+  "adaptations": {
+    "src/experts.py": "use sibling public RPA snapshot",
+    "src/figures.py": "write to separate output tree",
+    "src/verify.py": "temporary directory in current working directory and strict coverage checks",
+    "src/transfer.py": "require existing retrospective receipt; cannot record a new event",
+    "src/native.py": "strip trailing space only",
+    "logs/bench_0.log": "remove absolute runtime path prefixes, preserve original failure and subsequent timing"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 4.9798760414123535
+    }
+  ],
+  "best": {
+    "epoch": 1,
+    "loss": 4.9798760414123535
+  },
+  "seconds": 0.3527989387512207,
+  "params": 113978,
+  "recipe": {
+    "graph": "mlp",
+    "prior": true,
+    "drop": 0.1,
+    "lr": 0.0002,
+    "temp": 2,
+    "fp": 1.5,
+    "seed": 2026,
+    "trial": 0
+  }
+}

@@ -19,3 +19,7 @@ evidence/logphymoe-sprint-20261212/** -text -whitespace
 evidence/rpa-former-20261212/** -text whitespace=cr-at-eol
 evidence/rpa-former-20261212/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
 evidence/rpa-former-20261212/src/audit_s4_amplitude.py whitespace=cr-at-eol,-blank-at-eof
+
+# Sealed predictions, thresholds and CPU reference ledgers must retain their bytes.
+evidence/physroute-former-20261213/** -text whitespace=cr-at-eol
+evidence/physroute-former-20261213/figures/*.svg whitespace=cr-at-eol,-blank-at-eol

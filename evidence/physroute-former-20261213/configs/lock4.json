@@ -1,0 +1,37 @@
+{
+  "fixed": 0,
+  "q": 0.95,
+  "rule": [
+    0.25,
+    0.0015584448664170722,
+    0
+  ],
+  "neural": {
+    "recipe": {
+      "graph": "att",
+      "prior": true,
+      "drop": 0.1,
+      "lr": 0.0002,
+      "temp": 2,
+      "fp": 1.5,
+      "seed": 2026,
+      "trial": 1
+    },
+    "epoch": 1,
+    "tau": null
+  },
+  "mlp": {
+    "recipe": {
+      "graph": "mlp",
+      "prior": true,
+      "drop": 0.1,
+      "lr": 0.0002,
+      "temp": 2,
+      "fp": 1.5,
+      "seed": 2026,
+      "trial": 0
+    },
+    "epoch": 3,
+    "tau": null
+  }
+}

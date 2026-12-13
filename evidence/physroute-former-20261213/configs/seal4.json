@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-13T10:20:34.288044+00:00",
+  "n": 394,
+  "sha256": {
+    "cache/pubext0.npz": "03593326f23f9bb6a0923a0c1ccb69c4a8667b895921350924b883bed3938b53",
+    "cache/pubext1.npz": "f6e11fd21226d08917fcaa71d1b107dcd56f78507844bfe967f22aa747ce7d8e",
+    "configs/lock4.json": "18e0575f2c52854e1e6e2d3b5fe5f59ac2dd0570ffe9f016365c083da25682db",
+    "configs/cal4_0.json": "164f718aea30b208b3cbd18c358b76b775eed5482b8e6ce418c9836813bb270d",
+    "configs/cal4_1.json": "f19e51278badadbf246d930009589720c8d254fa310cc7f385a814a12165d41c",
+    "configs/runtime.json": "19a9fdd434d502629c3ff1905058eadda4cd8606ae94b59331792ac9dfeea180",
+    "checkpoints/f4_mlp_final.pt": "188615cd946c57fa7dbe7f9fe4fac35aa74b5a0af0e1422fe29ac4127f6acda9",
+    "checkpoints/f4_neural_final.pt": "f38e9bbb484c603185c0a1e301c9bf37ae058b96c09d44eb1449cc83599b12fb"
+  }
+}

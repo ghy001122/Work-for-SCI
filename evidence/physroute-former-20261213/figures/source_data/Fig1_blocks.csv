@@ -1,0 +1,22 @@
+x,y,width,height,label
+0.03,4.13,2.26,0.83,Observed IR + mask
+2.79,4.13,2.32,0.83,"OSA-Conformer
+visible-band pooling"
+0.03,2.99,2.26,0.83,Shared B + donor library
+2.79,2.99,2.32,0.83,"D  /  R1  /  R2
+SA-Delta encoding"
+0.03,1.85,2.26,0.83,Operator statistics
+2.79,1.85,2.32,0.83,"PO-FiLM
+bounded modulation"
+5.71,2.45,2.08,1.9,"HBEGA
+3 experts × 2 bands
+edge-biased attention"
+8.32,2.45,2.06,1.9,"ASU-inspired score
+local utility
++ context residual"
+10.92,2.45,1.93,1.9,"Hard-MoPE
+select one
+625 samples"
+0.03,0.04,3.85,0.75,Fold-legal paired Raman reference
+4.43,0.04,3.16,0.75,Counterfactual expert utilities
+8.32,0.04,4.53,0.75,PCUD  /  listwise + regression + regret + visibility

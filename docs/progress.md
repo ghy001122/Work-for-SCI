@@ -1,6 +1,6 @@
 # 研究进程与主张状态
 
-更新于 2026-12-12。**RPA-Former 已完成 Seed 2026 四折、全 88 种部署和外部回顾。** 工程晋级线未通过。当前进入论文证据组织，重点是同标本基准、幅度触界在退化工况下与检峰的关系，以及有强物理锚点时神经编辑的实测边界。[RPA-Former 结果](../reports/rpa-former.md) · [公开复算](../evidence/rpa-former-20261212/README.md) · [原 Table 4](../reports/table4-external.md)
+更新于 2026-12-13。**PhysRoute-Former 完成单种子四折、全 88 种部署和已揭盲外部回顾。** 本轮工程裁决为 A，研究转向英文成文。主线是检索与幅度的交互、受观测约束的物理候选和神经选择的实际收益，同时保留固定专家更强、外部规则持平及计算开销。[本轮结果](../reports/physroute-former.md) · [复算](../evidence/physroute-former-20261213/README.md) · [早期独立比较](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -25,8 +25,15 @@
 | LogPhyMoE-Sprint 论文资产与复算 | 四表四图、25 检查点、4,073 项数值核对、20,952 物理映射重建、2,560 个权重发布决定重放。 | [研究裁决](../reports/logphymoe-sprint.md) · [复算入口](../evidence/logphymoe-sprint-20261212/README.md) |
 | RPA-Former 幅度与观测一致检索 | 沿用冻结供体身份的幅度修复在 Mask10 改善了检峰。Mask25 触界从 157 降到 1，零检出从 80 增到 103。共同域检索在四折中的一折入选。 | [幅度诊断](../evidence/rpa-former-20261212/reports/STEP1_DIAGNOSTIC.md) |
 | RPA-Former 四折与部署 | 两个工作点、五工况和匹配 MLP 齐备。完整模型与所选锚点的正常 F1 持平，神经增量未过晋级线。全 88 种部署再次实例化强确定性对照，并在 303 种共同外部队列上回顾评分。 | [主表](../evidence/rpa-former-20261212/tables/table1_main_comparison.csv) · [外部源表](../evidence/rpa-former-20261212/tables/table4_retrospective_risk.csv) |
+| PhysRoute-Former | 检索与幅度联合修复后，Mask25 交叉回放由 9 个真峰提升到 67 个。三专家整谱选择优于原配准的四退化均值；内部神经增量集中在少数物种，外部部署没有改变规则决策。 | [机制](../evidence/physroute-former-20261213/reports/MECHANISM_REPORT.md) · [选择记录](../evidence/physroute-former-20261213/reports/MODEL_SELECTION.md) · [权重重放](../evidence/physroute-former-20261213/validation/weights_cpu.json) |
 
-## RPA-Former 的当前证据
+## PhysRoute-Former 的当前证据
+
+在同一四折、同一 fp130 上，正常 F1 为 0.21397，四退化平均 0.15175；D、旧 RPA、简单规则、同信息 MLP、固定 R1、R2 的四退化 F1 分别为 0.09140、0.09882、0.13924、0.12848、0.15397、0.15832。相对规则多检出的真峰伴随更多假峰。第 0 折无完全合格配置，按最小违反量锁定；只报告 Seed 2026。按物种配对的结果来自开发评价。[内部源表](../evidence/physroute-former-20261213/tables/Table2_robustness.csv) · [配对差](../evidence/physroute-former-20261213/tables/paired.csv)
+
+外部 303 种共同队列 F1 为 0.11227，与规则逐种全平。开发侧距离阈值保留 164/392 件时为 0.16225，实际 FP/谱从 1.499 升至 1.620，不能把子集结果当作全队列表现。新独立泛化、固定专家全面落后、网络跨种子稳定均无证据。[外部与风险](../evidence/physroute-former-20261213/tables/Table4_transfer.csv) · [英文数字出处](../evidence/physroute-former-20261213/reports/FINAL_PAPER_NUMBERS.md)
+
+## RPA-Former 的历史证据
 
 fp130 下完整模型 F 的正常宏峰 F1 为 0.21609，锚点 A 为 0.21609，single_log D 为 0.21679。F 的四退化平均 F1 相对 D 高 0.00742，95% 描述性区间 [−0.00161, +0.01665]。相对 A 的差为 −0.00035。正常时只编辑 3/160 件，相对 A 净增真峰为零。匹配 MLP 的四退化平均 F1 为 0.10161，完整模型为 0.09882。固定背景交换未通过轻量晋级，主方法继续使用冻结 B。[稳健性源表](../evidence/rpa-former-20261212/tables/table2_robustness.csv) · [配对对照与成本](../evidence/rpa-former-20261212/tables/table3_physics_ablation_efficiency.csv)
 
@@ -53,7 +60,7 @@ fp130 下完整模型 F 的正常宏峰 F1 为 0.21609，锚点 A 为 0.21609，
 | 整谱与神经编辑增量 | S4_B10 的外部 RMSE 对 B、B_G 分别高 0.00223、0.00122。完整神经编辑相对简单代表、同 c/g 无动作底图的 F1 差均为零。 |
 | 相对峰高与波长 | S4_B10 的校正减直接误差在 780、785 nm 分别为 +0.00520、+0.00953。两项描述性区间均跨零，主指标分别仅有 21 种／24 件、13 种／15 件可评。 |
 
-## 论文可支持的结论
+## 早期 Table 4 可支持的结论
 
 正文以同一 RRUFF 档案中未见物种的宏峰 F1 为核心，同时给出基线、误报、召回、RMSE 和两个激发条件下的相对峰高误差。补充材料保留全角色结果、逐物种配对值、质量敏感性、失败分母和不可估计项。历史输入 A 档用于解释冻结输入的经验可比性。新档案或新实验室泛化、同等误报下的优势及困难峰归因仍有待独立证据。
 

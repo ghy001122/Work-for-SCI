@@ -6,6 +6,12 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## PhysRoute-Former 的复算层级
+
+[本轮证据](../evidence/physroute-former-20261213/README.md)保留正式及标定面板、物理算子、34 份神经与 MLP 检查点、配置、实际训练轨迹、四表四图和未筛选的逐件记录。[清单](../evidence/physroute-former-20261213/artifact_manifest.csv)标记原样文件与公开适配；[继承输入](../evidence/physroute-former-20261213/inherited_inputs.csv)定位同一仓库中复用的 RPA 预测、实测目标及匹配代码。外部观测编号按字符串读取，避免丢失前导零。公开内容不要求另取原始 RRUFF ZIP。
+
+仅用标准库可从计数和误差[独立汇总](../evidence/physroute-former-20261213/check_core.py)。完整 CPU 评分从候选谱、掩码及归档目标核验 35 张表。安装 CPU PyTorch 后可用 10 份实际重拟权重，在已有候选上重放两个工作点的 4,776 次神经与 MLP 决策。以上均不重训旧模型，也不重测原生 GPU 时延。[评分回执](../evidence/physroute-former-20261213/validation/public_replay.json) · [权重回执](../evidence/physroute-former-20261213/validation/weights_cpu.json)
+
 ## RPA-Former 的证据快照
 
 内部沿用 88 种、160 件、794 个实测参考峰及原检索图库的 72 个查询。公开快照含两工作点、五工况的发布谱和逐标本／逐物种／逐峰评分，以及幅度、扰动、排序、物理输运和资源消耗的来源。新增 RPA-Former 和匹配 MLP 权重与对应候选随快照提供。独立评分从冻结预测、实测谱和连续有效掩码复算，不依赖冻结 B 的大权重。[复算入口和文件范围](../evidence/rpa-former-20261212/README.md) · [逐文件来源](../evidence/rpa-former-20261212/artifact_manifest.csv)

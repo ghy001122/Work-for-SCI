@@ -4,13 +4,39 @@
 
 本研究以同标本的实测红外光谱（IR）为条件，预测规定采集条件下的相对 Raman 谱。目标是在训练未见的矿物种上，同时降低整谱 RMSE、提高峰匹配 F1，并量化找回真峰所需付出的假峰代价。推理使用 IR、观测掩码和波数坐标，供体方法同时访问当前训练库。物种名和标本身份用于配对、隔离与统计。
 
+## 2026-12-13　PhysRoute-Former：物理候选与神经整谱选择
+
+[研究进程](docs/progress.md) · [研究报告与四表四图](reports/physroute-former.md) · [方法与协议](evidence/physroute-former-20261213/PROTOCOL.md) · [独立复算](evidence/physroute-former-20261213/README.md) · [English abstract & results](evidence/physroute-former-20261213/reports/FINAL_PAPER_NUMBERS.md)
+
+**当 IR 缺带或含噪，先找谁作参照、再怎样估计幅度，都会改变可检出的 Raman 峰。** PhysRoute-Former 使用三个共享冻结神经背景的物理专家，分别采用原配准 D、共同观测域检索 R1 和稳健差分 R2。Transformer 联合读取可见 IR、算子状态和候选谱，通过六个专家波段节点估计效用，最终选一条完整谱。研究已完成四折开发评价及全量部署回顾，停止扩网，进入英文成文。
+
+| 物种等权宏峰 F1，Seed 2026，fp130 | D | 固定 R1 | 固定 R2 | 简单规则 | 同信息 MLP | PhysRoute |
+|---|---:|---:|---:|---:|---:|---:|
+| [正常 IR](evidence/physroute-former-20261213/tables/Table1_clean.csv) | 0.21679 | 0.21939 | 0.19779 | 0.21579 | 0.20958 | **0.21397** |
+| [四退化均值](evidence/physroute-former-20261213/tables/Table2_robustness.csv) | 0.09140 | 0.15397 | 0.15832 | 0.13924 | 0.12848 | **0.15175** |
+| [外部共同队列回顾](evidence/physroute-former-20261213/tables/Table4_transfer.csv) | 0.11217 | 0.11435 | 0.09457 | 0.11227 | 0.11083 | **0.11227** |
+
+- **物理合成。** 在 Mask25 的同一批 160 件标本上，旧参照、只换幅度、只换检索、两者都换分别命中 9、9、21、67 个参考峰。三候选并集仍只覆盖 118/794 个真峰。[机制与损失分解](evidence/physroute-former-20261213/reports/MECHANISM_REPORT.md)
+- **网络增量。** 88 种、160 件的开发四折中，对规则的四退化 ΔF1 为 **+0.01251**，物种配对描述性 95% 区间 [0.00329, 0.02396]，10 种改善、76 种持平、2 种下降。640 个退化视图净增 18 个真峰和 33 个假峰。平均 F1 低于固定 R1、R2，增量主要来自 Mask10。[对照与代价](evidence/physroute-former-20261213/tables/Table3_mechanisms.csv)
+- **外部边界。** 共同队列 303 种／392 件／734 条观测已在早期 Table 4 揭盲。新模型与规则在全部 394 件上的发布谱一致；共同队列 RMSE 为 0.14516，假峰 1.499/谱。两件坐标修复仅作[305 种敏感性分析](evidence/physroute-former-20261213/tables/SI_transfer305.csv)。没有新独立盲测或跨种子复核。
+
+![PhysRoute-Former 的观测、物理算子与候选三流，六节点交互和整谱硬选择](evidence/physroute-former-20261213/figures/Fig1.png)
+
+**从仓库根目录复算。** 第一条用 Python 标准库独立汇总逐件记录。后两条从归档发布谱、掩码和目标重新评分，核对 35 张 CSV。另有 [4,776 次权重决策重放和绘图说明](evidence/physroute-former-20261213/README.md)。
+
+```bash
+python -I -B evidence/physroute-former-20261213/check_core.py
+python -m pip install -r requirements-replay.txt
+python -B evidence/physroute-former-20261213/src/verify.py --offline-targets
+```
+
 ## 2026-12-12　RPA-Former 四折与外部回顾完成
 
 RPA-Former 在原 88 种、160 件的物种隔离四折上检验了缺带幅度修复、共同观测域供体匹配，以及带 Anchor-Delta 编码的候选 Transformer。主工作点 fp130 下，完整模型的正常宏峰 F1 为 **0.21609**，与所选物理锚点持平。四种退化的平均 F1 为 **0.09882**，原单供体对数配准 single_log 为 **0.09140**。物种配对的 95% 描述性区间为 [−0.00161, +0.01665]。三个工程晋级条件均未达到，新增网络止于 Seed 2026。[研究裁决与四表四图](reports/rpa-former.md) · [当前研究进展](docs/progress.md) · [公开复算](evidence/rpa-former-20261212/README.md)
 
 单独替换幅度头后，重度缺带（Mask25）的幅度触界从 **157/160** 降至 **1/160**，零检出从 **80 件** 增至 **103 件**。轻度缺带（Mask10）的 F1 从 **0.08804** 升至 **0.15903**。在已揭盲的共同外部队列 303 种／392 件／734 条观测上，完整模型和 single_log 的并集 F1 分别为 **0.10581** 和 **0.11217**。原 Table 4 的预登记结论见下文。[逐折幅度诊断](evidence/rpa-former-20261212/tables/step1_amplitude_diagnostic.csv) · [外部与风险源表](evidence/rpa-former-20261212/tables/table4_retrospective_risk.csv)
 
-## 2026-12-12　上一轮 LogPhyMoE-Sprint
+## 2026-12-12　LogPhyMoE-Sprint
 
 完成查询 IR 条件化的 LogPhyMoE-Former、同输入 MLP、PhyLite，以及缺带、噪声与已揭盲外部回顾。内部 Seed 2026、88 种／160 件、fp130 上，Transformer 的宏峰 F1 为 **0.18426**，S4_B10 为 **0.18223**，训练侧预选确定性对照为 **0.20578**。Transformer 相对 S4_B10 净多命中 6 个真峰，Top-1 从 43.42% 升至 47.37%，RMSE 从 0.12437 升至 0.12464。三条工程晋级线均未通过，按协议结束新增网络的扩种子。[本轮结果与局限](reports/logphymoe-sprint.md) · [四张源表](evidence/logphymoe-sprint-20261212/tables/table1_main_comparison.csv) · [公开证据与复算](evidence/logphymoe-sprint-20261212/README.md)
 
@@ -41,7 +67,8 @@ S4_B10 从训练库检索一条供体谱，经重排与幅度标定后与 10% �
 
 | 阅读目的 | 入口 |
 |---|---|
-| 查看最新的退化诊断、强对照与外部回顾 | [RPA-Former 结果](reports/rpa-former.md) · [执行协议](evidence/rpa-former-20261212/PROTOCOL.md) · [离线复算](evidence/rpa-former-20261212/README.md) |
+| 了解 PhysRoute-Former 的创新、强对照和复算 | [最新研究报告](reports/physroute-former.md) · [实际选型](evidence/physroute-former-20261213/reports/MODEL_SELECTION.md) · [评分复算回执](evidence/physroute-former-20261213/validation/public_replay.json) |
+| 查看上一轮的退化诊断、强对照与外部回顾 | [RPA-Former 结果](reports/rpa-former.md) · [执行协议](evidence/rpa-former-20261212/PROTOCOL.md) · [离线复算](evidence/rpa-former-20261212/README.md) |
 | 核实 Table 4 的独立检验和分母 | [研究结论](reports/table4-external.md) · [登记协议摘录](evidence/physpec-table4-20261211/protocol.json) · [逐物种配对值](evidence/physpec-table4-20261211/external/paired_species.csv) |
 | 理解队列、供体与模型选择 | [研究进程](docs/progress.md) · [背景与方法](docs/background-and-methods.md) · [开发阶段报告](reports/physpec-bridge.md) |
 | 查明数据、采集条件、分折和评价规则 | [数据与证据](docs/data-and-evidence.md) · [评估协议](docs/study-protocol.md) · [研究规则](docs/research-rules.md) |

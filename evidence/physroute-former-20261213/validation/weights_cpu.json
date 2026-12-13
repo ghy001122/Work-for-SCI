@@ -1,0 +1,187 @@
+{
+  "decisions": 4776,
+  "mismatch": 0,
+  "torch": "2.5.1+cpu",
+  "panels": [
+    {
+      "fold": 0,
+      "role": "neural",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 67,
+      "changed_spectra": 67,
+      "max_score_error": 1.4901161193847656e-7
+    },
+    {
+      "fold": 0,
+      "role": "neural",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 67,
+      "changed_spectra": 67,
+      "max_score_error": 1.4901161193847656e-7
+    },
+    {
+      "fold": 0,
+      "role": "mlp",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 6,
+      "changed_spectra": 6,
+      "max_score_error": 2.384185791015625e-7
+    },
+    {
+      "fold": 0,
+      "role": "mlp",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 6,
+      "changed_spectra": 6,
+      "max_score_error": 2.086162567138672e-7
+    },
+    {
+      "fold": 1,
+      "role": "neural",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 1,
+      "role": "neural",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 1,
+      "role": "mlp",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 63,
+      "changed_spectra": 63,
+      "max_score_error": 9.5367431640625e-7
+    },
+    {
+      "fold": 1,
+      "role": "mlp",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 39,
+      "changed_spectra": 39,
+      "max_score_error": 9.5367431640625e-7
+    },
+    {
+      "fold": 2,
+      "role": "neural",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 2,
+      "role": "neural",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 2,
+      "role": "mlp",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 2,
+      "role": "mlp",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 3,
+      "role": "neural",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 93,
+      "changed_spectra": 93,
+      "max_score_error": 1.1920928955078125e-7
+    },
+    {
+      "fold": 3,
+      "role": "neural",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 164,
+      "changed_spectra": 164,
+      "max_score_error": 1.1920928955078125e-7
+    },
+    {
+      "fold": 3,
+      "role": "mlp",
+      "point": "fp130",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 5.960464477539063e-8
+    },
+    {
+      "fold": 3,
+      "role": "mlp",
+      "point": "fp100",
+      "decisions": 200,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 4,
+      "role": "neural",
+      "point": "fp130",
+      "decisions": 394,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 4,
+      "role": "neural",
+      "point": "fp100",
+      "decisions": 394,
+      "switches": 0,
+      "changed_spectra": 0,
+      "max_score_error": 2.9802322387695312e-8
+    },
+    {
+      "fold": 4,
+      "role": "mlp",
+      "point": "fp130",
+      "decisions": 394,
+      "switches": 2,
+      "changed_spectra": 2,
+      "max_score_error": 5.960464477539063e-8
+    },
+    {
+      "fold": 4,
+      "role": "mlp",
+      "point": "fp100",
+      "decisions": 394,
+      "switches": 2,
+      "changed_spectra": 2,
+      "max_score_error": 5.960464477539063e-8
+    }
+  ]
+}

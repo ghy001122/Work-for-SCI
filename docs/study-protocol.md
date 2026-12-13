@@ -2,6 +2,12 @@
 
 2026-12-11 完成单档案未见矿物种外部验证。开发期沿用冻结 B/B_G、11/11 标定与双代表选择。Table 4 使用在历史 IR 审计之前登记的队列和主次比较，按下文所列修订执行。[Table 4 规则摘录](../evidence/physpec-table4-20261211/protocol.json) · [PhySpec-Bridge 开发规格](physpec-bridge/README.md) · [V2 历史规格](specbridge-v2/README.md)
 
+## 2026-12-13 PhysRoute-Former 的比较层次
+
+88 种物种隔离四折，训练侧 44 种拟合、22 种内选、锁定后 66 种重拟，每折余下 22 种按 11/11 双向标定和评分。保持 Seed 2026、fp130 主点、fp100 辅点和五工况。比较系统相对 D 和旧 RPA 的稳健性，再比较同候选库下的预选固定专家、固定 R1/R2、简单规则和同信息 MLP。第 0 折未找到完全合格配置，按最小违反量选择。
+
+内部在种内等权汇总四退化，ΔF1 为 PhysRoute 减参照，按外折分层、以物种为单位配对重抽 10,000 次。真峰增失用原始计数另列。外部在查看本次评分前已封存预测与风险，复用的是更早揭盲的目标。外部主回顾 303 种，修复敏感性 305 种。此轮区间为描述性 95%，与原 Table 4 两项主比较的 97.5% 区间分开。[执行口径与工程判据](../evidence/physroute-former-20261213/PROTOCOL.md) · [逐折选择](../evidence/physroute-former-20261213/reports/MODEL_SELECTION.md) · [回顾记录](../evidence/physroute-former-20261213/configs/retrospective_access.json)
+
 ## 2026-12-12 RPA-Former 退化和神经增量协议
 
 沿用 160 件／88 种、物种隔离四折、每折 22 种按 11/11 双向发布。主工作点 fp130，次点 fp100。五工况为正常、低端 10% 和 25% IR 缺带、SNR 20 与 10 dB。训练、内验证、标定与正式评分采用独立噪声随机流。正式评分复用上一轮逐件扰动。所有对照以实际 625 点发布谱评分，突出度为 0.10，峰距及匹配容差为 8 cm⁻¹。[RPA-Former 协议与晋级规则](../evidence/rpa-former-20261212/PROTOCOL.md)
