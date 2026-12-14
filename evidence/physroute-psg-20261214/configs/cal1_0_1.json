@@ -1,0 +1,32 @@
+{
+  "PSG": {
+    "near": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    },
+    "strict": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    }
+  },
+  "MLP": {
+    "near": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    },
+    "strict": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    }
+  },
+  "Det": {
+    "near": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    },
+    "strict": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    }
+  }
+}

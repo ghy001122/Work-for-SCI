@@ -6,6 +6,12 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## 2026-12-14 跨供体峰集合生成与漏峰追踪
+
+[PSG 研究报告](../reports/physroute-psg.md)把原三专家逐峰记录和最新峰集合结果关联到同件、同工况、同参考波数。每件标本的四种退化共用同一参考谱。3,176 个峰次对应 794 个不同参考峰，不能把多个工况作为独立标本。八份封存覆盖两个工作点。近预算和严格预算在同一文件中分别保留实际输出、门限与动作。
+
+[复核入口](../evidence/physroute-psg-20261214/README.md)提供三份入选及三份重拟权重、供体记录、训练与标定明细、内部评分和图源。查询实测 Raman 仅用于合法监督或评分。外部表沿用原版回顾结果。输入来自同一仓库的 RPA、原版与七动作快照。[跨目录文件清单](../evidence/physroute-psg-20261214/inherited_inputs.csv) · [公开范围](../evidence/physroute-psg-20261214/PUBLICATION_SCOPE.json)
+
 ## 2026-12-14 七动作补强的复核范围
 
 [研究报告](../reports/physroute-dapom.md)汇总原版与扩展。新增的[公开快照](../evidence/physroute-dapom-20261214/README.md)包含四折准入、内选与回退、四份选中重拟权重、8 份封存、逐件计数和峰身份、四步分解及图源。两工作点共覆盖 1,600 个标本与工况视图，样本仍为 88 种、160 件。表 4 保留原版的历史结果，新增策略未接触外部评分。

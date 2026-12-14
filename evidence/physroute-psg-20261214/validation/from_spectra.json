@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "sealed_files": 8,
+  "decision": "PhysRoute",
+  "A": false,
+  "B": false,
+  "tables": 22,
+  "rows": {
+    "folds.csv": 1536,
+    "frozen_samples.csv": 8320,
+    "paired.csv": 2904,
+    "paired_species.csv": 32032,
+    "peak_actions.csv": 229584,
+    "peak_changes.csv": 47640,
+    "peak_species.csv": 88,
+    "peak_strata.csv": 32,
+    "permutations.csv": 96,
+    "release_counts.csv": 96,
+    "samples.csv": 32000,
+    "shape_peaks.csv": 14910,
+    "shape_summary.csv": 2160,
+    "SI_fp100.csv": 1644,
+    "species.csv": 32032,
+    "summary.csv": 384,
+    "Table1_clean.csv": 49,
+    "Table2_degraded.csv": 2060,
+    "Table3_mechanism.csv": 409,
+    "Table4_coverage.csv": 158,
+    "validation_edits.csv": 3,
+    "withdrawals.csv": 0
+  },
+  "scope": "Re-detected internal peaks. Inherited precheck, timing and historical control/transfer ledgers."
+}

@@ -16,6 +16,12 @@ RPA 的重度遮挡实验显示，修复幅度触界不足以恢复检峰。本�
 
 [模块与论文出处](../evidence/physroute-former-20261213/PROTOCOL.md) · [实际架构](../evidence/physroute-former-20261213/figures/Fig1.svg) · [检索与幅度交互](../evidence/physroute-former-20261213/tables/cross_effects.csv) · [路由实测](../evidence/physroute-former-20261213/tables/routing_effects.csv)
 
+## 跨供体峰集合生成怎样补充整谱选择
+
+原版只能在 D、R1、R2 中选一整条谱。PSG 检验三者共同遗漏的峰是否能从其他训练种的实测谱线补回。它从共同可见 IR 区间选取全局和局部供体。峰集合注意力同时使用局部 IR 窗口、峰距、谱线重叠和共享供体。模型预测存在分数、受限峰位和非负面积，以固定宽度的伪 Voigt 核写回原谱，并对原有预测峰逐一检查。
+
+两例内选新增检出和正式四折分别统计。正式查询中所有提案均在保护步骤之前停止。跨版本逐峰关联把原三谱共同漏峰、排序和切换门限三类损失分别与新候选的几何距离对齐。[方法与实测](../reports/physroute-psg.md) · [网络](../evidence/physroute-psg-20261214/src/net.py) · [逐线保护](../evidence/physroute-psg-20261214/src/render.py)
+
 ## 七动作扩展怎样检验相对峰强
 
 在三专家未调制谱（A3）的基础上，G7 给 R1、R2 各增加两种受限的供体缩放。H7 在有实测支持的峰组间重分配离散面积，不能产生区别于本专家调阈结果时沿用标量动作。网络根据可见 IR 和 65 维响应为同一专家的改动打分，真实发布要超过以 Rule* 为参照的锁定阈值。[正式算子](../evidence/physroute-dapom-20261214/src/actions.py) · [输入列与缺失约定](../evidence/physroute-dapom-20261214/configs/feature_contract.md)

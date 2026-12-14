@@ -1,0 +1,276 @@
+{
+  "verified": true,
+  "seals": 8,
+  "selected_checkpoints": 3,
+  "refit_checkpoints": 3,
+  "formal_views": 1200,
+  "swapped_views": 2400,
+  "releases_compared": 7200,
+  "formal_hard_outputs_identical": true,
+  "validation_source": "Archived GPU outputs determine validation edits. CPU differences near a cutoff are counted separately.",
+  "validation": [
+    {
+      "fold": 2,
+      "method": "PSG",
+      "epoch": 8,
+      "views": 205,
+      "max_abs_error": {
+        "score": 1.1920928955078125e-07,
+        "area": 2.5033950805664062e-06,
+        "mu": 0.0001220703125,
+        "soft": 2.473592758178711e-06
+      },
+      "archived_above": 1,
+      "cpu_above": 1,
+      "threshold_disagreements": 0
+    },
+    {
+      "fold": 2,
+      "method": "MLP",
+      "epoch": 2,
+      "views": 205,
+      "max_abs_error": {
+        "score": 1.1920928955078125e-07,
+        "area": 2.384185791015625e-06,
+        "mu": 6.103515625e-05,
+        "soft": 9.238719940185547e-07
+      },
+      "archived_above": 1,
+      "cpu_above": 1,
+      "threshold_disagreements": 0
+    },
+    {
+      "fold": 3,
+      "method": "PSG",
+      "epoch": 2,
+      "views": 205,
+      "max_abs_error": {
+        "score": 1.1920928955078125e-07,
+        "area": 1.430511474609375e-06,
+        "mu": 6.103515625e-05,
+        "soft": 8.791685104370117e-07
+      },
+      "archived_above": 1,
+      "cpu_above": 1,
+      "threshold_disagreements": 0
+    }
+  ],
+  "formal": [
+    {
+      "fold": 2,
+      "point": "fp130",
+      "method": "PSG",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp130",
+      "method": "Swap0",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp130",
+      "method": "Swap1",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp130",
+      "method": "Swap2",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp100",
+      "method": "PSG",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp100",
+      "method": "Swap0",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp100",
+      "method": "Swap1",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp100",
+      "method": "Swap2",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp130",
+      "method": "MLP",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "point": "fp100",
+      "method": "MLP",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp130",
+      "method": "PSG",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp130",
+      "method": "Swap0",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp130",
+      "method": "Swap1",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp130",
+      "method": "Swap2",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp100",
+      "method": "PSG",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp100",
+      "method": "Swap0",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp100",
+      "method": "Swap1",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "point": "fp100",
+      "method": "Swap2",
+      "views": 200,
+      "max_abs_error": {
+        "score": 0.0,
+        "area": 0.0,
+        "mu": 0.0,
+        "soft": 0.0
+      }
+    }
+  ]
+}

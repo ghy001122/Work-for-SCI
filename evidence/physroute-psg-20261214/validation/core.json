@@ -1,0 +1,72 @@
+{
+  "verified": true,
+  "policies": 40,
+  "settings": {
+    "fp100_near": {
+      "clean_f1": 0.19697368780047905,
+      "macro_f1": 0.14616964723715367,
+      "actual_fp": 0.6829071969696969,
+      "rmse": 0.12937421338398516,
+      "recall": 0.1095212768495334,
+      "tp": 258,
+      "fp": 388,
+      "fn": 2918
+    },
+    "fp100_strict": {
+      "clean_f1": 0.19697368780047905,
+      "macro_f1": 0.14616964723715367,
+      "actual_fp": 0.6829071969696969,
+      "rmse": 0.12937421338398516,
+      "recall": 0.1095212768495334,
+      "tp": 258,
+      "fp": 388,
+      "fn": 2918
+    },
+    "fp130_near": {
+      "clean_f1": 0.21397296623043066,
+      "macro_f1": 0.15174820288433905,
+      "actual_fp": 0.9692234848484849,
+      "rmse": 0.12867778656992468,
+      "recall": 0.11822217710117358,
+      "tp": 291,
+      "fp": 550,
+      "fn": 2885
+    },
+    "fp130_strict": {
+      "clean_f1": 0.21397296623043066,
+      "macro_f1": 0.15174820288433905,
+      "actual_fp": 0.9692234848484849,
+      "rmse": 0.12867778656992468,
+      "recall": 0.11822217710117358,
+      "tp": 291,
+      "fp": 550,
+      "fn": 2885
+    }
+  },
+  "primary_flow": {
+    "fallback": 400,
+    "finite": 95,
+    "infinite": 305
+  },
+  "peak_occurrences": {
+    "condition": "all",
+    "reference_events": 3176,
+    "original_union": 471,
+    "original_hits": 291,
+    "misses": 2885,
+    "unreachable": 2705,
+    "unreachable_edge": 2100,
+    "unreachable_no_edge": 605,
+    "ranking": 139,
+    "ranking_edge": 128,
+    "ranking_no_edge": 11,
+    "threshold": 41,
+    "threshold_edge": 38,
+    "threshold_no_edge": 3,
+    "psg_edge": 2266,
+    "psg_no_edge": 619
+  },
+  "distinct_reference_peaks": 794,
+  "never_reached": 537,
+  "never_reached_with_at_least_one_edge": 495
+}

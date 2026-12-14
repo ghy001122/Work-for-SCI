@@ -1,0 +1,39 @@
+{
+  "snapshot": "PhysRoute-Former-PSG",
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "parent_commit": "08defeb01bb91169c91666739df2b49a3e8b8383",
+  "study": "Single-seed development comparison on 160 specimens of 88 species. Four species-held-out folds. No new external scoring.",
+  "selection": "Retain original PhysRoute-Former. No additional peak was released on the formal views.",
+  "main": "fp130 / near",
+  "other": [
+    "fp130 / strict",
+    "fp100 / near",
+    "fp100 / strict"
+  ],
+  "inputs_manifest": "inherited_inputs.csv",
+  "snapshot_manifest": "artifact_manifest.csv",
+  "contents": [
+    "Frozen decisions, validation and calibration grids, training summaries and role metadata",
+    "Eight unmodified spectral seals and two replay examples",
+    "Three selected validation checkpoints and three refits",
+    "Fitted-fold donor profiles, validation features, projected peak and anchor arrays",
+    "Per-view, species and peak tables, paired comparisons, figure sources and paper tables",
+    "Study code, public replay entry points and numerical validation receipts"
+  ],
+  "publication_additions": [
+    "Protocol summary, report and navigation",
+    "Independent count check, post hoc crosswalk of missed peak occurrences, and tie-order check",
+    "Public path mapping, temporary rescoring, selected weights-only replay and figure output redirection"
+  ],
+  "limits": [
+    "Historical reference comparisons, transfer and timing are inherited. The internal target grid is used for scoring only in evaluation.",
+    "Some run metadata uses the original relative directory names. Public commands and dependencies are documented in README.md.",
+    "The public release supports result and forward replay from frozen inputs. Training components are provided for inspection."
+  ],
+  "excluded": [
+    "Full local review bundle, raw instrument archives and original training corpus",
+    "Redundant intermediate tensors, unused checkpoints and optimizer state, historical baseline weights",
+    "Personal material, private instructions, remote access details and infrastructure"
+  ]
+}

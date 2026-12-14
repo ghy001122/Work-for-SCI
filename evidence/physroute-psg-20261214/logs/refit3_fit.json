@@ -1,0 +1,75 @@
+{
+  "key": "refit3",
+  "device": "Tesla V100-PCIE-32GB",
+  "torch": "2.0.0+cu118",
+  "fits": {
+    "PSG": {
+      "method": "PSG",
+      "seed": 2026,
+      "epochs": 2,
+      "parameters": 58866,
+      "positive_weight": 5.846043165467626,
+      "species_protocol": "group 5 views; inverse specimens per species",
+      "n_specimens": 120,
+      "component_order": [
+        "existence",
+        "position_area",
+        "spectrum",
+        "protection"
+      ],
+      "trajectory": [
+        {
+          "epoch": 1,
+          "loss": [
+            1.3000458478927612,
+            0.6204520463943481,
+            0.0315035842359066,
+            0.04424267262220383
+          ],
+          "positive": 2085,
+          "hard": 1799,
+          "reliable": 2028,
+          "edge": 466,
+          "score_quantiles": [
+            0.3702321946620941,
+            0.41738392412662506,
+            0.48396215587854385,
+            0.491895467042923
+          ],
+          "seconds": 1.028036743402481
+        },
+        {
+          "epoch": 2,
+          "loss": [
+            1.2963495254516602,
+            0.623192310333252,
+            0.024028047919273376,
+            0.021743396297097206
+          ],
+          "positive": 2085,
+          "hard": 1789,
+          "reliable": 2028,
+          "edge": 466,
+          "score_quantiles": [
+            0.4249466359615326,
+            0.4954996556043625,
+            0.541890874505043,
+            0.5537727475166321
+          ],
+          "seconds": 0.5338402837514877
+        }
+      ],
+      "gradient": {
+        "existence_location_area": [
+          0.02413005195558071,
+          0.003764435648918152,
+          0.017206482589244843
+        ],
+        "epoch": 1,
+        "batch": 0
+      },
+      "complete": true
+    }
+  },
+  "complete": true
+}

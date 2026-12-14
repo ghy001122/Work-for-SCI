@@ -1,0 +1,106 @@
+{
+  "verified": true,
+  "scope": "Label-assisted validation combinations and choices only, no new search",
+  "tie_orders_same_winners": 16,
+  "tie_orders_same_stage_decisions": 4,
+  "selection_rows": 1144,
+  "calibration_rows": 264,
+  "folds": [
+    {
+      "fold": 0,
+      "psg_enabled": false,
+      "mlp_enabled": false,
+      "optional_suppression_tested": false,
+      "views": 175,
+      "diagnostic": {
+        "C0": {
+          "tp": 18,
+          "fp": 84,
+          "macro_f1": 0.03882222723800264
+        },
+        "C4strict": {
+          "tp": 359,
+          "fp": 70,
+          "macro_f1": 0.5958536363869413
+        },
+        "C4near": {
+          "tp": 359,
+          "fp": 70,
+          "macro_f1": 0.5958536363869413
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "psg_enabled": false,
+      "mlp_enabled": false,
+      "optional_suppression_tested": false,
+      "views": 195,
+      "diagnostic": {
+        "C0": {
+          "tp": 29,
+          "fp": 156,
+          "macro_f1": 0.08050657131539483
+        },
+        "C4strict": {
+          "tp": 396,
+          "fp": 138,
+          "macro_f1": 0.6714094296015855
+        },
+        "C4near": {
+          "tp": 396,
+          "fp": 138,
+          "macro_f1": 0.6714094296015855
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "psg_enabled": true,
+      "mlp_enabled": true,
+      "optional_suppression_tested": true,
+      "views": 205,
+      "diagnostic": {
+        "C0": {
+          "tp": 32,
+          "fp": 187,
+          "macro_f1": 0.08237954245421526
+        },
+        "C4strict": {
+          "tp": 407,
+          "fp": 161,
+          "macro_f1": 0.6240550995334178
+        },
+        "C4near": {
+          "tp": 407,
+          "fp": 161,
+          "macro_f1": 0.6240550995334178
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "psg_enabled": true,
+      "mlp_enabled": false,
+      "optional_suppression_tested": true,
+      "views": 205,
+      "diagnostic": {
+        "C0": {
+          "tp": 22,
+          "fp": 72,
+          "macro_f1": 0.03131350063974994
+        },
+        "C4strict": {
+          "tp": 451,
+          "fp": 61,
+          "macro_f1": 0.6310728829865732
+        },
+        "C4near": {
+          "tp": 451,
+          "fp": 61,
+          "macro_f1": 0.6310728829865732
+        }
+      }
+    }
+  ]
+}

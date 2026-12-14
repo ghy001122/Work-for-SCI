@@ -1,0 +1,50 @@
+{
+  "input": "PhysRoute-Former-Final\\cache\\pubcal2_0_0.npz",
+  "anchor_source": "PhysRoute.hard",
+  "stream": 2,
+  "views": 105,
+  "scope": [
+    "outer"
+  ],
+  "counts": [
+    21,
+    42,
+    42
+  ],
+  "species": [
+    "Augelite",
+    "Bustamite",
+    "Cerussite",
+    "Clinozoisite",
+    "Columbite-(Fe)",
+    "Grossular",
+    "Magnesio-hastingsite",
+    "Natrolite",
+    "Siderite",
+    "Trilithionite",
+    "Weloganite"
+  ],
+  "sample_ids": [
+    "pair-R040010",
+    "pair-R040014",
+    "pair-R040034",
+    "pair-R040065",
+    "pair-R040066",
+    "pair-R040069",
+    "pair-R040085",
+    "pair-R040101",
+    "pair-R040102",
+    "pair-R040105",
+    "pair-R040112",
+    "pair-R050011",
+    "pair-R050023",
+    "pair-R050036",
+    "pair-R050060",
+    "pair-R050217",
+    "pair-R050298",
+    "pair-R050312",
+    "pair-R050348",
+    "pair-R060001",
+    "pair-R060017"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "views": 405,
+  "species": 44,
+  "fit_proposals": 9682,
+  "misses": 1940,
+  "no_static_edge": 419,
+  "anchor_hits": 105,
+  "positive": 1461,
+  "negative": 8221,
+  "hard_possible": 7555
+}

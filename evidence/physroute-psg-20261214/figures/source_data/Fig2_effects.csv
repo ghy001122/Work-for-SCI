@@ -1,0 +1,6 @@
+point,budget,model,reference,condition,metric,n,delta,lo,hi,positive,tie,negative,net_tp,net_fp,excluded,n_tp_positive,fold0,contribution0,fold1,contribution1,fold2,contribution2,fold3,contribution3
+fp130,near,PSG,PhysRoute,degraded_mean,macro_f1,88,0.0,0.0,0.0,0,88,0,0.0,0.0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fp130,near,PSG,PhysRoute,mask10,macro_f1,88,0.0,0.0,0.0,0,88,0,0.0,0.0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fp130,near,PSG,PhysRoute,mask25,macro_f1,88,0.0,0.0,0.0,0,88,0,0.0,0.0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fp130,near,PSG,PhysRoute,snr10,macro_f1,88,0.0,0.0,0.0,0,88,0,0.0,0.0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fp130,near,PSG,PhysRoute,snr20,macro_f1,88,0.0,0.0,0.0,0,88,0,0.0,0.0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

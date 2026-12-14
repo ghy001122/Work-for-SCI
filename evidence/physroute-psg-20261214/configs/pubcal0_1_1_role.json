@@ -1,0 +1,47 @@
+{
+  "input": "PhysRoute-Former-Final\\cache\\pubcal0_1_1.npz",
+  "anchor_source": "PhysRoute.hard",
+  "stream": 2,
+  "views": 90,
+  "scope": [
+    "outer"
+  ],
+  "counts": [
+    29,
+    21,
+    40
+  ],
+  "species": [
+    "Actinolite",
+    "Arsenopyrite",
+    "Braunite",
+    "Chrysoberyl",
+    "Corundum",
+    "Jadeite",
+    "Lazulite",
+    "Mimetite",
+    "Rhodizite",
+    "Spodumene",
+    "Triplite"
+  ],
+  "sample_ids": [
+    "pair-R040050",
+    "pair-R040063",
+    "pair-R040064",
+    "pair-R040073",
+    "pair-R040096",
+    "pair-R050007",
+    "pair-R050025",
+    "pair-R050071",
+    "pair-R050099",
+    "pair-R050110",
+    "pair-R050220",
+    "pair-R050226",
+    "pair-R050336",
+    "pair-R050385",
+    "pair-R050388",
+    "pair-R050390",
+    "pair-R050527",
+    "pair-R060045"
+  ]
+}

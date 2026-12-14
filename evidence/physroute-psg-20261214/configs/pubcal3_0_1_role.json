@@ -1,0 +1,46 @@
+{
+  "input": "PhysRoute-Former-Final\\cache\\pubcal3_0_1.npz",
+  "anchor_source": "PhysRoute.hard",
+  "stream": 2,
+  "views": 85,
+  "scope": [
+    "outer"
+  ],
+  "counts": [
+    0,
+    80,
+    5
+  ],
+  "species": [
+    "Baryte",
+    "Chalcopyrite",
+    "Epidote",
+    "Fluoro-richterite",
+    "Ilvaite",
+    "Magnesite",
+    "Nepheline",
+    "Pectolite",
+    "Pyromorphite",
+    "Spessartine",
+    "Zircon"
+  ],
+  "sample_ids": [
+    "pair-R040019",
+    "pair-R040025",
+    "pair-R040036",
+    "pair-R040089",
+    "pair-R040092",
+    "pair-R040114",
+    "pair-R050027",
+    "pair-R050034",
+    "pair-R050040",
+    "pair-R050063",
+    "pair-R050064",
+    "pair-R050222",
+    "pair-R050303",
+    "pair-R050342",
+    "pair-R050375",
+    "pair-R050396",
+    "pair-R060101"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "input": "PhysRoute-Former-Final\\cache\\pubcal1_1_1.npz",
+  "anchor_source": "PhysRoute.hard",
+  "stream": 2,
+  "views": 65,
+  "scope": [
+    "outer"
+  ],
+  "counts": [
+    0,
+    37,
+    28
+  ],
+  "species": [
+    "Aragonite",
+    "Atacamite",
+    "Clinochlore",
+    "Danburite",
+    "Edenite",
+    "Hausmannite",
+    "Mesolite",
+    "Phenakite",
+    "Riebeckite",
+    "Sulphur",
+    "Vanadinite"
+  ],
+  "sample_ids": [
+    "pair-R040013",
+    "pair-R040046",
+    "pair-R040078",
+    "pair-R040091",
+    "pair-R040135",
+    "pair-R050006",
+    "pair-R050013",
+    "pair-R050082",
+    "pair-R050098",
+    "pair-R050171",
+    "pair-R050415",
+    "pair-R060029",
+    "pair-R060725"
+  ]
+}

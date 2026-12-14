@@ -1,8 +1,10 @@
-# PhysRoute-Former 最终对照实验与版本决定
+# PhysRoute-Former 七动作对照实验与版本决定
 
 [项目首页](../README.md) · [English overview](../README.en.md) · [原版实验](physroute-former.md) · [本轮方法、损失和判据](../evidence/physroute-dapom-20261214/PROTOCOL.md) · [复算与下载](../evidence/physroute-dapom-20261214/README.md)
 
-**2026-12-14，研究版本冻结。** 保留三专家整谱选择的原版 PhysRoute-Former。最后一轮 DAPOM（检出感知物理算子调制）给出了哪些候选峰集超出单纯调阈、网络在何处放弃改谱的证据。它没有改善最终预测。原版曾满足 12 月 13 日的工程 A 档，本轮对扩展另设的 A、B、S 三项均未通过。[原版方案和锁定](../evidence/physroute-former-20261213/reports/MODEL_SELECTION.md) · [本轮逐项裁决](../evidence/physroute-dapom-20261214/configs/verdict.json)
+同日后续实验见[跨供体峰集合生成与逐峰核对](physroute-psg.md)。
+
+**2026-12-14，七动作实验结论。** 保留三专家整谱选择的原版 PhysRoute-Former。本轮 DAPOM（检出感知物理算子调制）给出了哪些候选峰集超出单纯调阈、网络在何处放弃改谱的证据。它没有改善最终预测。原版曾满足 12 月 13 日的工程 A 档，本轮对扩展另设的 A、B、S 三项均未通过。[原版方案和锁定](../evidence/physroute-former-20261213/reports/MODEL_SELECTION.md) · [本轮逐项裁决](../evidence/physroute-dapom-20261214/configs/verdict.json)
 
 ## 1　从实测问题到受约束的预测
 

@@ -27,3 +27,8 @@ evidence/physroute-former-20261213/figures/*.svg whitespace=cr-at-eol,-blank-at-
 # Preserve DAPOM sealed arrays, ledgers and checksums across platforms.
 evidence/physroute-dapom-20261214/** -text whitespace=cr-at-eol
 evidence/physroute-dapom-20261214/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
+
+# Preserve PSG predictions, ledgers and checksums across platforms.
+evidence/physroute-psg-20261214/** -text whitespace=cr-at-eol
+evidence/physroute-psg-20261214/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
+evidence/physroute-psg-20261214/tables/*.gz binary

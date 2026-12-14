@@ -1,0 +1,6 @@
+condition,reference_events,original_union,original_hits,misses,unreachable,unreachable_edge,unreachable_no_edge,ranking,ranking_edge,ranking_no_edge,threshold,threshold_edge,threshold_no_edge,psg_edge,psg_no_edge
+mask10,794,150,71,723,644,489,155,50,44,6,29,26,3,559,164
+mask25,794,118,66,728,676,521,155,51,46,5,1,1,0,568,160
+snr20,794,126,100,694,668,515,153,18,18,0,8,8,0,541,153
+snr10,794,77,54,740,717,575,142,20,20,0,3,3,0,598,142
+all,3176,471,291,2885,2705,2100,605,139,128,11,41,38,3,2266,619

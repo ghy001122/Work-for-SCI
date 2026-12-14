@@ -1,0 +1,54 @@
+{
+  "primary": "fp130_near",
+  "A": false,
+  "B": false,
+  "checks_A": {
+    "clean_F1": true,
+    "top1": true,
+    "clean_RMSE": true,
+    "degraded_RMSE": true,
+    "degraded_F1": false,
+    "actual_fp": true,
+    "outside": false,
+    "net_tp": false,
+    "positive_species": false,
+    "retention": true
+  },
+  "checks_B": {
+    "clean_F1": true,
+    "top1": true,
+    "clean_RMSE": true,
+    "degraded_RMSE": true,
+    "vs_strongest": false,
+    "actual_fp": false,
+    "retention": true,
+    "recall": true,
+    "zero_rate": true
+  },
+  "selection": "PhysRoute",
+  "common": {
+    "clean_F1_vs_D": -0.0028216778238341067,
+    "top1_vs_anchor": 0.0,
+    "clean_RMSE_delta": 0.0,
+    "degraded_RMSE_delta": 0.0
+  },
+  "degraded": {
+    "delta_f1": 0.0,
+    "delta_fp": 0.0,
+    "net_tp": 0.0,
+    "net_fp": 0.0,
+    "retention": 1.0,
+    "outside": 0.0,
+    "positive_species": 0,
+    "net_positive_species": 0,
+    "delta_recall": 0.0,
+    "delta_zero": 0.0,
+    "changed_views": 0.0
+  },
+  "F1_differences": {
+    "PhysRoute": 0.0,
+    "R1": -0.0022260562201182332,
+    "R2": -0.0065740303005636935
+  },
+  "bootstrap": "10000 paired species samples stratified by fold; descriptive, seed 2026"
+}

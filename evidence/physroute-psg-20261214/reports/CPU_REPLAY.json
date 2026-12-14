@@ -1,0 +1,71 @@
+{
+  "verified": true,
+  "policies": 40,
+  "results": {
+    "fp100_near": {
+      "f1": 0.14616964723715367,
+      "macro_fp": 0.6829071969696969,
+      "tp": 258,
+      "fp": 388,
+      "keep": 258,
+      "lost": 0,
+      "gained": 0,
+      "outside": 0,
+      "changed": 0
+    },
+    "fp100_strict": {
+      "f1": 0.14616964723715367,
+      "macro_fp": 0.6829071969696969,
+      "tp": 258,
+      "fp": 388,
+      "keep": 258,
+      "lost": 0,
+      "gained": 0,
+      "outside": 0,
+      "changed": 0
+    },
+    "fp130_near": {
+      "f1": 0.15174820288433907,
+      "macro_fp": 0.9692234848484849,
+      "tp": 291,
+      "fp": 550,
+      "keep": 291,
+      "lost": 0,
+      "gained": 0,
+      "outside": 0,
+      "changed": 0
+    },
+    "fp130_strict": {
+      "f1": 0.15174820288433907,
+      "macro_fp": 0.9692234848484849,
+      "tp": 291,
+      "fp": 550,
+      "keep": 291,
+      "lost": 0,
+      "gained": 0,
+      "outside": 0,
+      "changed": 0
+    }
+  },
+  "examples": {
+    "fallback": {
+      "id": "pair-R040020",
+      "accepted": 0,
+      "hits": [],
+      "fp": 1
+    },
+    "validation": {
+      "id": "pair-R040021",
+      "accepted": 1,
+      "hits": [
+        [
+          608,
+          608
+        ]
+      ],
+      "fp": 1
+    }
+  },
+  "formal_changed_example": "NA: no changed output",
+  "selection": "PhysRoute"
+}

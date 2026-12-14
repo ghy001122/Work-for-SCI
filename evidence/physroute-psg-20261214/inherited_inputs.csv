@@ -1,0 +1,22 @@
+role,repo_path,bytes,sha256
+"folds, IR, internal scoring and geometry",evidence/rpa-former-20261212/cache/inputs2026.npz,36982088,4f7afd6595f3f0bdc1ef5483d9b35642a2994d59d631af82f8825d1cc5dc5ae8
+"folds, IR, internal scoring and geometry",evidence/rpa-former-20261212/cache/scopes.json,27629,0c761a41f313aa627df26141782a0ef41016f5098a821d932c687152f50ab071
+"folds, IR, internal scoring and geometry",evidence/rpa-former-20261212/src/base.py,2846,93232c2ca66ef739730a8ab09940511221aa05f7a6e399f37ba20673818f8358
+"folds, IR, internal scoring and geometry",evidence/rpa-former-20261212/src/vendor/physpec_bridge/geometry.py,4494,9ae3f53606b29a05608906c435d4ea08a15fe3cadd4e48358b47f537e785c842
+"folds, IR, internal scoring and geometry",evidence/rpa-former-20261212/src/vendor/physics.py,6128,83e301552a07de10b5066e9f9f6b3cea45a65ed9b1b0655138f82edcd9f876d5
+frozen candidate and release parity,evidence/physroute-former-20261213/src/experts.py,5684,e8642d01e344ddc823864cee2c8556799531ae18fa95ac89067a8e2b5aa12ecf
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub0_0.npz,4710098,3127b6065c1e26f6bcf7c2c9413ca9d6db6513aea9b20a26700c5e9ffaf15951
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub0_1.npz,4702066,66646b235b09646ba1b18df5b20f69beadfe35b4618c97c099ab6de0a36e59a5
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub1_0.npz,4779950,e90bee4da7a50c436949e3d5e91e8dad17088e94c6cdd544269ef7120e13b0cf
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub1_1.npz,4746935,7c9fd3084e94b058884ec4d49fc951375cf35542114dd89621672886ed289e7f
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub2_0.npz,4738711,b015018ed600129bd7659ad8a6097acdae947efdeacd6b1d0edce083e7574eb4
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub2_1.npz,4730200,04841cbd1d02b22654581fd1211f7b3ef490a2d570eb80fbe3c67853eccbeec3
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub3_0.npz,4716316,3d2fb1fcc9b6c73e85a8990aea2d7baf778e53fdac6902dcc931553ce682ecf9
+frozen candidate and release parity,evidence/physroute-former-20261213/cache/pub3_1.npz,4706046,5bf749fdb0ff228cb87ffbdd23a1cd0b1f1abcc27263c49c5c833f9c7579bcfa
+historical intervention,evidence/physroute-former-20261213/tables/cross_effects.csv,40402,e41e44e2b8a77d204c7fee61b8a69f4026f2184294a13d6d262049ede9768494
+"archived controls, costs and transfer",evidence/physroute-dapom-20261214/tables/legacy/internal_samples.csv,2744098,2aecd7298b4568ee2c8a9a2b411da0fbdc923c06c055d6d98a6459e90df410bf
+"archived controls, costs and transfer",evidence/physroute-dapom-20261214/tables/legacy/native_cost.csv,1001,894758172ab5800f18075dd61c1315d0b108008af7bbdb01f94f750352694855
+"archived controls, costs and transfer",evidence/physroute-dapom-20261214/tables/official_samples.csv,2433990,c05869fcca21512e7edf338badda900e59d87a6a906ed77cf07f06c1b9bedf64
+"archived controls, costs and transfer",evidence/physroute-dapom-20261214/tables/Table4_transfer.csv,111472,5a82460085164fb526df63b517b2056434272613f1436d1fee35335f6c79c561
+"archived controls, costs and transfer",evidence/physroute-dapom-20261214/tables/SI_transfer305.csv,110541,b65140a726ca747d19fc0c8dc2a7608a95197b16c198d5aa871adfdbf0f235b5
+peak crosswalk,evidence/physroute-dapom-20261214/tables/legacy/truth_reachability.csv,1596337,a4019a3afbd54b4436a0582f1b080ba79c7449b4cf76fb73f36b1c083014da88

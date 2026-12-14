@@ -1,0 +1,64 @@
+{
+  "PSG": {
+    "near": {
+      "epoch": 8,
+      "tau": 0.5487836003303528,
+      "enabled": true,
+      "reason": "active",
+      "edits": 1,
+      "d_tp": 1,
+      "d_fp": 0,
+      "d_f1": 0.0029137529137528984,
+      "d_macro_fp": 0.0,
+      "d_clean": 0.0
+    },
+    "strict": {
+      "epoch": 8,
+      "tau": 0.5487836003303528,
+      "enabled": true,
+      "reason": "active",
+      "edits": 1,
+      "d_tp": 1,
+      "d_fp": 0,
+      "d_f1": 0.0029137529137528984,
+      "d_macro_fp": 0.0,
+      "d_clean": 0.0
+    }
+  },
+  "MLP": {
+    "near": {
+      "epoch": 2,
+      "tau": "inf",
+      "enabled": false,
+      "reason": "anchor wins or ties",
+      "edits": 0,
+      "d_tp": 0,
+      "d_fp": 0,
+      "d_f1": 0.0,
+      "d_macro_fp": 0.0,
+      "d_clean": 0.0
+    },
+    "strict": {
+      "epoch": 2,
+      "tau": "inf",
+      "enabled": false,
+      "reason": "no admissible edit",
+      "edits": 0,
+      "d_tp": 0,
+      "d_fp": 0,
+      "d_f1": 0.0,
+      "d_macro_fp": 0.0,
+      "d_clean": 0.0
+    }
+  },
+  "Det": {
+    "near": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    },
+    "strict": {
+      "tau": "inf",
+      "reason": "locked fallback"
+    }
+  }
+}

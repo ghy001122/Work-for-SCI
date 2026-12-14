@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "checks": "RGB pixels of four PNGs and original bytes of eight CSV files",
+  "files": {
+    "Fig1.png": true,
+    "Fig2.png": true,
+    "Fig3.png": true,
+    "Fig4.png": true,
+    "Fig1_activity.csv": true,
+    "Fig2_effects.csv": true,
+    "Fig2_operating_points.csv": true,
+    "Fig3_cases.csv": true,
+    "Fig3_spectra.csv": true,
+    "Fig4_identities.csv": true,
+    "Fig4_membership.csv": true,
+    "Fig4_missed_views.csv": true
+  }
+}

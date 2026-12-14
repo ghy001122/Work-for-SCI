@@ -1,0 +1,23 @@
+{
+  "row": 1,
+  "i": 10,
+  "c": 0,
+  "species": "Nepheline",
+  "idx": 0,
+  "donor": "pair-R040019",
+  "sample": "pair-R040025",
+  "points": 625,
+  "support": 625,
+  "metric": [
+    1.0,
+    1.0,
+    4.0,
+    0.15664131573782258
+  ],
+  "hits": [
+    [
+      228,
+      232
+    ]
+  ]
+}

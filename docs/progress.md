@@ -1,6 +1,6 @@
 # 研究进程与主张状态
 
-更新于 2026-12-14。**研究版本冻结为原版 PhysRoute-Former。** 完成七动作补强和对照分析后，保留三专家整谱选择。新增扩展在主工作点少命中 7 个真峰、多报 19 个假峰，未进入全量重拟。研究进入英文撰写，尚无新独立验证。[最终实验与四图](../reports/physroute-dapom.md) · [判定](../evidence/physroute-dapom-20261214/configs/verdict.json) · [复算](../evidence/physroute-dapom-20261214/README.md) · [首次外部结果](../reports/table4-external.md)
+更新于 2026-12-14。**原版三专家 PhysRoute-Former 保留为主方法。** 同日先完成七动作调制，再完成跨供体峰集合生成（PSG）。后者的内选恢复两峰，正式四折与原版同谱。当前转入论文撰写，没有新增独立验证。[本轮四表四图](../reports/physroute-psg.md) · [版本决定](../evidence/physroute-psg-20261214/configs/verdict.json) · [复算入口](../evidence/physroute-psg-20261214/README.md) · [首次外部结果](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -27,12 +27,17 @@
 | RPA-Former 四折与部署 | 两个工作点、五工况和匹配 MLP 齐备。完整模型与所选锚点的正常 F1 持平，神经增量未过晋级线。全 88 种部署再次实例化强确定性对照，并在 303 种共同外部队列上回顾评分。 | [主表](../evidence/rpa-former-20261212/tables/table1_main_comparison.csv) · [外部源表](../evidence/rpa-former-20261212/tables/table4_retrospective_risk.csv) |
 | PhysRoute-Former | 检索与幅度联合修复后，Mask25 交叉回放由 9 个真峰提升到 67 个。三专家整谱选择优于原配准的四退化均值；内部神经增量集中在少数物种，外部部署没有改变规则决策。 | [机制](../evidence/physroute-former-20261213/reports/MECHANISM_REPORT.md) · [选择记录](../evidence/physroute-former-20261213/reports/MODEL_SELECTION.md) · [权重重放](../evidence/physroute-former-20261213/validation/weights_cpu.json) |
 | 2026-12-14 · 物理动作与强规则 | 逐折内选 H7/H7/G7/G7。四折分别完成图模型与同信息 MLP 各一条六轮轨迹，0、3 折未过正常保护，回退原版。1、2 折重拟后完成双向标定。 | [菜单判定](../evidence/physroute-dapom-20261214/tables/inner_menu_gate.csv) · [检查点与阈值](../evidence/physroute-dapom-20261214/tables/train_trials.csv) |
-| 2026-12-14 · 扩展结果和停止 | 主点退化宏峰 F1 为 0.14462，原版为 0.15175。相对动作未发布。A/B/S 全部未过，无新增外部模型。 | [四步分解](../evidence/physroute-dapom-20261214/reports/FOURSTEP.md) · [配对表](../evidence/physroute-dapom-20261214/tables/official_paired.csv) · [谱级复核](../evidence/physroute-dapom-20261214/validation/from_spectra.json) |
+| 2026-12-14 · 七动作结果 | 主点退化宏峰 F1 为 0.14462，原版为 0.15175。相对动作未发布。A/B/S 全部未过，无新增外部模型。 | [四步分解](../evidence/physroute-dapom-20261214/reports/FOURSTEP.md) · [配对表](../evidence/physroute-dapom-20261214/tables/official_paired.csv) · [谱级复核](../evidence/physroute-dapom-20261214/validation/from_spectra.json) |
+| 2026-12-14 · PSG 跨供体峰生成 | 四折完成 8 条基础轨迹、4 条局部抑制对照和 3 次重拟。PSG 在折 2、3 启用，匹配 MLP 仅折 2 启用。 | [选择记录](../evidence/physroute-psg-20261214/reports/MODEL_SELECTION.md) · [核验](../evidence/physroute-psg-20261214/validation/selection.json) |
+| 2026-12-14 · PSG 正式检验 | 四退化保留 291 个真峰，新增 0，FP 550。两条替代路径均未通过。两档工作点各有两种预算，八个封存文件全部核对。 | [逐半折门限](../evidence/physroute-psg-20261214/tables/release_counts.csv) · [谱级复核](../evidence/physroute-psg-20261214/validation/from_spectra.json) · [权重复核](../evidence/physroute-psg-20261214/validation/weights_cpu.json) |
 
-## 最后一轮改变了哪些判断
+## 两次扩展如何影响论文结论
+
+- PSG 从合法训练库提取峰族，对每条新增线约束中心、宽度、面积与原峰保留。两次内选恢复发生在不同物种和工况。锁定后，400 个视图直接回退，另 400 个没有提案过门限。[内选与正式案例](../evidence/physroute-psg-20261214/figures/Fig3.png)
+- 逐峰关联显示三专家共同漏掉 2,705 个峰次，其中 2,100 个有几何候选。该统计使用正式评分后的参考位置，支持分析漏峰来源，不能记为新增检出。[关联表](../evidence/physroute-psg-20261214/tables/miss_crosswalk.csv)
 
 - 原版的 12 月 13 日 A 档描述其达到当轮工程条件。对旧 Rule 的内部改进仍成立，四退化 F1 低于 R1（0.15397）、R2（0.15832），也低于后来实测的加强规则 Rule*（0.15330）。原版相较 R2 同时少报 73 个假峰、少找回 25 个真峰。[同口径源表](../evidence/physroute-dapom-20261214/tables/official_summary.csv)
-- 新图模型的两个启用折在 fp130 的 400 个视图全部用了 Rule* 的输出。两折回退使四折总分与全折 Rule* 不同。相对调制能改变部分可达峰集，两个工作点都没有实际发布病例，形态改善无可评分分母。[逐件表](../evidence/physroute-dapom-20261214/tables/official_samples.csv) · [权重重放](../evidence/physroute-dapom-20261214/validation/weights_cpu.json)
+- 七动作图模型的两个启用折在 fp130 的 400 个视图全部用了 Rule* 的输出。两折回退使四折总分与全折 Rule* 不同。相对调制能改变部分可达峰集，两个工作点都没有实际发布病例，形态改善无可评分分母。[逐件表](../evidence/physroute-dapom-20261214/tables/official_samples.csv) · [权重重放](../evidence/physroute-dapom-20261214/validation/weights_cpu.json)
 - 最有力的机制证据来自原版检索与幅度交叉回放。后续七动作实验限定了对神经调制增益的主张。独立外部峰 F1 结果仍归于 S4_B10，原版 PhysRoute 的 Table 4 只描述历史回顾。[结论边界](../evidence/physroute-dapom-20261214/LIMITATIONS.md)
 
 ## 2026-12-13 原版 PhysRoute-Former 的证据

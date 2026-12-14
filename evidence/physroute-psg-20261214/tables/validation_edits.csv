@@ -1,0 +1,4 @@
+fold,method,split,sample_id,species,condition,family,center,mu,area,score,threshold,donors,gained,netTP,netFP
+2,PSG,validation only,pair-R040021,Heulandite-Ca,mask10,14,609.0,608.96344,2.032262,0.5138572,0.5138571858406067,pair-R050194;pair-R050226,608:608,1.0,0.0
+2,MLP,validation only,pair-R050406,Diopside,mask25,23,313.0,312.64075,0.9579725,0.47350484,0.47350484132766724,pair-R050220;pair-R040019,320:312,1.0,0.0
+3,PSG,validation only,pair-R050071,Arsenopyrite,mask25,23,1074.0,1074.5808,0.5909828,0.5149177,0.5149176716804504,pair-R050390,1072:1074,1.0,0.0

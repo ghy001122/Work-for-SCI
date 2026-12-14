@@ -1,0 +1,51 @@
+{
+  "input": "PhysRoute-Former-Final\\cache\\pubcal0_0_0.npz",
+  "anchor_source": "PhysRoute.hard",
+  "stream": 2,
+  "views": 110,
+  "scope": [
+    "outer"
+  ],
+  "counts": [
+    7,
+    89,
+    14
+  ],
+  "species": [
+    "Andalusite",
+    "Ankerite",
+    "Barysilite",
+    "Cassiterite",
+    "Datolite",
+    "Fluorapatite",
+    "Gmelinite-Na",
+    "Heulandite-Ca",
+    "Marialite",
+    "Orthoclase",
+    "Pyrite"
+  ],
+  "sample_ids": [
+    "pair-R040021",
+    "pair-R040043",
+    "pair-R040055",
+    "pair-R040072",
+    "pair-R050002",
+    "pair-R050017",
+    "pair-R050033",
+    "pair-R050070",
+    "pair-R050097",
+    "pair-R050136",
+    "pair-R050181",
+    "pair-R050190",
+    "pair-R050194",
+    "pair-R050258",
+    "pair-R050274",
+    "pair-R050340",
+    "pair-R050371",
+    "pair-R050449",
+    "pair-R050502",
+    "pair-R050561",
+    "pair-R050626",
+    "pair-R060070"
+  ]
+}
