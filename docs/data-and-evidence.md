@@ -6,6 +6,12 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## 2026-12-14 七动作补强的复核范围
+
+[研究报告](../reports/physroute-dapom.md)汇总原版与扩展。新增的[公开快照](../evidence/physroute-dapom-20261214/README.md)包含四折准入、内选与回退、四份选中重拟权重、8 份封存、逐件计数和峰身份、四步分解及图源。两工作点共覆盖 1,600 个标本与工况视图，样本仍为 88 种、160 件。表 4 保留原版的历史结果，新增策略未接触外部评分。
+
+可以[独立汇总](../evidence/physroute-dapom-20261214/check_core.py)、[从内部封存谱重检](../evidence/physroute-dapom-20261214/src/rescore_public.py)或[从重拟权重重放](../evidence/physroute-dapom-20261214/src/replay_weights.py)。后两种依赖相邻冻结快照，具体文件见[依赖清单](../evidence/physroute-dapom-20261214/inherited_inputs.csv)。[公开范围](../evidence/physroute-dapom-20261214/PUBLICATION_SCOPE.json)标注未包含的训练资产和复算边界。
+
 ## PhysRoute-Former 的复算层级
 
 [本轮证据](../evidence/physroute-former-20261213/README.md)保留正式及标定面板、物理算子、34 份神经与 MLP 检查点、配置、实际训练轨迹、四表四图和未筛选的逐件记录。[清单](../evidence/physroute-former-20261213/artifact_manifest.csv)标记原样文件与公开适配；[继承输入](../evidence/physroute-former-20261213/inherited_inputs.csv)定位同一仓库中复用的 RPA 预测、实测目标及匹配代码。外部观测编号按字符串读取，避免丢失前导零。公开内容不要求另取原始 RRUFF ZIP。

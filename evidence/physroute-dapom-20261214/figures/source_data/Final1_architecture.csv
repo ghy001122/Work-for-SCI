@@ -1,0 +1,28 @@
+x,y,width,height,label,included
+0.06,4.57,2.37,0.86,"IR + native support
+1,814 points",True
+2.98,4.57,2.48,0.86,"OSA-Conformer
+visible-band pooling",True
+0.06,3.3600000000000003,2.37,0.86,"Training donors + B
+retrieval and transport",True
+2.98,3.3600000000000003,2.48,0.86,"SA-Delta
+D, R1, R2 spectra",True
+0.06,2.1500000000000004,2.37,0.86,"Operator state
+amplitude and shift",True
+2.98,2.1500000000000004,2.48,0.86,"PO-FiLM
+quality conditioning",True
+6.06,2.93,2.32,1.72,"HBEGA
+3 experts × 2 bands
+6 nodes, 48 channels",True
+8.93,2.93,2.18,1.72,"Shared utility
+3 expert scores
+reference margin",True
+11.65,2.93,2.34,1.72,"Hard release
+625 Raman points
++ distance risk",True
+0.06,0.19,4.12,0.99,"G7: bounded donor gain
+H7: relative exchange or gain",False
+4.75,0.19,4.34,0.99,"IR-neighborhood evidence + response
+PRIB: rank-four interaction",False
+9.67,0.19,4.32,0.99,"Locked menus in the tested policy
+F0: A3   F1: H7   F2: G7   F3: A3",False

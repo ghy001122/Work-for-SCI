@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-14T07:01:47.730505+00:00",
+  "files": {
+    "sealed/f0_p130.npz": "c962fbd5ecdd07c07124a7b0f637fd07557d2698a9755933767e64df9ee9c9a2",
+    "sealed/f0_p100.npz": "f6f0206700620c5735417fa7c5199c42300233168c67e955b4d9dc6375530fdf",
+    "sealed/f1_p130.npz": "10e9782c5d795f56679482978a03fa6658d920a691b0cd40b683fd72573c2e74",
+    "sealed/f1_p100.npz": "b7f61ac33ffe928a851ded5d7744f2f5bddb0c3affb7771db82be941b4bf6037",
+    "sealed/f2_p130.npz": "267864de7828c7eb51f6eb4d304d7a6cf94cfc63aa1163f397c6d47877aec0c2",
+    "sealed/f2_p100.npz": "43e3630056586fa2139c34a13dbe7e8ccc060c5fdaf1b1737651330bb54e0c3a",
+    "sealed/f3_p130.npz": "8616520964e7310d8bdb63910fa089fa49375fb97461061c3f3227c41a0066b9",
+    "sealed/f3_p100.npz": "bed2bf0c5d39ff9fd0615507bfd30f592786d9151856c08d006e6e30dc78436f"
+  },
+  "menus": [
+    "A3",
+    "H7",
+    "G7",
+    "A3"
+  ],
+  "seed": 2026
+}

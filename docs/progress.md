@@ -1,6 +1,6 @@
 # 研究进程与主张状态
 
-更新于 2026-12-13。**PhysRoute-Former 完成单种子四折、全 88 种部署和已揭盲外部回顾。** 本轮工程裁决为 A，研究转向英文成文。主线是检索与幅度的交互、受观测约束的物理候选和神经选择的实际收益，同时保留固定专家更强、外部规则持平及计算开销。[本轮结果](../reports/physroute-former.md) · [复算](../evidence/physroute-former-20261213/README.md) · [早期独立比较](../reports/table4-external.md)
+更新于 2026-12-14。**研究版本冻结为原版 PhysRoute-Former。** 完成七动作补强和对照分析后，保留三专家整谱选择。新增扩展在主工作点少命中 7 个真峰、多报 19 个假峰，未进入全量重拟。研究进入英文撰写，尚无新独立验证。[最终实验与四图](../reports/physroute-dapom.md) · [判定](../evidence/physroute-dapom-20261214/configs/verdict.json) · [复算](../evidence/physroute-dapom-20261214/README.md) · [首次外部结果](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -26,8 +26,16 @@
 | RPA-Former 幅度与观测一致检索 | 沿用冻结供体身份的幅度修复在 Mask10 改善了检峰。Mask25 触界从 157 降到 1，零检出从 80 增到 103。共同域检索在四折中的一折入选。 | [幅度诊断](../evidence/rpa-former-20261212/reports/STEP1_DIAGNOSTIC.md) |
 | RPA-Former 四折与部署 | 两个工作点、五工况和匹配 MLP 齐备。完整模型与所选锚点的正常 F1 持平，神经增量未过晋级线。全 88 种部署再次实例化强确定性对照，并在 303 种共同外部队列上回顾评分。 | [主表](../evidence/rpa-former-20261212/tables/table1_main_comparison.csv) · [外部源表](../evidence/rpa-former-20261212/tables/table4_retrospective_risk.csv) |
 | PhysRoute-Former | 检索与幅度联合修复后，Mask25 交叉回放由 9 个真峰提升到 67 个。三专家整谱选择优于原配准的四退化均值；内部神经增量集中在少数物种，外部部署没有改变规则决策。 | [机制](../evidence/physroute-former-20261213/reports/MECHANISM_REPORT.md) · [选择记录](../evidence/physroute-former-20261213/reports/MODEL_SELECTION.md) · [权重重放](../evidence/physroute-former-20261213/validation/weights_cpu.json) |
+| 2026-12-14 · 物理动作与强规则 | 逐折内选 H7/H7/G7/G7。四折分别完成图模型与同信息 MLP 各一条六轮轨迹，0、3 折未过正常保护，回退原版。1、2 折重拟后完成双向标定。 | [菜单判定](../evidence/physroute-dapom-20261214/tables/inner_menu_gate.csv) · [检查点与阈值](../evidence/physroute-dapom-20261214/tables/train_trials.csv) |
+| 2026-12-14 · 扩展结果和停止 | 主点退化宏峰 F1 为 0.14462，原版为 0.15175。相对动作未发布。A/B/S 全部未过，无新增外部模型。 | [四步分解](../evidence/physroute-dapom-20261214/reports/FOURSTEP.md) · [配对表](../evidence/physroute-dapom-20261214/tables/official_paired.csv) · [谱级复核](../evidence/physroute-dapom-20261214/validation/from_spectra.json) |
 
-## PhysRoute-Former 的当前证据
+## 最后一轮改变了哪些判断
+
+- 原版的 12 月 13 日 A 档描述其达到当轮工程条件。对旧 Rule 的内部改进仍成立，四退化 F1 低于 R1（0.15397）、R2（0.15832），也低于后来实测的加强规则 Rule*（0.15330）。原版相较 R2 同时少报 73 个假峰、少找回 25 个真峰。[同口径源表](../evidence/physroute-dapom-20261214/tables/official_summary.csv)
+- 新图模型的两个启用折在 fp130 的 400 个视图全部用了 Rule* 的输出。两折回退使四折总分与全折 Rule* 不同。相对调制能改变部分可达峰集，两个工作点都没有实际发布病例，形态改善无可评分分母。[逐件表](../evidence/physroute-dapom-20261214/tables/official_samples.csv) · [权重重放](../evidence/physroute-dapom-20261214/validation/weights_cpu.json)
+- 最有力的机制证据来自原版检索与幅度交叉回放。后续七动作实验限定了对神经调制增益的主张。独立外部峰 F1 结果仍归于 S4_B10，原版 PhysRoute 的 Table 4 只描述历史回顾。[结论边界](../evidence/physroute-dapom-20261214/LIMITATIONS.md)
+
+## 2026-12-13 原版 PhysRoute-Former 的证据
 
 在同一四折、同一 fp130 上，正常 F1 为 0.21397，四退化平均 0.15175；D、旧 RPA、简单规则、同信息 MLP、固定 R1、R2 的四退化 F1 分别为 0.09140、0.09882、0.13924、0.12848、0.15397、0.15832。相对规则多检出的真峰伴随更多假峰。第 0 折无完全合格配置，按最小违反量锁定；只报告 Seed 2026。按物种配对的结果来自开发评价。[内部源表](../evidence/physroute-former-20261213/tables/Table2_robustness.csv) · [配对差](../evidence/physroute-former-20261213/tables/paired.csv)
 

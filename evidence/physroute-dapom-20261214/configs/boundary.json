@@ -1,0 +1,28 @@
+{
+  "rows": 10,
+  "synthetic_only": true,
+  "zero_slots": [
+    0,
+    1,
+    4
+  ],
+  "event_spectra": 12,
+  "positive_events": 179,
+  "pass_all": true,
+  "exchange_error64": 0.0,
+  "exchange_error_cast": 1.4901161193847656e-08,
+  "tests": [
+    "empty",
+    "single",
+    "short",
+    "clip",
+    "nonfinite_amp",
+    "background",
+    "dedup",
+    "gap",
+    "protected",
+    "exchange",
+    "scalar_fallback",
+    "event_order"
+  ]
+}

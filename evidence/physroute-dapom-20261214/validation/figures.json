@@ -1,0 +1,55 @@
+{
+  "figures": {
+    "Fig1.png": {
+      "shape": [
+        1596,
+        3338,
+        4
+      ],
+      "all_pixels_equal": true
+    },
+    "Fig2.png": {
+      "shape": [
+        2494,
+        4084,
+        4
+      ],
+      "all_pixels_equal": true
+    },
+    "Fig3.png": {
+      "shape": [
+        3089,
+        4161,
+        4
+      ],
+      "all_pixels_equal": true
+    },
+    "Fig4.png": {
+      "shape": [
+        2434,
+        3934,
+        4
+      ],
+      "all_pixels_equal": true
+    }
+  },
+  "source_files_identical": [
+    "Final1_architecture.csv",
+    "Final2_fourstep_actions.csv",
+    "Final2_official_paired.csv",
+    "Final3_fourstep_actions.csv",
+    "Final3_fourstep_examples.csv",
+    "Final3_fourstep_froc.csv",
+    "Final3_fourstep_summary.csv",
+    "Final3_inner_menu_gate.csv",
+    "Final3_mechanism.csv",
+    "Final4_native_cost.csv",
+    "Final4_risk_curves.csv",
+    "Final4_transfer.csv"
+  ],
+  "python": "3.12.4",
+  "matplotlib": "3.8.4",
+  "pandas": "2.2.2",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1"
+}

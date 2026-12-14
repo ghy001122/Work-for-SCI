@@ -16,6 +16,12 @@ RPA 的重度遮挡实验显示，修复幅度触界不足以恢复检峰。本�
 
 [模块与论文出处](../evidence/physroute-former-20261213/PROTOCOL.md) · [实际架构](../evidence/physroute-former-20261213/figures/Fig1.svg) · [检索与幅度交互](../evidence/physroute-former-20261213/tables/cross_effects.csv) · [路由实测](../evidence/physroute-former-20261213/tables/routing_effects.csv)
 
+## 七动作扩展怎样检验相对峰强
+
+在三专家未调制谱（A3）的基础上，G7 给 R1、R2 各增加两种受限的供体缩放。H7 在有实测支持的峰组间重分配离散面积，不能产生区别于本专家调阈结果时沿用标量动作。网络根据可见 IR 和 65 维响应为同一专家的改动打分，真实发布要超过以 Rule* 为参照的锁定阈值。[正式算子](../evidence/physroute-dapom-20261214/src/actions.py) · [输入列与缺失约定](../evidence/physroute-dapom-20261214/configs/feature_contract.md)
+
+原版 Rule 依覆盖、粗糙度和默认专家选择。加强规则 Rule* 优先共同域 R1，粗糙度较高时可改用 R2。Graph、MLP、MatchedSimple 在 0、3 折都回退原版，故需同时比较四折策略和两折真正启用的模型。原版 MatchedMLP 与这轮 MLP 是不同模型。[对照和结论](../reports/physroute-dapom.md)
+
 ## RPA-Former 的观测一致物理锚点与残差编辑
 
 这一轮从退化工况中检出的 S4 幅度触界出发。幅度头在训练供体固定的对照下重估缺带与共同支持的特征尺度。观测一致检索在查询与每件供体的共同实测区间比较形状。原单供体对数配准构成有界物理锚点，另对至多四件异种训练供体构造合法波段替换。

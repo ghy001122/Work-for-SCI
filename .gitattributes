@@ -23,3 +23,7 @@ evidence/rpa-former-20261212/src/audit_s4_amplitude.py whitespace=cr-at-eol,-bla
 # Sealed predictions, thresholds and CPU reference ledgers must retain their bytes.
 evidence/physroute-former-20261213/** -text whitespace=cr-at-eol
 evidence/physroute-former-20261213/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
+
+# Preserve DAPOM sealed arrays, ledgers and checksums across platforms.
+evidence/physroute-dapom-20261214/** -text whitespace=cr-at-eol
+evidence/physroute-dapom-20261214/figures/*.svg whitespace=cr-at-eol,-blank-at-eol

@@ -1,0 +1,91 @@
+{
+  "verified": true,
+  "checkpoints": 4,
+  "formal_views": 1600,
+  "shared_fallback_views": 800,
+  "refit_decisions": 1600,
+  "permutation_decisions": 4800,
+  "detailed": [
+    {
+      "fold": 1,
+      "point": "fp130",
+      "arm": "Graph",
+      "epoch": 1,
+      "decisions": 200,
+      "control_decisions": 1200,
+      "switches": 0,
+      "max_abs_score_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": "fp130",
+      "arm": "MLP",
+      "epoch": 2,
+      "decisions": 200,
+      "control_decisions": 0,
+      "switches": 0,
+      "max_abs_score_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": "fp100",
+      "arm": "Graph",
+      "epoch": 1,
+      "decisions": 200,
+      "control_decisions": 1200,
+      "switches": 0,
+      "max_abs_score_error": 0.0
+    },
+    {
+      "fold": 1,
+      "point": "fp100",
+      "arm": "MLP",
+      "epoch": 2,
+      "decisions": 200,
+      "control_decisions": 0,
+      "switches": 60,
+      "max_abs_score_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": "fp130",
+      "arm": "Graph",
+      "epoch": 5,
+      "decisions": 200,
+      "control_decisions": 1200,
+      "switches": 0,
+      "max_abs_score_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": "fp130",
+      "arm": "MLP",
+      "epoch": 4,
+      "decisions": 200,
+      "control_decisions": 0,
+      "switches": 12,
+      "max_abs_score_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": "fp100",
+      "arm": "Graph",
+      "epoch": 5,
+      "decisions": 200,
+      "control_decisions": 1200,
+      "switches": 15,
+      "max_abs_score_error": 0.0
+    },
+    {
+      "fold": 2,
+      "point": "fp100",
+      "arm": "MLP",
+      "epoch": 4,
+      "decisions": 200,
+      "control_decisions": 0,
+      "switches": 20,
+      "max_abs_score_error": 0.0
+    }
+  ],
+  "inputs": "Public PhysRoute expert components, archived witness votes, IR, locked thresholds and refits"
+}

@@ -1,0 +1,92 @@
+{
+  "snapshot": "PhysRoute-Former-DAPOM-Final",
+  "date": "2026-12-14",
+  "parent": "cfb62cb2b077a2583323f4c7529bae72fda128cf",
+  "task": "Same-specimen IR to relative Raman spectra of unseen mineral species",
+  "status": "Model development closed. Retain the original PhysRoute-Former for reporting.",
+  "scope": "Repeated development data. Single seed. Engineering gates. No new external predictions.",
+  "seed": 2026,
+  "primary": "fp130",
+  "secondary": "fp100",
+  "folds": 4,
+  "internal": {
+    "species": 88,
+    "specimens": 160,
+    "conditions": 5,
+    "truth_peaks_per_condition": 794,
+    "calibration": "reciprocal 11/11"
+  },
+  "selection": {
+    "admitted": [
+      "H7",
+      "H7",
+      "G7",
+      "G7"
+    ],
+    "effective": [
+      "A3",
+      "H7",
+      "G7",
+      "A3"
+    ],
+    "A": false,
+    "B": false,
+    "S": false,
+    "refit_all_88": false
+  },
+  "external": {
+    "version": "Original PhysRoute only. Historical same-archive retrospective transfer.",
+    "common": [
+      303,
+      392,
+      734
+    ],
+    "repaired": [
+      305,
+      394,
+      736
+    ],
+    "units": [
+      "species",
+      "specimens",
+      "observations"
+    ],
+    "prior_primary": "2026-12-11 S4_B10 against B and B_G"
+  },
+  "replay": {
+    "independent_counts": "check_core.py",
+    "seals_and_intervals": "src/replay.py",
+    "internal_from_spectra": "src/rescore_public.py",
+    "from_refit_weights": "src/replay_weights.py",
+    "redraw": "src/plots.py",
+    "receipts": "validation/"
+  },
+  "requirements": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "torch_optional": "2.5.1+cpu",
+    "matplotlib_optional": "3.8.4"
+  },
+  "inputs": "inherited_inputs.csv lists repository-relative inputs for additional spectrum and weight checks. No new external target access.",
+  "manifest": "artifact_manifest.csv covers every file in this folder except itself. Paths are relative to this folder. Source hashes refer to frozen local release bytes before packaging.",
+  "included": [
+    "42 current CSV files, 19 byte-identical legacy CSVs, four main figures in PNG/SVG and 12 source CSVs",
+    "Eight original sealed prediction shards, calibration and fold locks, training summaries, processed operator votes and scores",
+    "Four inference-only refit checkpoints. The fallback arms reference the original three-expert selections.",
+    "Scientific code, reports, results, reproducibility checks and archive receipts"
+  ],
+  "excluded": [
+    "Raw acquisition archives, task messages and instructions, machine or account details, infrastructure and remote dispatch",
+    "Historical B/B_G weights, disposable feature and fitting caches, optimization state and intermediate checkpoints",
+    "Full retraining, end-to-end timing for the extended graph, new deployment, cross-seed confirmation or a fresh external blind test"
+  ],
+  "adaptations": [
+    "Remap research directory names to sibling public snapshots. Route plot outputs to replayed_dapom/.",
+    "Strip GPU UUID from training logs, retain model and failed argument parsing. No training took place during that failed invocation.",
+    "Retain weights, normalizers, signature and architecture metadata in CPU checkpoints. Drop optimizer, scheduler, RNG states and runtime log with host paths. See validation/checkpoints.json.",
+    "Add public verification entry points, report, protocol synopsis and navigation. Normalize selected documentation links, public note paths and line endings.",
+    "Paths logged at training time include intermediate checkpoints not distributed here. Retained inference artifacts are indexed in the manifest."
+  ]
+}

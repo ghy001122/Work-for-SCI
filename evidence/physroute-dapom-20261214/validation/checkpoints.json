@@ -1,0 +1,57 @@
+{
+  "removed": [
+    "optimizer",
+    "scheduler",
+    "rng",
+    "cpu_rng",
+    "cuda_rng",
+    "log"
+  ],
+  "retained": [
+    "weights",
+    "stats",
+    "graph",
+    "epoch",
+    "s_U",
+    "params",
+    "signature"
+  ],
+  "checkpoints": [
+    {
+      "path": "checkpoints/f1_att_final_e1.pt",
+      "epoch": 1,
+      "arm": "att",
+      "parameter_count": 105611,
+      "tensors_equal": 86,
+      "source_sha256": "28a67735f1312a9f022bec4113049e3768719bcc9dc7246f924d305830cbc0b2",
+      "public_sha256": "ca971df86b601e8aaafad1bcdd92b8b49d5b24eca768ff7e53d1b447d7b87280"
+    },
+    {
+      "path": "checkpoints/f1_mlp_final_e2.pt",
+      "epoch": 2,
+      "arm": "mlp",
+      "parameter_count": 118239,
+      "tensors_equal": 84,
+      "source_sha256": "5126fca9296c1b5836a25ec531234e9f55ff795abbd18d820cfc64b58fb8e00c",
+      "public_sha256": "cc3bc15e4eb1649865b5ed3b0d12dd20d1a4fba1e1550856f843565cbe0a30fc"
+    },
+    {
+      "path": "checkpoints/f2_att_final_e5.pt",
+      "epoch": 5,
+      "arm": "att",
+      "parameter_count": 105611,
+      "tensors_equal": 86,
+      "source_sha256": "3039fa83f33bb4ce1ab7ecfe5db47df0bdf803f97f316700a57b431b012f9dae",
+      "public_sha256": "e659109f82050a35100482804fb4aecff295a28de0feb2035d810396c8fa5f43"
+    },
+    {
+      "path": "checkpoints/f2_mlp_final_e4.pt",
+      "epoch": 4,
+      "arm": "mlp",
+      "parameter_count": 118239,
+      "tensors_equal": 84,
+      "source_sha256": "0e553db5a15e24b460d568dbcc5767ca79d6d6f1f9f643f982956d87780e8ca1",
+      "public_sha256": "8a233fd9b9dd17c4eb63713a5ea3ff6ace6913d783deabb76fa9a7eb8e57ed89"
+    }
+  ]
+}

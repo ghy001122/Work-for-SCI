@@ -1,0 +1,85 @@
+{
+  "primary": "fp130",
+  "secondary": "fp100",
+  "enabled": [
+    1,
+    2
+  ],
+  "mlp_enabled": [
+    1,
+    2
+  ],
+  "menus": {
+    "0": "A3",
+    "1": "H7",
+    "2": "G7",
+    "3": "A3"
+  },
+  "protection": {
+    "clean_f1": false,
+    "clean_rmse": true,
+    "clean_top1": true,
+    "clean_fp": true,
+    "no_new_silent_cell": true,
+    "degraded_silence": true,
+    "degraded_fp": true
+  },
+  "new_silent_cells": [],
+  "A": false,
+  "B": false,
+  "S": false,
+  "checks_A": {
+    "protected": false,
+    "vs_original": false,
+    "vs_R1": false,
+    "vs_RuleStar": false,
+    "vs_simple": false,
+    "fp": true,
+    "recall": false,
+    "net_tp": false
+  },
+  "checks_B": {
+    "protected": false,
+    "vs_original": false,
+    "vs_R1": false,
+    "vs_RuleStar": false,
+    "fp": false,
+    "recall": false
+  },
+  "checks_S": {
+    "qualified": false,
+    "limited_suppression": false,
+    "checks": {
+      "chosen-expert-zero": {
+        "positive_tp": false,
+        "fp_not_higher": true,
+        "multiple_species": false,
+        "multiple_folds": false,
+        "multiple_specimens": false,
+        "shape_not_worse": false
+      },
+      "scale-shadow": {
+        "positive_tp": false,
+        "fp_not_higher": true,
+        "multiple_species": false,
+        "multiple_folds": false,
+        "multiple_specimens": false,
+        "shape_not_worse": false
+      }
+    },
+    "definition": "Actual relative releases in degraded views; fixed .10 point. Require non-increasing FP for a positive TP claim, no post-hoc FP tolerance. At least one paired shape error non-increasing; missing denominators never pass."
+  },
+  "final_method": "PhysRoute",
+  "same_menu_max": 1,
+  "deployment_precondition": false,
+  "external_version": "Original PhysRoute (retrospective)",
+  "fp130": {
+    "clean_f1": 0.21172512825604806,
+    "degraded_f1": 0.14461961395559886,
+    "degraded_recall": 0.11289732912717787,
+    "degraded_fp": 0.9801136363636364,
+    "delta_vs_original": -0.007128588928740187,
+    "net_tp_vs_original": -7,
+    "net_fp_vs_original": 19
+  }
+}
