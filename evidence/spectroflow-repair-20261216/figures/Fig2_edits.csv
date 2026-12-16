@@ -1,0 +1,3 @@
+model,condition,action,positive,positive_ADD,positive_ALT,top_success,published,success,gained,lost,retained,old_n,delta_fp,to_zero,from_zero,guard,old_A_add,old_B_changed,old_generated,views,retention
+Repair,degraded,ADD,10,10,0,2,15,2,2,0,15,15,13,0,2,0,0,0,0,15,1.0
+Repair,degraded,ALT,18,17,2,1,23,1,1,2,20,22,7,0,0,0,0,1,0,23,0.9090909090909092

@@ -1,0 +1,7 @@
+{
+  "methods": 31,
+  "method_observations": 22816,
+  "aggregate_rows": 62,
+  "max_abs_error": 4.440892098500626e-16,
+  "level": "Independent arithmetic from recorded identities and unmatched predictions, with ratio, pairing and sensitivity checks. Same upstream detector."
+}

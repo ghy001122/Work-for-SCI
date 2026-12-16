@@ -6,6 +6,14 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## 2026-12-16 SpectroFlow-Repair 公开证据
+
+[本轮快照](../evidence/spectroflow-repair-20261216/README.md)复用 [SpectroFlow 基线](../evidence/spectroflow-20261216/README.md)的供体输入、旧预测和历史门槛，内部重检另使用 RPA 阶段的两份缓存。保留相对目录即可复算。公开的 37 份预测中 5 份为原件，32 份按相对 Smooth 的差异行无损存储，包含内选重复记录。还原后可核对[原始封存摘要](../evidence/spectroflow-repair-20261216/SEALED.json)与[数组索引](../evidence/spectroflow-repair-20261216/archive_index.json)。
+
+[七张结果表与五图源表](../evidence/spectroflow-repair-20261216/README.md)提供阅读入口。[逐项主张](../evidence/spectroflow-repair-20261216/claims.csv)对应原始计数、权重、候选及局部谱点。新增公开版本提供内部重新检峰、权重重放及 45,399 条合法动作的逐条复核。G3 从已记录的提案和概率重算，外部从匹配账目重算。没有新增外部揭盲。原始仪器压缩包、私人通信、论文草稿与完整上游训练环境不在此次提交范围内。
+
+[文件哈希](../evidence/spectroflow-repair-20261216/tables/manifest.csv) · [发布边界](../evidence/spectroflow-repair-20261216/PUBLICATION_SCOPE.json) · [完整结果](../evidence/spectroflow-repair-20261216/RESULTS.md)
+
 ## 2026-12-16 SpectroFlow 公开证据
 
 [快照与命令](../evidence/spectroflow-20261216/README.md)包括 5 张主表、2 张补表、5 幅图、正式与诊断源表、4 个常规折、4 个压力折和 1 个外部预测包。常规及外部封存文件逐字节保留。压力包与推理输入按字段保留，投影前后的哈希和包含字段见[投影清单](../evidence/spectroflow-20261216/projections.csv)。已发布的 [RPA 开发缓存](../evidence/rpa-former-20261212/cache/inputs2026.npz)为内部重检提供同一份分段参考。

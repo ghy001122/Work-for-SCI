@@ -1,6 +1,8 @@
 # 研究进程与主张状态
 
-更新于 2026-12-16。**SpectroFlow 已完成一次固定预算研究并冻结，英文初稿已完成。** 四种退化合计少 69 个假峰，新增 38 次真峰命中、丢失 37 次。相对原版宏 F1 差为 +0.001072，区间跨零。满足全部三项假峰上限的平滑规则优于最终网络。可写贡献聚焦误报控制、逐峰增失、修复机会与有限补测模拟。未获得新的独立外部验证。[图文报告](../reports/spectroflow.md) · [结果与边界](../evidence/spectroflow-20261216/RESULTS.md) · [复算](../evidence/spectroflow-20261216/README.md) · [首次外部验证](../reports/table4-external.md)
+更新于 2026-12-16。**SpectroFlow-Repair 已完成并冻结。保留 Smooth 和强规则作为论文关键对照。** 旧系统的零检出谱减少 42 条，网络相对自身底谱新增 3 个匹配、丢失 2 个、多报 20 个假峰。外部全量选择 KEEP。当前证据支持解释峰恢复的条件、误报代价和候选排序局限，无法确认新增网络带来稳定优势。英文初稿及结果表已形成，仓库公开研究证据和表图，不含全文。
+
+[本轮评审报告](../reports/spectroflow-repair.md) · [主张与证据](../evidence/spectroflow-repair-20261216/claims.csv) · [结果和复算](../evidence/spectroflow-repair-20261216/README.md) · [上一轮报告](../reports/spectroflow.md) · [首次外部验证](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -36,8 +38,14 @@
 | 2026-12-16 · SpectroFlow 核心与压力 | 退化 F1 为 0.152820，四类压力 F1 为 0.141441。末折相对 W 的 41 次净损失中，40 次集中在与单供体 D 相同的底谱。 | [判据](../evidence/spectroflow-20261216/tables/targets.csv) · [失败定位](../evidence/spectroflow-20261216/tables/fold3_notes.md) |
 | 2026-12-16 · 固定候选与正式恢复 | 两种条件流在固定提案中各净增 8 次匹配。正式输出在三专家四工况全漏的 537 个身份中恢复 7 个。 | [固定候选](../evidence/spectroflow-20261216/results/g3/fixed_summary.csv) · [正式实例](../evidence/spectroflow-20261216/tables/recovered.csv) |
 | 2026-12-16 · 外部回顾与补测模拟 | 303/305 种 F1 为 0.103859/0.106183。每工况模拟完整恢复 25% 标本相对随机提高 0.013518，区间跨零。 | [迁移](../evidence/spectroflow-20261216/tables/paper_4.csv) · [补测](../evidence/spectroflow-20261216/tables/paper_5.csv) |
+| 2026-12-16 · SpectroFlow-Repair 核心 | Smooth 上的受保护编辑与同输入 MLP 分别为 0.162501 与 0.164438。Smooth 为 0.164440。注意力未超过这两个对照。 | [全精度成绩](../evidence/spectroflow-repair-20261216/tables/performance.csv) · [配对](../evidence/spectroflow-repair-20261216/tables/paired.csv) |
+| 2026-12-16 · 峰恢复机制 | 三专家全漏 537 个身份中，403 个可达、5 个排第一、1 个最终恢复。两次损失都来自低于保护线的匹配。 | [五事件](../evidence/spectroflow-repair-20261216/tables/event_probe.md) · [候选](../evidence/spectroflow-repair-20261216/tables/menu.csv) |
+| 2026-12-16 · 尺度与条件生成 | 7,169 个有支持候选的平均原始成功概率从 72.33% 调整到 10.61%，实测 11.20%。固定 208 提案两种流各净增 3，回归净增 9。 | [校准与固定提案](../evidence/spectroflow-repair-20261216/tables/g3_notes.md) |
+| 2026-12-16 · 压力、外部与补测 | 四类压力 0.172317。外部 303/305 种均为 Smooth 输出。恢复四分之一完整 IR 时新排序相对随机 −0.004397。 | [压力与外部](../evidence/spectroflow-repair-20261216/tables/paper_S3.csv) · [补测](../evidence/spectroflow-repair-20261216/tables/voi_note.md) |
 
 ## 后续扩展如何影响论文结论
+
+- SpectroFlow-Repair 相对旧系统的退化 F1 差为 +0.009681，删去折 3 后为 −0.010485。相对 Smooth 为 −0.001939，去掉折 2 后为 +0.000173。保留全部折和内选后的真实回退，不以固定探针、种子或已披露外部成绩换主方法。[29 项判定](../evidence/spectroflow-repair-20261216/tables/targets.csv) · [完整数字](../evidence/spectroflow-repair-20261216/RESULTS.md)
 
 - SpectroFlow 的生成器在相同提案上有局部修复能力。诊断回放产生 728 个假峰，超过 560 个上限。内选实际采用物理投影或模板。保留所有失败折和已选动作，补测主点估计仅支持限定预算下的软件模拟。[完整数字](../evidence/spectroflow-20261216/RESULTS.md)
 - PhyEx v2 的一级固定修复对照提高 .009643，锁定回退抵消 .006569，二级实际贡献为零。全部真峰增失集中于折 3。可报告响应修复、候选排序和有限复核模拟，不能把一级变化归给二级或宣称稳定跨工况领先。[分解](../evidence/phyex-former-v2-20261216/tables/decomposition.csv) · [各折与工况](../evidence/phyex-former-v2-20261216/figures/fig2_effects.png) · [英文结论](../evidence/phyex-former-v2-20261216/reports/RESULTS.md)

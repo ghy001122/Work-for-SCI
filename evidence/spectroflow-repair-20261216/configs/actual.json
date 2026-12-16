@@ -1,0 +1,221 @@
+{
+  "id": "SF-Repair-01",
+  "base_commit": "bc5a4c949e2b21f015e556a6738bce20442e8a37",
+  "frozen_root": "work/spectroflow_final",
+  "run_root": "work/spectroflow_repair",
+  "seed_split": 2026,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "outer_eval_groups": 4,
+  "inner_groups": 3,
+  "stage_repair": {
+    "anchor": "smooth_raw_alpha1",
+    "controls": [
+      "SF_original",
+      "D_guard",
+      "Smooth",
+      "W",
+      "Wplus",
+      "R",
+      "P",
+      "Q1",
+      "MLP"
+    ],
+    "arms": [
+      "template",
+      "half",
+      "full"
+    ],
+    "alternatives": [
+      "Q1",
+      "Q2",
+      "R",
+      "P",
+      "R2",
+      "G7",
+      "D",
+      "R1"
+    ],
+    "strong_prominence": 0.18,
+    "retain_strong_peak_grid_index": true,
+    "max_add_per_output": 1,
+    "max_families": 24,
+    "full_axis_prominence": 0.1,
+    "min_gap_bins": 4,
+    "matching_tolerance_cm": 8,
+    "ir_first_cm": 374,
+    "raman_first_cm": 180,
+    "grid_cm": 2,
+    "bank": "bank_rates_v1",
+    "feature_dim": 49
+  },
+  "fit": {
+    "model": "RepairNet",
+    "control": "RepairNet(attention=False)",
+    "width": 32,
+    "heads": 4,
+    "patch_bins": 32,
+    "epochs": 24,
+    "microbatch": 32,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "grad_norm": 1,
+    "full_panel_updates_per_epoch": 1,
+    "loss": "pair+bce",
+    "ensemble": "mean_logits",
+    "candidate_index": "zero-based; -1 is KEEP"
+  },
+  "selection": {
+    "source": "pooled_inner_oof_only",
+    "modes": [
+      "KEEP",
+      "ADD",
+      "JOINT"
+    ],
+    "fractions": [
+      0.01,
+      0.03,
+      0.06,
+      0.1,
+      0.16,
+      0.25
+    ],
+    "probe": "JOINT@inner_0.06",
+    "score": "reference/policy.py::inner_utility",
+    "relative_room_soft": [
+      0.015,
+      0.03,
+      0.035
+    ],
+    "absolute_reporting": [
+      1.171,
+      0.97,
+      0.875
+    ],
+    "no_outer_quantile": true
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 2026,
+    "unit": "species",
+    "resort_voi": true
+  },
+  "g2": {
+    "categories": [
+      [
+        "Low05",
+        "Low15",
+        "Low20"
+      ],
+      [
+        "Mid10",
+        "High10"
+      ],
+      [
+        "SNR15"
+      ],
+      [
+        "Mask10+20"
+      ]
+    ],
+    "noise_repeats": 3
+  },
+  "g3": {
+    "fixed": 208,
+    "challenge_released": 15,
+    "flow_steps": 4,
+    "paths": 16
+  },
+  "g4": {
+    "primary": [
+      303,
+      392,
+      734
+    ],
+    "sensitivity": [
+      305,
+      394,
+      736
+    ]
+  },
+  "g5": {
+    "slots": [
+      16,
+      40,
+      80
+    ],
+    "per_condition": 160,
+    "primary": 40,
+    "window": 182,
+    "arms": [
+      "complete",
+      "window"
+    ]
+  },
+  "historical_targets": "context/targets_original.csv",
+  "stop_after_one_locked_cycle": true,
+  "fixed": "2026-12-16T22:37:53.267108+08:00",
+  "utility": "def inner_utility(v,s):\n    \"\"\"Exploratory decision score vs Smooth. This is not a new acceptance criterion.\"\"\"\n    def delta(k):return v[k]-s[k]\n    fp=['clean_fp','macro_fp','raw_fp']\n    caps=[1.171,.970,.875]\n    room=[.015,.030,.035]\n    excess=sum(max(0.,v[k]-max(s[k],h)) for k,h in zip(fp,caps))\n    overshoot=sum(max(0.,delta(k)-h) for k,h in zip(fp,room))\n    retrieval=delta('top1') if np.isfinite(v['top1']) and np.isfinite(s['top1']) else 0.\n    return float(.30*delta('clean')+.70*delta('deg')+.10*min(0.,delta('m25'),delta('snr10'))\n                 +.04*retrieval-.10*max(0.,delta('zero'))-.05*max(0.,delta('clean_zero'))\n                 -.02*excess-.10*overshoot)\n",
+  "names": {
+    "01": [
+      "t1_q0",
+      "t0_q1"
+    ],
+    "02": [
+      "t2_q0",
+      "t0_q2"
+    ],
+    "03": [
+      "t3_q0",
+      "t0_q3"
+    ],
+    "12": [
+      "t2_q1",
+      "t1_q2"
+    ],
+    "13": [
+      "t3_q1",
+      "t1_q3"
+    ],
+    "23": [
+      "t3_q2",
+      "t2_q3"
+    ],
+    "012": [
+      "t12_q0",
+      "t02_q1",
+      "t01_q2"
+    ],
+    "013": [
+      "t13_q0",
+      "t03_q1",
+      "t01_q3"
+    ],
+    "023": [
+      "t23_q0",
+      "t03_q2",
+      "t02_q3"
+    ],
+    "123": [
+      "t23_q1",
+      "t13_q2",
+      "t12_q3"
+    ],
+    "0123": [
+      "t123_q0_oof",
+      "t023_q1_oof",
+      "t013_q2_oof",
+      "t012_q3_oof"
+    ]
+  },
+  "bank": "SP[upstream/<name>.fit] -> scope_mask, signed incidence, all 88 global columns",
+  "physical": "S=shared.smooth from native makebase, a0 raw untransported families, cap=shared.amp. ADD alternatives re-rendered. Guard only when A parent==D, no A or B change, max(D)<0.10.",
+  "selection_grid": "KEEP plus ADD and JOINT 1/3/6/10/16/25%, descending ceil with all ties. Separate MLP and attention. Fixed JOINT 6% and seed scores use inner thresholds.",
+  "operating_point": "fp130 near. V100 fits and CPU predictions. Frozen outer cross-calibrated opposite 11, inner proxies per ../spectroflow_final/upstream/README.md",
+  "primary": "Repair inclusive of retained folds, S vs W vs guard vs old. Paired empirical percentile interval 10000, seed 2026 by fold. Zero means zero detections on valid reference segments, matching by reference bin.",
+  "stress": "locked 1760 primary across 7 units, 4 equal categories. Archived additional 26-28 dB views excluded. No new noise stream.",
+  "external": "one 394 release, 303 and 305 retrospective. Measurement restoration kept separate. No test-dependent choices."
+}

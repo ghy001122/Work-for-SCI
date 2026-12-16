@@ -1,10 +1,29 @@
 # 从红外谱预测未见矿物种的 Raman 谱
 
-[English overview](README.en.md) · [SpectroFlow 五表五图](reports/spectroflow.md) · [各轮进展](docs/progress.md) · [数据来源](docs/data-and-evidence.md) · [CPU 复算](evidence/spectroflow-20261216/README.md)
+[English overview](README.en.md) · [最新图文报告](reports/spectroflow-repair.md) · [四主表、三补表与五图](evidence/spectroflow-repair-20261216/README.md) · [研究沿革](docs/progress.md) · [数据来源](docs/data-and-evidence.md)
 
 给定一件矿物的实测红外谱（IR），能找回同一标本的哪些 Raman 峰？如果 IR 缺失一段或混入噪声，哪些峰还找得到，代价是多少假峰？本项目从 [SpectroGen 复现](reports/spectrogen-v32.md)出发，用按物种隔离的实测数据检验这些问题。预测目标是**相对强度谱**，模型可使用查询 IR、有效掩码、坐标和相应训练库，不能用查询 Raman 或矿物名称选谱。
 
-## 2026 年 12 月 16 日 · SpectroFlow 已冻结
+## 2026 年 12 月 16 日 · SpectroFlow-Repair 已冻结
+
+**更换预测起点后，零检出谱减少。新增神经编辑相对自己的起点只净增 1 次真峰匹配，多报 20 个假峰。** 目前保留 Smooth 和强规则作为论文关键对照，未将 Repair 升级为更优主模型。
+
+| 88 种、160 件的分组开发比较 | 退化宏 F1 | 命中 / 假峰 | 如何理解 |
+|---|---:|---:|---|
+| 原 SpectroFlow | 0.152820 | 292 / 481 | 640 条退化视图里有 148 条零检出 |
+| Smooth 底谱 | 0.164440 | 309 / 530 | 满足正常与退化的三条误报约束 |
+| 同输入 MLP | 0.164438 | 311 / 545 | 与注意力模型共用候选和选择预算 |
+| **SpectroFlow-Repair** | **0.162501** | **310 / 550** | 106 条零检出，较旧系统少 42 条。相对 Smooth 新增 3、丢失 2 |
+
+**最有解释力的结果来自逐峰重放。** 网络用候选查询 IR 分块，在保留、加一条非负谱线和受保护的整谱替换之间决策。三专家四退化均漏掉的 537 个峰中，403 个能在候选里找到，5 个排到首位，最终找回 Dravite 的 1 个。两次原有匹配损失均落在 0.10 检测线与 0.18 保护线之间。[五个标本逐例查看](evidence/spectroflow-repair-20261216/tables/event_probe.md) · [全部候选](evidence/spectroflow-repair-20261216/tables/menu.csv)
+
+**应用边界**　394 件外部标本的内选结果全部保留 Smooth。303 种与 305 种嵌套回顾的宏 F1 分别为 0.115610 和 0.118295，均不能归给新增编辑器。每工况补回四分之一完整 IR，新排序比同预算随机低 0.004397。主门槛通过 7/20，冲刺门槛通过 1/9。[全部判定](evidence/spectroflow-repair-20261216/tables/targets.csv) · [方法与边界](evidence/spectroflow-repair-20261216/METHODS.md) · [CPU 复算](evidence/spectroflow-repair-20261216/README.md)
+
+![SpectroFlow-Repair 三个新增和两个丢失匹配的局部谱](evidence/spectroflow-repair-20261216/figures/Fig2.png)
+
+[图文报告](reports/spectroflow-repair.md)按系统替换、神经增量和匹配 MLP 分开归因，列出压力测试、条件流、外部回顾与补测模拟。复核时可从[主张与源表索引](evidence/spectroflow-repair-20261216/claims.csv)开始。
+
+## 上一轮 · SpectroFlow
 
 **相对原版 PhysRoute-Former，假峰少了 69 个，真峰净命中只多了 1 次。** 在 88 个矿物种、160 件实测标本的四折开发评价中，640 个退化视图新增 38 次匹配，丢失 37 次，保留 254 次。宏峰 F1 从 0.151748 到 0.152820，配对差的 95% 描述区间为 [−0.009878, +0.011990]。宏零检出率却从 16.09% 升至 22.49%。原版仍是历史神经路由参照，本轮没有证明新系统优于强规则。初稿已完成，以下是可独立核对的研究证据。
 
@@ -19,7 +38,7 @@
 
 **评审入口**　按[图文报告](reports/spectroflow.md)了解研究动机和五项判定，按[逐项门槛](evidence/spectroflow-20261216/tables/targets.csv)和[完整结果](evidence/spectroflow-20261216/RESULTS.md)核对数字。仓库根目录运行 `python -I -B evidence/spectroflow-20261216/review.py` 即可用标准库复核目标。[完整复算说明](evidence/spectroflow-20261216/README.md)还包括预测谱重检、物种区间、补测队列和冻结权重推理。
 
-## 前一轮 · PhyEx-Former v2
+## 更早的研究 · PhyEx-Former v2
 
 在 88 种、160 件的四折开发评价中，PhyEx v2把四种退化条件下的宏峰 F1 从 0.151748 提高到 0.154822。相对原版多命中 10 个参考峰次，丢失 1 个，少报 7 个假峰。改动全部来自一级修复。新增神经头在主档没有发布补线，峰恢复和误报控制两项晋级标准均未通过。[研究裁决](reports/phyex-former-v2.md) · [逐项判定](evidence/phyex-former-v2-20261216/tables/verdict.json)
 
@@ -70,8 +89,9 @@
 | SpectroFlow 对照 · W | 0.22563 | 0.17011 | 0.12857 | 0.13646 | 1.013 |
 | SpectroFlow 对照 · Smooth | 0.22569 | 0.16444 | 0.12850 | 0.12926 | 0.928 |
 | **SpectroFlow · 全折锁定** | **0.20081** | **0.15282** | **0.12883** | **0.11982** | **0.836** |
+| **SpectroFlow-Repair · 全折锁定** | **0.22569** | **0.16250** | **0.12849** | **0.12901** | **0.951** |
 
-[SpectroFlow 全精度源表](evidence/spectroflow-20261216/tables/performance.csv) · [误报上限与判定](evidence/spectroflow-20261216/tables/targets.csv) · [强规则与失效分析](reports/spectroflow.md)
+[Repair 全精度源表](evidence/spectroflow-repair-20261216/tables/performance.csv) · [配对与删折](evidence/spectroflow-repair-20261216/tables/paired.csv) · [SpectroFlow 全精度源表](evidence/spectroflow-20261216/tables/performance.csv) · [误报上限与判定](evidence/spectroflow-20261216/tables/targets.csv) · [强规则与失效分析](reports/spectroflow.md)
 
 [PhyEx 主档速查](evidence/phyex-former-v2-20261216/tables/primary_summary.csv) · [四表四图与结论](reports/phyex-former-v2.md) · [方法与引用](evidence/phyex-former-v2-20261216/reports/METHODS.md) · [英文结果与局限](evidence/phyex-former-v2-20261216/reports/RESULTS.md)
 
@@ -88,6 +108,7 @@ DAPOM 的[正常源表](evidence/physroute-dapom-20261214/tables/Table1_clean.cs
 | [首次外部验证](reports/table4-external.md) | 预先指定的 S4_B10 并集 F1 为 0.10935，相对复现的 B、B_G 分别高 0.05248、0.06856。两项 97.5% 配对区间下限均为正。 | 同一 RRUFF 档案的 303 个未见种、392 件、734 条观测。峰 F1 获支持，整谱 RMSE 未同时改善。 |
 | [原版 PhysRoute 回顾](evidence/physroute-dapom-20261214/tables/Table4_transfer.csv) | 同一共同队列并集 F1 为 0.11227，RMSE 0.14516，FP/谱 1.499。原版与旧规则同谱。 | 目标已揭盲。修复两件降序坐标后的 [305 种敏感性分析](evidence/physroute-dapom-20261214/tables/SI_transfer305.csv) 为 0.11473。DAPOM、PSG、PhyEx v2 均未进行新的外部评价。 |
 | [SpectroFlow 回顾](evidence/spectroflow-20261216/tables/external_scores.csv) | 303 个种的并集 F1 为 0.103859，低于 LogPhyMoE 的 0.114495。305 种敏感性结果为 0.106183，低于 R1 的 0.116607。 | 先冻结 394 件预测，再关联历史已揭盲目标。两个分母重叠，未新增独立验证。 |
+| [SpectroFlow-Repair 回顾](evidence/spectroflow-repair-20261216/tables/external_summary.md) | 两个嵌套队列为 0.115610 与 0.118295。全量选择 KEEP，所有预测均等于 Smooth。 |
 
 ## 从哪里开始
 
@@ -96,11 +117,24 @@ DAPOM 的[正常源表](evidence/physroute-dapom-20261214/tables/Table1_clean.cs
 | 数据从何而来，何谓“未见种” | [224 件／126 种的配对与分折](docs/data-and-evidence.md) · [评价协议与统计单位](docs/study-protocol.md) |
 | 研究如何从基线走到当前方法 | [背景与方法](docs/background-and-methods.md) · [分阶段结果](docs/progress.md) · [历史首页与原复算命令](HISTORY.md) |
 | 物理限制、神经网络和强规则分别起什么作用 | [原版三专家实验](reports/physroute-former.md) · [七动作检验](reports/physroute-dapom.md) · [跨供体峰集合生成](reports/physroute-psg.md) |
-| 最新 SpectroFlow 证据 | [复算入口](evidence/spectroflow-20261216/README.md) · [冻结索引](evidence/spectroflow-20261216/FROZEN.json) · [发布范围](evidence/spectroflow-20261216/PUBLICATION_SCOPE.json) |
+| 本轮 SpectroFlow-Repair | [数值摘要](evidence/spectroflow-repair-20261216/RESULTS.md) · [图表和复算](evidence/spectroflow-repair-20261216/README.md) · [发布范围](evidence/spectroflow-repair-20261216/PUBLICATION_SCOPE.json) |
+| 上一轮 SpectroFlow 证据 | [复算入口](evidence/spectroflow-20261216/README.md) · [冻结索引](evidence/spectroflow-20261216/FROZEN.json) · [发布范围](evidence/spectroflow-20261216/PUBLICATION_SCOPE.json) |
 | PhyEx v2 四折证据 | [PhyEx 复算入口](evidence/phyex-former-v2-20261216/README.md) · [发布范围](evidence/phyex-former-v2-20261216/PUBLICATION_SCOPE.json) · [真实谱例](evidence/phyex-former-v2-20261216/figures/fig3_spectra.png) |
 | 复核历次实验 | [PSG 复算入口](evidence/physroute-psg-20261214/README.md) · [PSG 发布范围](evidence/physroute-psg-20261214/PUBLICATION_SCOPE.json) · [七动作复算](evidence/physroute-dapom-20261214/README.md) · [原版权重与回顾复算](evidence/physroute-former-20261213/README.md) |
 
-### 复核本轮 SpectroFlow
+### 复核最新 SpectroFlow-Repair
+
+从仓库根目录运行下列命令。第一步只需 Python 标准库。后续使用数值依赖核对历史封存、内部逐峰评分和候选动作。另有五事件、补测队列及权重重放，见[分步复算与历史依赖](evidence/spectroflow-repair-20261216/README.md)。
+
+```bash
+python -I -B evidence/spectroflow-repair-20261216/review.py
+python -m pip install -r requirements-replay.txt
+python -B evidence/spectroflow-repair-20261216/src/replay.py
+python -B evidence/spectroflow-repair-20261216/src/rescore.py
+python -B evidence/spectroflow-repair-20261216/src/replay_menu.py
+```
+
+### 复核上一轮 SpectroFlow
 
 在仓库根目录使用 Python 3.12。第一条命令只依赖标准库，核对公开文件、五项裁决及补测主点估计。安装下列数值依赖后可重检内部峰、复核物种区间与补测模拟。冻结权重重放另需 CPU 版 PyTorch，详见[分步指南](evidence/spectroflow-20261216/README.md)。
 

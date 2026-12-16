@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "rows": 480,
+  "numeric_comparisons": 3840,
+  "max_abs_error": 2.8421709430404007e-13,
+  "inputs": [
+    "voi_priority.csv",
+    "voi_outcomes.csv",
+    "voi.csv"
+  ],
+  "replay": "python -B work/spectroflow_repair/src/voi_repair.py replay",
+  "scope": "Independent point estimates for both restoration modes and all budgets, including exact uniform and boundary-tied draws. No interval recomputation or peak rescoring.",
+  "joint": [
+    0.17449403834195323,
+    1.0109375,
+    604.0,
+    340.0
+  ],
+  "random": [
+    0.17889109050537,
+    1.0008641098484847,
+    584.5,
+    352.5
+  ],
+  "metrics": [
+    "macro_f1",
+    "macro_fp",
+    "total_fp",
+    "total_tp"
+  ]
+}

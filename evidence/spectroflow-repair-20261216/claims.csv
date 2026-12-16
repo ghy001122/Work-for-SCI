@@ -1,0 +1,16 @@
+section,claim,primary_sources,scope_and_limit
+Abstract / Table 1,Main prediction and neural contribution,tables/performance.csv|tables/transitions.csv|tables/paired.csv,Grouped development estimates with all fallback folds
+Methods 2,88 species and grouped query roles,configs/actual.json|locks/f0.json|locks/f1.json|locks/f2.json|locks/f3.json|locks/f4.json,Historical opposite-half calibration and proxy feature shift
+Methods 2,Independent rank and gate,src/repair_net.py|src/train_core.py|src/selection.py|tables/training.csv,Attention and MLP both fitted for all three seeds
+3.1 / Figure 1,Simple fallback and burden of empty predictions,tables/transitions.csv|tables/core_folds.csv|tables/budgets.csv|tables/paired.csv,Original comparison depends heavily on fold 3
+3.2 / Table 2 / Figure 2,Every gained and lost peak relative to Smooth,tables/five_events.csv|tables/event_probe.csv|tables/identities.csv|tables/action_breakdown.csv,Post hoc withdrawal of five actions with an assignment change
+3.3 / Figure 3A,Candidate availability and first-choice failures,tables/menu.csv|tables/funnel_folds.csv|tables/reasons.csv|tables/hard_menu.csv|tables/recovered.csv,Diagnostic JOINT ranks include fold 3 unless restricted to active folds
+3.4 / Figure 3B,Donor normalization and calibration,tables/g3_bank.csv|tables/g3_calibration.csv|tables/g3_ranking.csv|tables/g3_b_release.csv,Original lists held fixed for matched estimates and separate rebuilt-list diagnostic
+3.4 / Figure 3C / Table 3,Conditional flow gains and losses,tables/g3_fixed_summary.csv|tables/g3_paired.csv|tables/g3_fixed_cases.csv,Fixed proposals are outside the release budget
+3.5 / Figure 4,Stress response and interpolation,tables/stress.csv|tables/stress_paired.csv|tables/stress_matched.csv|tables/stress_matched_paired.csv|tables/stress_menu.csv,Seven primary conditions and four equally weighted categories
+3.5 / Figure 5 A-B,External transfer with no neural releases,tables/external_scores.csv|tables/external_paired.csv|tables/external_wavelength_summary.csv|tables/external_menu.csv|locks/f4.json,Retrospective overlapping cohorts with one prediction per specimen
+3.6 / Figure 5 C-D / Table 4,Reacquisition value and ranking increment,tables/voi.csv|tables/voi_paired.csv|tables/voi_priority.csv|tables/voi_outcomes.csv|tables/voi_delete.csv,Resorting with every draw and exact tie expectation
+Discussion and conclusions,Boundary of supported claims,tables/targets.csv|tables/core_check.json|reproduce/verified.json,Original criteria and no selection from evaluation
+Supplement S1 / Tables S1-S2,Training costs and seed dispersion,tables/training.csv|tables/selection.csv|tables/performance.csv|tables/g3_training.csv|tables/voi_note.md,Fit time excludes upstream generation and evaluation
+Supplement S2,Conditional coverage and widths,tables/g3_intervals.csv|tables/g3_notes.md,Conditional on a nearby unmatched reference and a feasible draw
+Table S3,Stress and transfer source counts,tables/stress.csv|tables/external_scores.csv,Raw counts and differently weighted macro F1

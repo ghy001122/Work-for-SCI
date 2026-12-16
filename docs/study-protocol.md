@@ -2,6 +2,16 @@
 
 2026-12-11 完成单档案未见矿物种外部验证。开发期沿用冻结 B/B_G、11/11 标定与双代表选择。Table 4 使用在历史 IR 审计之前登记的队列和主次比较，按下文所列修订执行。[Table 4 规则摘录](../evidence/physpec-table4-20261211/protocol.json) · [PhySpec-Bridge 开发规格](physpec-bridge/README.md) · [V2 历史规格](specbridge-v2/README.md)
 
+## 2026-12-16 SpectroFlow-Repair 的锁定与判据
+
+SF-Repair-01 沿用 [原始 29 条判据](../evidence/spectroflow-repair-20261216/input/context/targets_original.csv)与历史上游。每折 22 种整组留出，其余组按 44/22 做轮换内选，66 种重拟。外部全量用 88 种。每个训练范围的 Repair 和匹配 MLP 各训练三种子，先分别平均两个输出的原始 logits，再排序和放行。每种架构、每个评估范围比较 KEEP 与 ADD、JOINT 两种模式各六个内层数值门限，共 130 个候选。四折实际为 JOINT、JOINT、JOINT、KEEP，全量部署为 KEEP。固定 6% 探针和单种子只用于诊断。
+
+主比较按物种配对计算 Repair 减 Smooth，另报相对旧系统、D-guard、W 和 MLP 的差。正常宏 FP 上限 1.171，退化宏 FP 上限 0.970，退化总 FP 上限 560。峰计数先在种和工况内池化，再算 F1，工况与物种等权。四折保留回退，10,000 次物种成组配对重抽区间仅作描述。上游 11/11 对侧标定与代理差异继续披露。
+
+固定提案比较、压力诊断、外部回顾与补测模拟各自保留分母和成本。394 件外部预测均先封存，再关联已披露的目标。四退化所有视图均漏掉的 537 个参考身份仅用于事后评价。原研究没有按现有结果更换锁定方案。
+
+[配置](../evidence/spectroflow-repair-20261216/configs/actual.json) · [内选](../evidence/spectroflow-repair-20261216/tables/selection.csv) · [预测封存](../evidence/spectroflow-repair-20261216/SEALED.json) · [逐项裁决](../evidence/spectroflow-repair-20261216/tables/targets.csv)
+
 ## 2026-12-16 SpectroFlow 成组开发、回顾与模拟
 
 沿用 88 种、160 件、四组各 22 种的 2026 划分。外折每组 40 件，另三组轮换 44 种拟合、22 种内选。每件洁净谱与四种退化视图始终成组。内层供体排除查询种，背景和路由按可用训练范围使用代理。原外折上游保留对侧 11 种标定。新增选择器与 MLP 各用 2026–2028 三个初始化，先平均概率再作决策。优先控制洁净宏 FP ≤1.171、退化宏 FP ≤0.970 和退化合计 FP ≤560。选择完成后固定读出。图边、位移、宽松候选和等误报插值只作机制检查。

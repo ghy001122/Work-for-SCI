@@ -1,0 +1,14 @@
+{
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "schema": "bank_rates_v1",
+  "fixed": 208,
+  "seed": 2026,
+  "scopes": "g3_scopes.json",
+  "flow_released_into_repair": false,
+  "generated_utc": "2026-12-16T14:39:43Z"
+}

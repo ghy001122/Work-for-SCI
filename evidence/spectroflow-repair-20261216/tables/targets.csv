@@ -1,0 +1,30 @@
+goal,metric,level,operator,target,history_value,history_status,history_source,value,comparison,denominator,source,delta_target,delta_history,status
+G1,clean_f1,primary,>=,0.232,0.2008074784565177,FAIL,tables/performance.csv,0.2256937113817709,Repair,88 species / 160 views,tables/performance.csv,-0.0063062886182291,0.024886232925253216,FAIL
+G1,clean_top1,primary,>=,0.515,0.4824561403508771,FAIL,tables/performance.csv,0.5087719298245613,Repair,38 species / 72 queries,tables/performance.csv,-0.006228070175438694,0.026315789473684237,FAIL
+G1,clean_macro_fp,primary,<=,1.171,1.196780303030303,FAIL,tables/performance.csv,1.1518939393939396,Repair,88 species / 160 views,tables/performance.csv,-0.01910606060606046,-0.04488636363636345,PASS
+G1,degraded_f1,primary,>=,0.178,0.1528201657665334,FAIL,tables/performance.csv,0.162500893929922,Repair,88 species / 640 views,tables/performance.csv,-0.015499106070077984,0.009680728163388608,FAIL
+G1,degraded_macro_fp,primary,<=,0.97,0.8363636363636363,PASS,tables/performance.csv,0.9505208333333331,Repair,88 species / 640 views,tables/performance.csv,-0.019479166666666825,0.11415719696969684,PASS
+G1,degraded_fp,primary,<=,560.0,481.0,PASS,tables/performance.csv,550.0,Repair,88 species / 640 views,tables/performance.csv,-10.0,69.0,PASS
+G1,mask25_f1,primary,>=,0.15,0.1175559100050344,FAIL,tables/performance.csv,0.1401878923585932,Repair,88 species / 160 views,tables/performance.csv,-0.009812107641406803,0.02263198235355879,FAIL
+G1,snr10_f1,primary,>=,0.138,0.1249167527394974,FAIL,tables/performance.csv,0.1170291672755013,Repair,88 species / 160 views,tables/performance.csv,-0.020970832724498706,-0.007887585463996094,FAIL
+G1,degraded_f1,stretch,>=,0.18,0.1528201657665334,FAIL,tables/performance.csv,0.162500893929922,Repair,88 species / 640 views,tables/performance.csv,-0.017499106070077985,0.009680728163388608,FAIL
+G2,four_category_vs_W,primary,>=,0.008,-0.0346197065374126,FAIL,tables/stress_paired.csv,-0.0037441983653342,Repair minus W,88 species / 1760 views,tables/stress_paired.csv,-0.011744198365334201,0.0308755081720784,FAIL
+G2,four_category_vs_W,stretch,>=,0.015,-0.0346197065374126,FAIL,tables/stress_paired.csv,-0.0037441983653342,Repair minus W,88 species / 1760 views,tables/stress_paired.csv,-0.0187441983653342,0.0308755081720784,FAIL
+G2,four_category_vs_Wplus,primary,>=,0.008,-0.0331186701380508,FAIL,tables/stress_paired.csv,-0.0022431619659725,Repair minus Wplus,88 species / 1760 views,tables/stress_paired.csv,-0.0102431619659725,0.030875508172078302,FAIL
+G2,four_category_vs_Wplus,stretch,>=,0.015,-0.0331186701380508,FAIL,tables/stress_paired.csv,-0.0022431619659725,Repair minus Wplus,88 species / 1760 views,tables/stress_paired.csv,-0.0172431619659725,0.030875508172078302,FAIL
+G3,fixed_gross_cfm,primary,>=,8.0,15.0,PASS,results/g3/fixed_summary.csv,9.0,cfm vs template (diagnostic),208 proposals / 640 views,tables/g3_fixed_summary.csv,1.0,-6.0,PASS
+G3,fixed_gross_cfm,stretch,>=,12.0,15.0,PASS,results/g3/fixed_summary.csv,9.0,cfm vs template (diagnostic),208 proposals / 640 views,tables/g3_fixed_summary.csv,-3.0,-6.0,FAIL
+G3,fixed_gross_ot,primary,>=,8.0,15.0,PASS,results/g3/fixed_summary.csv,9.0,ot vs template (diagnostic),208 proposals / 640 views,tables/g3_fixed_summary.csv,1.0,-6.0,PASS
+G3,fixed_gross_ot,stretch,>=,12.0,15.0,PASS,results/g3/fixed_summary.csv,9.0,ot vs template (diagnostic),208 proposals / 640 views,tables/g3_fixed_summary.csv,-3.0,-6.0,FAIL
+G3,released_distinct,primary,>=,15.0,7.0,FAIL,tables/recovered.csv,1.0,Repair vs three experts,537 identities,tables/recovered.csv,-14.0,-6.0,FAIL
+G3,released_distinct,stretch,>=,20.0,7.0,FAIL,tables/recovered.csv,1.0,Repair vs three experts,537 identities,tables/recovered.csv,-19.0,-6.0,FAIL
+G4,cohort_303,primary,>=,0.12,0.1038586477171817,FAIL,tables/external_scores.csv,0.1156103944523962,Repair vs absolute,303 species / 734 observations,tables/external_scores.csv,-0.0043896055476038,0.011751746735214494,FAIL
+G4,exceed_LogPhyMoE_303,primary,>,0.1144950116326654,0.1038586477171817,FAIL,tables/external_scores.csv,0.1156103944523962,Repair vs LogPhyMoE,303 species / 734 observations,tables/external_scores.csv,0.0011153828197307952,0.011751746735214494,PASS
+G4,cohort_305,primary,>=,0.122,0.1061830718851565,FAIL,tables/external_scores.csv,0.1182949164559871,Repair vs absolute,305 species / 736 observations,tables/external_scores.csv,-0.003705083544012902,0.012111844570830602,FAIL
+G4,exceed_R1_305,primary,>,0.1166072029537117,0.1061830718851565,FAIL,tables/external_scores.csv,0.1182949164559871,Repair vs R1,305 species / 736 observations,tables/external_scores.csv,0.0016877135022753953,0.012111844570830602,PASS
+G5,25pct_F1_vs_random,primary,>=,0.01,0.0135182845799092,PASS,tables/voi.csv,-0.0043970521634167,"Repair, refit joint minus random",40/160 in each of four conditions,tables/voi.csv,-0.0143970521634167,-0.0179153367433259,FAIL
+G5,25pct_delta_macro_fp,primary,<=,0.0,-0.0422348484848482,PASS,tables/voi.csv,0.0100733901515153,"Repair, refit joint minus random",40/160 in each of four conditions,tables/voi.csv,0.0100733901515153,0.052308238636363504,FAIL
+G5,25pct_delta_total_fp,primary,<=,0.0,-14.75,PASS,tables/voi.csv,19.5,"Repair, refit joint minus random",40/160 in each of four conditions,tables/voi.csv,19.5,34.25,FAIL
+G5,16_slots_F1_vs_random,stretch,>,0.0,-0.000284097081008,FAIL,tables/voi.csv,-0.0063156911432392,"Repair, refit joint minus random",16/160 in each of four conditions,tables/voi.csv,-0.0063156911432392,-0.0060315940622312,FAIL
+G5,40_slots_F1_vs_random,stretch,>,0.0,0.0135182845799092,PASS,tables/voi.csv,-0.0043970521634167,"Repair, refit joint minus random",40/160 in each of four conditions,tables/voi.csv,-0.0043970521634167,-0.0179153367433259,FAIL
+G5,80_slots_F1_vs_random,stretch,>,0.0,0.0089941421408251,PASS,tables/voi.csv,0.0069600919505592,"Repair, refit joint minus random",80/160 in each of four conditions,tables/voi.csv,0.0069600919505592,-0.0020340501902659,PASS

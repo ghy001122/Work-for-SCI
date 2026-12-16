@@ -1,0 +1,13 @@
+Predictor,Queue,Recovery,Priority,F1,Δ vs random,FP/view,TP/FP
+Original,fixed,complete,joint,0.17914,+0.01352,0.8842,331.0/526.0
+S,fixed,complete,joint,0.19166,+0.01132,0.9410,351.0/555.0
+Repair,fixed,complete,joint,0.18985,+0.01095,0.9611,351.0/572.0
+Repair,refit,complete,none,0.16250,-0.01639,0.9505,310.0/550.0
+Repair,refit,complete,random,0.17889,+0.00000,1.0009,352.5/584.5
+Repair,refit,complete,distance,0.17572,-0.00317,1.0700,345.3/626.0
+Repair,refit,complete,few peaks,0.18639,+0.00750,1.1082,374.4/662.4
+Repair,refit,complete,learned risk,0.18406,+0.00517,1.0953,365.0/659.0
+Repair,refit,complete,net,0.17171,-0.00718,0.9013,316.0/526.0
+Repair,refit,complete,joint,0.17449,-0.00440,1.0109,340.0/604.0
+Repair,fixed,window,joint,0.16784,+0.00070,0.9707,324.0/566.0
+Repair,refit,window,joint,0.16378,-0.00335,0.9717,315.0/568.0

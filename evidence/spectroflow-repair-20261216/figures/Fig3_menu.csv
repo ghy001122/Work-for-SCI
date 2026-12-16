@@ -1,0 +1,5 @@
+model,condition,fold,positive,positive_ADD,positive_ALT,top_success,published,success,gained,lost,retained,old_n,delta_fp,to_zero,from_zero,guard,old_A_add,old_B_changed,old_generated,views,retention
+Repair,degraded,0,131,130,20,10,12,0,0,0,44,44,3,0,0,5,0,24,13,160,1.0
+Repair,degraded,1,120,113,23,10,12,3,3,0,90,90,6,0,0,0,0,14,11,160,1.0
+Repair,degraded,2,129,129,21,3,14,0,0,2,91,93,11,0,2,0,0,9,0,160,0.978494623655914
+Repair,degraded,3,136,136,17,9,0,0,0,0,82,82,0,0,0,59,0,0,0,160,1.0

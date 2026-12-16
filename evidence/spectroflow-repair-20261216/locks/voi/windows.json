@@ -1,0 +1,168 @@
+{
+  "source": "work/spectroflow_final/src/upstream.py::window_data, make_ir",
+  "rule": "Leftmost maximally missing 182-point window, or largest absolute curvature if fully observed",
+  "input": "runs/LogPhyMoE-Sprint/cache/stress_s2026_f{q}.npz, native coordinates",
+  "scopes": [
+    {
+      "scope": "t23_q0",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13568
+    },
+    {
+      "scope": "t13_q0",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13568
+    },
+    {
+      "scope": "t12_q0",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13568
+    },
+    {
+      "scope": "t123_q0",
+      "stream": 3,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13568
+    },
+    {
+      "scope": "t23_q1",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13710
+    },
+    {
+      "scope": "t03_q1",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13710
+    },
+    {
+      "scope": "t02_q1",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13710
+    },
+    {
+      "scope": "t023_q1",
+      "stream": 3,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13710
+    },
+    {
+      "scope": "t13_q2",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13622
+    },
+    {
+      "scope": "t03_q2",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13622
+    },
+    {
+      "scope": "t01_q2",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13622
+    },
+    {
+      "scope": "t013_q2",
+      "stream": 3,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13622
+    },
+    {
+      "scope": "t12_q3",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13646
+    },
+    {
+      "scope": "t02_q3",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13646
+    },
+    {
+      "scope": "t01_q3",
+      "stream": 0,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13646
+    },
+    {
+      "scope": "t012_q3",
+      "stream": 3,
+      "views": 160,
+      "mask_equal": true,
+      "normalized_ir_equal": true,
+      "starts_equal": true,
+      "changed_ir_views": 160,
+      "valid_points_added": 13646
+    }
+  ],
+  "role": "Only the fully reprocessed IR inputs from these frozen projections are reused. New Repair decisions run on the window and clean projections separately."
+}

@@ -1,0 +1,43 @@
+{
+  "archive": {
+    "methods": [
+      "old",
+      "smooth",
+      "W",
+      "Wplus",
+      "R1",
+      "LogPhyMoE",
+      "B",
+      "B_G"
+    ],
+    "aligned_rows": 64,
+    "max_abs_error": {
+      "macro_f1": 4.85722573273506e-16,
+      "actual_fp": 4.884981308350689e-15,
+      "tp": 0.0,
+      "fp": 0.0
+    }
+  },
+  "guard_fired_specimens": 10,
+  "paired_532_780": 238,
+  "paired_532_785": 104,
+  "note": "Cohorts overlap. One spectrum per specimen is scored unchanged against all applicable disclosed wavelengths. No independent external retrieval gallery.",
+  "303": {
+    "macro_f1": 0.1156103944523962,
+    "challenge": 0.12,
+    "reference": "LogPhyMoE",
+    "reference_f1": 0.11449501163266544,
+    "delta": 0.0011153828197307718,
+    "exceeds_reference": true,
+    "passed": false
+  },
+  "305": {
+    "macro_f1": 0.11829491645598705,
+    "challenge": 0.122,
+    "reference": "R1",
+    "reference_f1": 0.11660720295371178,
+    "delta": 0.00168771350227527,
+    "exceeds_reference": true,
+    "passed": false
+  }
+}

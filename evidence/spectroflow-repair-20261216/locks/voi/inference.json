@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-16T14:43:51.719285+00:00",
+  "seconds": 10.468550899997354,
+  "scope": "640 pre-intervention views only. No restored predictions, reference intensities or target masks.",
+  "folds": [
+    "t123_q0",
+    "t023_q1",
+    "t013_q2",
+    "t012_q3"
+  ],
+  "ranks": "fixed policy formula in queue.json"
+}

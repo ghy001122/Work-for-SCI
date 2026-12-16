@@ -1,0 +1,105 @@
+{
+  "study": "SpectroFlow-Repair",
+  "id": "SF-Repair-01",
+  "frozen_date": "2026-12-16",
+  "baseline_public_commit": "bc5a4c949e2b21f015e556a6738bce20442e8a37",
+  "purpose": "Frozen evidence for research review. No model fitting or scientific selection during publication.",
+  "decision": "Retain Smooth and strong deterministic controls. No upgrade of the neural editor.",
+  "design": {
+    "internal": "Previously used grouped development cohort",
+    "species": 88,
+    "specimens": 160,
+    "outer_species": 22,
+    "inner_fit_species": 44,
+    "inner_select_species": 22,
+    "view_counts": {
+      "clean": 160,
+      "degraded": 640,
+      "primary_stress": 1760,
+      "supplementary_stress": 480,
+      "restored_window": 640
+    },
+    "proxy": "Historical 11 versus 11 calibration and training-side proxies. Shared upstream 2026 stream.",
+    "external": "Retrospective. Nested 303/392/734 and 305/394/736 species/specimens/observations. All 394 outputs equal Smooth."
+  },
+  "publication": {
+    "source": "Local frozen SF-Repair-01 run matched to the prior published baseline by role and frozen records.",
+    "inventory": "tables/manifest.csv covers the files in this release directory except itself. Sibling releases keep their own manifests.",
+    "seals": "37 original SHA-256 values in SEALED.json. See archive_index.json for lossless array storage.",
+    "sealed_bytes": 245687091,
+    "stored_prediction_bytes": 107481142,
+    "stored_as_original": 5,
+    "stored_as_row_deltas": 32,
+    "archive_rows_including_repeats": 8394,
+    "training_artifacts": {
+      "editor_and_MLP": 66,
+      "refinement": 10,
+      "priority_heads": 4
+    },
+    "tables": "4 main and 3 supplementary rounded extracts. Use full precision CSVs for calculation.",
+    "figures": "5 original PNG and PDF pairs and 9 figure source CSVs",
+    "notes": "RESULTS.md and reproduction notes adapted for the public layout. Study receipts retain historical relative paths.",
+    "dependencies": [
+      "../spectroflow-20261216/tables/targets.csv",
+      "../spectroflow-20261216/inputs/",
+      "../spectroflow-20261216/sealed/",
+      "../rpa-former-20261212/cache/inputs2026.npz",
+      "../rpa-former-20261212/cache/history_clean_p0.npz"
+    ]
+  },
+  "checks": {
+    "environment": {
+      "python": "3.12.4",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "scipy": "1.13.1",
+      "torch": "2.5.1",
+      "device": "CPU"
+    },
+    "criteria": {
+      "primary_pass": 7,
+      "primary_total": 20,
+      "stretch_pass": 1,
+      "stretch_total": 9
+    },
+    "inner_choices": 130,
+    "archive_hashes_reconstructed": 37,
+    "weight_inference": {
+      "panels": 13,
+      "rows": 4074,
+      "readouts_each": 10,
+      "checkpoints": 30,
+      "legal_actions": 226586,
+      "max_abs_logit_difference": 0.0
+    },
+    "redetection": {
+      "core_method_views": 20960,
+      "stress_method_views": 62720,
+      "core_menu_actions": 45399,
+      "individual_probe_records": 14
+    },
+    "recalculation": {
+      "core_values": 2041,
+      "paired_fields": 144,
+      "external_method_observations": 22816,
+      "g3_arms": 18,
+      "g3_method_views": 11520,
+      "g3_candidate_records": 25370,
+      "voi_rows": 480,
+      "voi_tables": 6
+    }
+  },
+  "excluded": [
+    "Original instrument archives and external target waveforms",
+    "Manuscript and review correspondence",
+    "Host configuration, credentials and operational logs",
+    "End-to-end refitting of historical baselines and private training inputs"
+  ],
+  "limits": [
+    "Development estimates depend on historical data reuse and proxy features.",
+    "External arithmetic is checked from recorded matches. No fresh blind trial or external redetection.",
+    "Conditional flow diagnostic ledgers are checked without regenerating individual trajectories.",
+    "No neural edits were made in the final external deployment.",
+    "Reacquisition is simulated using existing IR observations."
+  ]
+}

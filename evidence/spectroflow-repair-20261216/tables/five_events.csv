@@ -1,0 +1,6 @@
+specimen,species,condition,fold,row,nu,all_miss,event,before,after,action,arm,prob,cut,original,center,shift,height,width,detected,donors,delta_fp
+pair-R050450,Kyanite,snr10,1,197,326,False,gained,0,320,ADD,full,0.207608998410784,0.2038714804423531,316.0,319.507664734241,3.507664734241013,0.12,10.293133735656738,320.0,pair-R050258|pair-R040085|pair-R050119|pair-R050220,0
+pair-R060001,Columbite-(Fe),snr10,2,194,876,False,lost,870,0,ALT,G7,0.2134634267517953,0.2087293709552161,,,0.0,0.0,,,,1
+pair-R060016,Baddeleyite,snr10,2,196,330,False,lost,322,0,ALT,G7,0.2186712572680552,0.2087293709552161,,,0.0,0.0,,,,1
+pair-R050046,Fluorite,snr20,1,141,928,False,gained,0,932,ALT,R1,0.2051341254240483,0.2038714804423531,,,0.0,0.0,,,,0
+pair-R050059,Dravite,snr20,1,143,244,True,gained,0,250,ADD,half,0.2118945690191264,0.2038714804423531,249.0,250.0,1.0,0.18,7.80978536605835,250.0,pair-R050119|pair-R040050,0

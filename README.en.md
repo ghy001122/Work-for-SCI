@@ -1,8 +1,27 @@
 # Predicting relative Raman spectra from infrared measurements of unseen mineral species
 
-[中文首页](README.md) · [SpectroFlow methods](evidence/spectroflow-20261216/METHODS.md) · [Illustrated report](reports/spectroflow.md) · [Tables, figures and CPU checks](evidence/spectroflow-20261216/README.md) · [Study history](docs/progress.md)
+[中文首页](README.md) · [Latest methods](evidence/spectroflow-repair-20261216/METHODS.md) · [Illustrated report in Chinese](reports/spectroflow-repair.md) · [Tables, figures and CPU replay](evidence/spectroflow-repair-20261216/README.md) · [Study history](docs/progress.md)
 
-## 16 December 2026 · SpectroFlow
+## 16 December 2026 · SpectroFlow-Repair
+
+**Does a neural editor recover real Raman peaks from incomplete IR?** On 640 degraded views of 160 specimens from 88 mineral species, Repair reduced the previous system’s empty predictions from 148 to 106. Compared with its own Smooth starting spectrum, it gained three matches, lost two and added 20 false positives. The evidence favors retaining Smooth and strong rules as essential comparators. It does not establish neural superiority.
+
+| Four-degradation comparison | Macro peak F1 | TP / FP | Repair minus comparator, descriptive 95% species interval |
+|---|---:|---:|---:|
+| Previous SpectroFlow | 0.152820 | 292 / 481 | +0.009681 [−0.000099, +0.019997] |
+| Smooth | 0.164440 | 309 / 530 | −0.001939 [−0.004208, −0.000025] |
+| Matched MLP | 0.164438 | 311 / 545 | −0.001937 [−0.004393, +0.000120] |
+| **Repair** | **0.162501** | **310 / 550** | Reference for differences |
+
+Each candidate attends to IR patches and competing edits. A separate gate may accept the first choice. The release includes all 45,399 core alternatives and their rendered peak assignments. Of 537 distinct peaks missed by all three experts in every degraded condition, 403 were reachable, five ranked first in diagnostic scoring and one reached the locked output. [Five case replays](evidence/spectroflow-repair-20261216/tables/event_probe.md) show how displacements help one specimen and why two previously detected peaks fell outside the protection rule.
+
+![Local spectra for the three gains and two losses](evidence/spectroflow-repair-20261216/figures/Fig2.png)
+
+The internal comparisons are grouped development estimates. All 394 external predictions kept Smooth in an already disclosed cohort. The refitted prioritization rule also fell short of random selection by 0.004397 F1 at 25% simulated full IR restoration. Only 7/20 primary and 1/9 stretch criteria passed. [All outcomes](evidence/spectroflow-repair-20261216/tables/targets.csv) · [Evidence map](evidence/spectroflow-repair-20261216/claims.csv) · [Scope](evidence/spectroflow-repair-20261216/PUBLICATION_SCOPE.json)
+
+Start with `python -I -B evidence/spectroflow-repair-20261216/review.py` at the repository root. The [replay guide](evidence/spectroflow-repair-20261216/README.md) links four main tables, three supplementary tables, five figures, raw counts, locks and CPU checks.
+
+## Previous study · SpectroFlow
 
 **Across 640 degraded views, the frozen system produced 69 fewer false peaks and one more true match than the original PhysRoute router.** We predict a relative Raman spectrum from a measured IR spectrum of the same specimen. The model sees its validity mask and a training library. Neither mineral identity nor the query Raman spectrum or its support is used to select an action. The objective is to recover useful peaks for mineral species absent from the donor library.
 
@@ -22,7 +41,7 @@ The 160 specimens represent 88 species and 800 repeated views in a grouped devel
 
 Run `python -I -B evidence/spectroflow-20261216/review.py` from the repository root to check 29 targets using the standard library. The [review guide](evidence/spectroflow-20261216/README.md) includes optional CPU weight replay, peak re-detection, paired intervals and restoration ranking.
 
-## Previous study · PhyEx-Former v2
+## Earlier study · PhyEx-Former v2
 
 PhyEx-Former v2 combined fixed response repair with a learned selector of donor-derived spectral lines. Neither the peak recovery nor the false-positive criterion for replacing the original method was met. [Methods](evidence/phyex-former-v2-20261216/reports/METHODS.md) · [Findings](evidence/phyex-former-v2-20261216/reports/RESULTS.md)
 
@@ -77,6 +96,7 @@ The primary setting is `fp130`. Degradation averages weight low-end masking of 1
 | PhyEx-Former v2 (F) | 0.21397 | 0.15482 | 0.12866 | 0.12045 | 300 | 543 |
 | SpectroFlow smooth control | 0.22569 | 0.16444 | 0.12850 | 0.12926 | 309 | 530 |
 | SpectroFlow | 0.20081 | 0.15282 | 0.12883 | 0.11982 | 292 | 481 |
+| **SpectroFlow-Repair** | **0.22569** | **0.16250** | **0.12849** | **0.12901** | **310** | **550** |
 
 PhyEx v2 [Table 1 · performance](evidence/phyex-former-v2-20261216/tables/table1_performance.csv) · [Table 2 · contrasts](evidence/phyex-former-v2-20261216/tables/table2_paired.csv) · [Table 3 · edits](evidence/phyex-former-v2-20261216/tables/table3_edits.csv) · [Table 4 · simulated review](evidence/phyex-former-v2-20261216/tables/table4_review.csv)
 
@@ -93,6 +113,8 @@ DAPOM [Table 1 · clean](evidence/physroute-dapom-20261214/tables/Table1_clean.c
 The original [pre-specified evaluation](reports/table4-external.md) concerned S4_B10 against two local baseline reproductions. It supported a peak F1 gain at a union F1 of 0.10935. Joint improvement in whole-spectrum RMSE was unsupported. The archive was subsequently reused. Original PhysRoute achieved a **retrospective** F1 of 0.11227 on 303 species, 392 specimens and 734 observations at 532, 780 or 785 nm. The original rule produced identical spectra. A [sensitivity analysis](evidence/physroute-dapom-20261214/tables/SI_transfer305.csv) after two coordinate-order repairs included 305 species and gave 0.11473. DAPOM, PSG and PhyEx v2 were not evaluated on these external specimens.
 
 SpectroFlow subsequently used the same archive retrospectively. See the [303/305 comparison](evidence/spectroflow-20261216/tables/paper_4.csv).
+
+[Repair transfer](evidence/spectroflow-repair-20261216/tables/paper_S3.csv) yielded 0.115610 on 303 species and 0.118295 on the nested 305-species panel. Every output equalled Smooth, including the two restored inputs.
 
 ## Reproducing the results
 

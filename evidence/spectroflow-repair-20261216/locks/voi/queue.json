@@ -1,0 +1,55 @@
+{
+  "locked_utc": "2026-12-16T14:32:46.390399+00:00",
+  "protocol": "SF-Repair-01",
+  "fixed_queue_source": "work/spectroflow_final/voi/priority{0..3}.npz",
+  "fixed_predictors": [
+    "old",
+    "S",
+    "Repair"
+  ],
+  "new_predictor": "Repair",
+  "fixed_queue": "joint",
+  "fixed_arms": [
+    "complete",
+    "window"
+  ],
+  "additional_window_fixed_queue": "secondary",
+  "primary": "Repair x refit joint minus Repair random, complete, 40 per 160",
+  "rankings": [
+    "none",
+    "random",
+    "distance",
+    "few_peaks",
+    "learned_risk",
+    "net",
+    "joint"
+  ],
+  "slots": [
+    16,
+    40,
+    80
+  ],
+  "condition": [
+    "mask10",
+    "mask25",
+    "snr20",
+    "snr10"
+  ],
+  "queue_n": 160,
+  "unit": "specimen per condition",
+  "price": 0.01,
+  "risk_bonus": 0.02,
+  "risk_center": 0.5,
+  "nominal_positions_per_action": [
+    1814,
+    182
+  ],
+  "group_aggregation": "pool TP, FP and reference by species and condition, average species, then four conditions. Count totals use all four conditions.",
+  "rng": 2026,
+  "paired_draws": 10000,
+  "bootstrap": "within fold species, tied subsets averaged exactly. Reallocate half-up rounding and rerank every replicate.",
+  "head": "frozen VOI definition, 40 predictive features, five descriptors, width 32",
+  "learning": "one inherited seed 2026 per outer fold. AdamW 0.002, wd 0.01, 120 updates, grad norm 1. Three upstream Repair seeds are ensembled.",
+  "sensitivity": "drop each fold and drop largest positive species contribution separately, reallocate budget and rerank",
+  "limitation": "Historical queue requires the old SpectroFlow model and VOI head in addition to the predictor under study. No wet-lab intervention."
+}
