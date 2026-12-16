@@ -1,0 +1,17 @@
+condition,interpretation,views
+mask10,auxiliary_screening_only,42
+mask10,consider_direct_Raman,66
+mask10,review_unallocated,12
+mask10,simulated_IR_restoration,40
+mask25,auxiliary_screening_only,19
+mask25,consider_direct_Raman,75
+mask25,review_unallocated,26
+mask25,simulated_IR_restoration,40
+snr10,auxiliary_screening_only,49
+snr10,consider_direct_Raman,50
+snr10,review_unallocated,21
+snr10,simulated_IR_restoration,40
+snr20,auxiliary_screening_only,66
+snr20,consider_direct_Raman,31
+snr20,review_unallocated,23
+snr20,simulated_IR_restoration,40

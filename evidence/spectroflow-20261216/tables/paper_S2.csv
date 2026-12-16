@@ -1,0 +1,6 @@
+Fold,Config.,Epochs,Parent margin,Edit margin,Profile,Pool,Cutoff,Inner A,Inner final
+0,A,"40, 20, 35",0.1,-4,full,balanced,0.15,0.12104,0.12427
+1,A,"36, 27, 40",-10000,-3,full,utility,0.20,0.12606,0.12804
+2,D,"15, 11, 10",0.5,-3,template,utility,0.30,0.09692,0.09734
+3,E,"30, 39, 32",0.5,-3,template,balanced,0.25,0.08452,0.08561
+Deployment,D,"38, 40, 33",0.5,-4,half,balanced,0.25,0.15232,0.15521

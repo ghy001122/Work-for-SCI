@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-16T11:45:26.932898+00:00",
+  "kind": "Previously disclosed targets, one retrospective association, no refit or tuning",
+  "seal": "8f1c830cfc9d69828391846e9f81de0ffdbfbd1e4783f5a367a35cc706214820",
+  "methods": [
+    "StageA",
+    "Q1",
+    "Q2",
+    "R",
+    "P",
+    "R2",
+    "G7",
+    "D",
+    "R1",
+    "W",
+    "Wplus",
+    "Loose",
+    "smooth",
+    "MLP",
+    "SpectroFlow",
+    "B",
+    "S4_B10",
+    "LogPhyMoE",
+    "B_G"
+  ],
+  "n_ids": 394,
+  "point": "fp130/near"
+}

@@ -1,0 +1,127 @@
+{
+  "protocol": "SF-final-20261216",
+  "state": "frozen",
+  "evidence": "Grouped development study plus retrospective external comparison",
+  "decision": "retain the inner-selected releases; do not promote over W or claim a generalization advantage",
+  "goals": {
+    "G1": "FAIL",
+    "G1_stretch": "FAIL",
+    "G2": "FAIL",
+    "G2_stretch": "FAIL",
+    "G3": "PARTIAL",
+    "G3_stretch": "FAIL",
+    "G4": "FAIL",
+    "G4_stretch": "NA",
+    "G5": "PASS",
+    "G5_stretch": "FAIL"
+  },
+  "training": {
+    "first_stage_and_mlp": 462,
+    "epochs": 13884,
+    "total_fit_seconds": 635.0525419265032,
+    "smallest_update": 0.0674209669232368,
+    "largest_peak_bytes": 701926400,
+    "shared_stage_b": 15
+  },
+  "releases": [
+    {
+      "fold": 0,
+      "role": "f0",
+      "views": 200,
+      "inputs": "inputs/t123_q0",
+      "release": "sealed/f0.npz",
+      "stageA": "locks/f0.json",
+      "weights": "models/refit0/A_2026.pt|models/refit0/A_2027.pt|models/refit0/A_2028.pt",
+      "stageB": "models/b0/lock.json",
+      "generator": "models/bshared/t123_m0.pt"
+    },
+    {
+      "fold": 0,
+      "role": "stress0",
+      "views": 560,
+      "inputs": "inputs/t123_q0_stress",
+      "release": "sealed/stress0.npz",
+      "stageA": "locks/f0.json",
+      "weights": "models/refit0/A_2026.pt|models/refit0/A_2027.pt|models/refit0/A_2028.pt",
+      "stageB": "models/b0/lock.json",
+      "generator": "models/bshared/t123_m0.pt"
+    },
+    {
+      "fold": 1,
+      "role": "f1",
+      "views": 200,
+      "inputs": "inputs/t023_q1",
+      "release": "sealed/f1.npz",
+      "stageA": "locks/f1.json",
+      "weights": "models/refit1/A_2026.pt|models/refit1/A_2027.pt|models/refit1/A_2028.pt",
+      "stageB": "models/b1/lock.json",
+      "generator": "models/bshared/t023_m0.pt"
+    },
+    {
+      "fold": 1,
+      "role": "stress1",
+      "views": 560,
+      "inputs": "inputs/t023_q1_stress",
+      "release": "sealed/stress1.npz",
+      "stageA": "locks/f1.json",
+      "weights": "models/refit1/A_2026.pt|models/refit1/A_2027.pt|models/refit1/A_2028.pt",
+      "stageB": "models/b1/lock.json",
+      "generator": "models/bshared/t023_m0.pt"
+    },
+    {
+      "fold": 2,
+      "role": "f2",
+      "views": 200,
+      "inputs": "inputs/t013_q2",
+      "release": "sealed/f2.npz",
+      "stageA": "locks/f2.json",
+      "weights": "models/refit2/D_2026.pt|models/refit2/D_2027.pt|models/refit2/D_2028.pt",
+      "stageB": "models/b2/lock.json",
+      "generator": "models/bshared/t013_m0.pt"
+    },
+    {
+      "fold": 2,
+      "role": "stress2",
+      "views": 560,
+      "inputs": "inputs/t013_q2_stress",
+      "release": "sealed/stress2.npz",
+      "stageA": "locks/f2.json",
+      "weights": "models/refit2/D_2026.pt|models/refit2/D_2027.pt|models/refit2/D_2028.pt",
+      "stageB": "models/b2/lock.json",
+      "generator": "models/bshared/t013_m0.pt"
+    },
+    {
+      "fold": 3,
+      "role": "f3",
+      "views": 200,
+      "inputs": "inputs/t012_q3",
+      "release": "sealed/f3.npz",
+      "stageA": "locks/f3.json",
+      "weights": "models/refit3/E_2026.pt|models/refit3/E_2027.pt|models/refit3/E_2028.pt",
+      "stageB": "models/b3/lock.json",
+      "generator": "models/bshared/t012_m0.pt"
+    },
+    {
+      "fold": 3,
+      "role": "stress3",
+      "views": 560,
+      "inputs": "inputs/t012_q3_stress",
+      "release": "sealed/stress3.npz",
+      "stageA": "locks/f3.json",
+      "weights": "models/refit3/E_2026.pt|models/refit3/E_2027.pt|models/refit3/E_2028.pt",
+      "stageB": "models/b3/lock.json",
+      "generator": "models/bshared/t012_m0.pt"
+    },
+    {
+      "fold": 4,
+      "role": "external",
+      "views": 394,
+      "inputs": "inputs/t0123_q4",
+      "release": "sealed/external.npz",
+      "stageA": "locks/f4.json",
+      "weights": "models/refit4/D_2026.pt|models/refit4/D_2027.pt|models/refit4/D_2028.pt",
+      "stageB": "models/b4/lock.json",
+      "generator": "models/bshared/t0123_m0.pt"
+    }
+  ]
+}

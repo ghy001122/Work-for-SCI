@@ -1,0 +1,10 @@
+fold,role,views,inputs,release,stageA,weights,stageB,generator
+0,f0,200,inputs/t123_q0,sealed/f0.npz,locks/f0.json,models/refit0/A_2026.pt|models/refit0/A_2027.pt|models/refit0/A_2028.pt,models/b0/lock.json,models/bshared/t123_m0.pt
+0,stress0,560,inputs/t123_q0_stress,sealed/stress0.npz,locks/f0.json,models/refit0/A_2026.pt|models/refit0/A_2027.pt|models/refit0/A_2028.pt,models/b0/lock.json,models/bshared/t123_m0.pt
+1,f1,200,inputs/t023_q1,sealed/f1.npz,locks/f1.json,models/refit1/A_2026.pt|models/refit1/A_2027.pt|models/refit1/A_2028.pt,models/b1/lock.json,models/bshared/t023_m0.pt
+1,stress1,560,inputs/t023_q1_stress,sealed/stress1.npz,locks/f1.json,models/refit1/A_2026.pt|models/refit1/A_2027.pt|models/refit1/A_2028.pt,models/b1/lock.json,models/bshared/t023_m0.pt
+2,f2,200,inputs/t013_q2,sealed/f2.npz,locks/f2.json,models/refit2/D_2026.pt|models/refit2/D_2027.pt|models/refit2/D_2028.pt,models/b2/lock.json,models/bshared/t013_m0.pt
+2,stress2,560,inputs/t013_q2_stress,sealed/stress2.npz,locks/f2.json,models/refit2/D_2026.pt|models/refit2/D_2027.pt|models/refit2/D_2028.pt,models/b2/lock.json,models/bshared/t013_m0.pt
+3,f3,200,inputs/t012_q3,sealed/f3.npz,locks/f3.json,models/refit3/E_2026.pt|models/refit3/E_2027.pt|models/refit3/E_2028.pt,models/b3/lock.json,models/bshared/t012_m0.pt
+3,stress3,560,inputs/t012_q3_stress,sealed/stress3.npz,locks/f3.json,models/refit3/E_2026.pt|models/refit3/E_2027.pt|models/refit3/E_2028.pt,models/b3/lock.json,models/bshared/t012_m0.pt
+4,external,394,inputs/t0123_q4,sealed/external.npz,locks/f4.json,models/refit4/D_2026.pt|models/refit4/D_2027.pt|models/refit4/D_2028.pt,models/b4/lock.json,models/bshared/t0123_m0.pt

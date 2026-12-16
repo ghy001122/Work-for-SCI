@@ -1,0 +1,63 @@
+{
+  "protocol": "SF-final-20261216",
+  "source": "SF-final-20261216 | frozen execution settings. Private instructions omitted. Numerical goals in tables/targets.csv.",
+  "split": "inputs2026.fold 4×22. f held out; q rotates remaining 3 groups; remaining 44 train crossed by 22; deployment all 4 OOF t{three}_q{q}_oof",
+  "training": "input/stage_a.csv + same budget MLP=C. All 288 + 36 MLP. 3 seeds averaged. Full-cohort AdamW wd=.01 clip=1 max40 patience6. min validation joint loss. median epoch per seed.",
+  "release": {
+    "base": "Q1 slot 0, parent-log probability relative to Q1, family log-probability relative to KEEP. Average probabilities across 3 seeds then threshold. No condition inputs.",
+    "parent_margin": [
+      -10000,
+      0,
+      0.1,
+      0.5,
+      1,
+      2,
+      10000
+    ],
+    "family_margin": [
+      -10000,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      10000
+    ],
+    "limits": [
+      1.171,
+      0.97,
+      0.875
+    ],
+    "choose": "relative excess sum then degraded F1, worst gain vs W in mask25 and snr10, clean F1, time; full precision",
+    "flow": "independent and within-event OT, seed 2026, 24 epochs. Crossfit within inner. Include KEEP. Fixed candidate projection controls on Loose. Release changes only if feasible ranking improves on OOF."
+  },
+  "voi": {
+    "window": 182,
+    "price": 0.01,
+    "alternatives": [
+      0,
+      0.025
+    ],
+    "budgets": [
+      16,
+      40,
+      80
+    ]
+  },
+  "inference": "predict-side x,m, fit-only panel and per-action descriptors; no condition, specimen, query species, target or target mask. Forward derived from label-free upstream. Historical coupled 11/11 on R/G7 reported.",
+  "uncertainty": "fold-stratified species bootstrap seed 2026 10000, descriptive. G2 4 category equal weight; 7 unit alternative; 3 noise replicates. G4 303 primary, 305 sensitivity.",
+  "comparisons": [
+    "R",
+    "P",
+    "G7",
+    "W",
+    "Wplus",
+    "smooth",
+    "Loose",
+    "MLP",
+    "StageA",
+    "SpectroFlow"
+  ],
+  "external": "retrospective only. no external selection."
+}

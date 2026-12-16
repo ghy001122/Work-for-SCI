@@ -1,10 +1,32 @@
-# PhysRoute-Former · Predicting relative Raman spectra from infrared measurements
+# Predicting relative Raman spectra from infrared measurements of unseen mineral species
 
-[中文首页](README.md) · [Methods](evidence/phyex-former-v2-20261216/reports/METHODS.md) · [Results and limitations](evidence/phyex-former-v2-20261216/reports/RESULTS.md) · [Figures and data](reports/phyex-former-v2.md) · [CPU verification](evidence/phyex-former-v2-20261216/README.md) · [Study history](docs/progress.md)
+[中文首页](README.md) · [SpectroFlow methods](evidence/spectroflow-20261216/METHODS.md) · [Illustrated report](reports/spectroflow.md) · [Tables, figures and CPU checks](evidence/spectroflow-20261216/README.md) · [Study history](docs/progress.md)
 
-**16 December 2026 · We retain the original three-expert PhysRoute-Former.** We predict relative Raman spectra from measured infrared spectra of the same specimen, holding out entire mineral species. The latest experiment, PhyEx-Former v2, combined fixed response repair with a learned selector of donor-derived spectral lines. Neither the peak recovery nor the false-positive criterion for replacing the original method was met.
+## 16 December 2026 · SpectroFlow
 
-## Which stage changed the released spectra?
+**Across 640 degraded views, the frozen system produced 69 fewer false peaks and one more true match than the original PhysRoute router.** We predict a relative Raman spectrum from a measured IR spectrum of the same specimen. The model sees its validity mask and a training library. Neither mineral identity nor the query Raman spectrum or its support is used to select an action. The objective is to recover useful peaks for mineral species absent from the donor library.
+
+The model selects a whole spectrum and can add a protected pseudo-Voigt line. Training differentiates through the distribution of matched peak counts after detection. The second stage estimates which proposals could benefit from refinement. The four selected profiles were two physical projections and two templates. The neural deformation arms were evaluated on fixed proposals and were never selected for the released systems. [Fold decisions](evidence/spectroflow-20261216/tables/paper_S2.csv) · [Implementation](evidence/spectroflow-20261216/METHODS.md)
+
+| Question | Finding | Evidence |
+|---|---|---|
+| What changed? | Of 291 original matches, 254 survived, 37 were lost and 38 were gained. Species-macro F1 rose from 0.151748 to 0.152820. The paired 95% interval for the difference was −0.009878 to +0.011990. The fraction of views with no detections rose from 16.09% to 22.49% after macro averaging. | [Performance](evidence/spectroflow-20261216/tables/performance.csv) · [Paired differences](evidence/spectroflow-20261216/tables/paired.csv) |
+| Why did it fail to beat the rules? | Smooth met all three false-positive constraints and scored 0.164440. The four-category stress F1 was 0.141441, 0.034620 below W. In fold 3, low-amplitude D-equivalent choices accounted for 40 of the 41 net matches lost against W in ordinary degradations. | [Failure analysis](evidence/spectroflow-20261216/tables/fold3_notes.md) · [Stress](evidence/spectroflow-20261216/tables/paper_2.csv) |
+| Did flow refinement recover peaks? | Each flow gained 15 and lost 7 matches against the same template on 208 permissive proposals. This diagnostic exceeded the false-positive budget. The locked system recovered 7 of the 537 distinct specimen–peak identities missed by all three experts under all four degradations. | [Fixed candidates](evidence/spectroflow-20261216/results/g3/fixed_summary.csv) · [Seven recoveries](evidence/spectroflow-20261216/tables/recovered.csv) |
+| Did the model transfer? | The 303-species retrospective F1 was 0.103859. The overlapping 305-species sensitivity estimate was 0.106183. Both were below the selected historical controls. | [External comparisons](evidence/spectroflow-20261216/tables/external_paired.csv) |
+| Could a second IR measurement help? | Simulating 40 complete restorations among 160 specimens per degradation gained 0.013518 over random allocation, with 14.75 fewer expected false peaks. The interval crossed zero (−0.002636 to +0.019974). A 182-bin window gained only 0.000150. | [Restoration policies](evidence/spectroflow-20261216/tables/paper_5.csv) · [All budgets](evidence/spectroflow-20261216/tables/voi.csv) |
+
+The 160 specimens represent 88 species and 800 repeated views in a grouped development study. Historical upstream models retained opposite-half calibration. The external archive had already been disclosed. Uncertainty intervals describe within-study variation. The evidence supports a study of the trade-off between missed and false peaks. It does not establish general superiority, a new blind validation or a benefit from physical remeasurement in the laboratory.
+
+![SpectroFlow and rule-based alternatives under false-positive limits](evidence/spectroflow-20261216/figures/fig2_performance.png)
+
+Run `python -I -B evidence/spectroflow-20261216/review.py` from the repository root to check 29 targets using the standard library. The [review guide](evidence/spectroflow-20261216/README.md) includes optional CPU weight replay, peak re-detection, paired intervals and restoration ranking.
+
+## Previous study · PhyEx-Former v2
+
+PhyEx-Former v2 combined fixed response repair with a learned selector of donor-derived spectral lines. Neither the peak recovery nor the false-positive criterion for replacing the original method was met. [Methods](evidence/phyex-former-v2-20261216/reports/METHODS.md) · [Findings](evidence/phyex-former-v2-20261216/reports/RESULTS.md)
+
+### Which stage changed the PhyEx v2 spectra?
 
 At `fp130 / near`, the final policy raised mean degraded peak F1 from 0.151748 to 0.154822. The difference was **+0.003074** (descriptive within-fold species bootstrap 95% interval −0.000963 to +0.009491). The policy retained 290 of 291 original matches, gained ten and lost one, with seven fewer false positives. Four species improved, 81 tied and three declined. Omitting Baryte reduced the difference to +0.000235. [Species changes](evidence/phyex-former-v2-20261216/tables/primary_species_changes.csv) · [Peak changes](evidence/phyex-former-v2-20261216/tables/primary_peak_changes.csv)
 
@@ -53,6 +75,8 @@ The primary setting is `fp130`. Degradation averages weight low-end masking of 1
 | Same-pool vote | 0.21217 | 0.15678 | 0.12858 | 0.12293 | 307 | 554 |
 | Same-pool prior | 0.21835 | 0.15732 | 0.12857 | 0.12336 | 307 | 552 |
 | PhyEx-Former v2 (F) | 0.21397 | 0.15482 | 0.12866 | 0.12045 | 300 | 543 |
+| SpectroFlow smooth control | 0.22569 | 0.16444 | 0.12850 | 0.12926 | 309 | 530 |
+| SpectroFlow | 0.20081 | 0.15282 | 0.12883 | 0.11982 | 292 | 481 |
 
 PhyEx v2 [Table 1 · performance](evidence/phyex-former-v2-20261216/tables/table1_performance.csv) · [Table 2 · contrasts](evidence/phyex-former-v2-20261216/tables/table2_paired.csv) · [Table 3 · edits](evidence/phyex-former-v2-20261216/tables/table3_edits.csv) · [Table 4 · simulated review](evidence/phyex-former-v2-20261216/tables/table4_review.csv)
 
@@ -68,7 +92,13 @@ DAPOM [Table 1 · clean](evidence/physroute-dapom-20261214/tables/Table1_clean.c
 
 The original [pre-specified evaluation](reports/table4-external.md) concerned S4_B10 against two local baseline reproductions. It supported a peak F1 gain at a union F1 of 0.10935. Joint improvement in whole-spectrum RMSE was unsupported. The archive was subsequently reused. Original PhysRoute achieved a **retrospective** F1 of 0.11227 on 303 species, 392 specimens and 734 observations at 532, 780 or 785 nm. The original rule produced identical spectra. A [sensitivity analysis](evidence/physroute-dapom-20261214/tables/SI_transfer305.csv) after two coordinate-order repairs included 305 species and gave 0.11473. DAPOM, PSG and PhyEx v2 were not evaluated on these external specimens.
 
-## Verify locally
+SpectroFlow subsequently used the same archive retrospectively. See the [303/305 comparison](evidence/spectroflow-20261216/tables/paper_4.csv).
+
+## Reproducing the results
+
+The [SpectroFlow replay guide](evidence/spectroflow-20261216/README.md) covers all six read-only entry points. Start with `python -I -B evidence/spectroflow-20261216/review.py`.
+
+### Verify the preceding PhyEx v2 study locally
 
 Use Python 3.12 with assertions enabled, from the repository root. The first command needs only the standard library. The other checks reproduce the 64 inner checkpoint decisions, 96 threshold or fallback records, fixed repairs and 23 CSV tables including all four main tables.
 

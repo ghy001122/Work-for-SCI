@@ -1,0 +1,22 @@
+{
+  "303": {
+    "macro_f1": 0.10385864771718173,
+    "goal": 0.12,
+    "challenge_gap": -0.016141352282818267,
+    "pass_challenge": false,
+    "reference": "LogPhyMoE",
+    "reference_f1": 0.11449501163266541,
+    "delta": -0.010636363915483685,
+    "exceeds_reference": false
+  },
+  "305": {
+    "macro_f1": 0.10618307188515651,
+    "goal": 0.122,
+    "challenge_gap": -0.01581692811484349,
+    "pass_challenge": false,
+    "reference": "R1",
+    "reference_f1": 0.11660720295371176,
+    "delta": -0.010424131068555248,
+    "exceeds_reference": false
+  }
+}

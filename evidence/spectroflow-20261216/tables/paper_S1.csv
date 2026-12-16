@@ -1,0 +1,9 @@
+ID,Learning rate,Energy,Temperature,List weight,Head weight,Head fraction,FP weight,Shift cap
+A,0.0005,static,0.7,0.05,0.02,0.10,10,0
+B,0.0010,dynamic,0.7,0.05,0.02,0.10,10,0
+C,0.0005,dynamic,0.7,0.05,0.02,0.10,10,0
+D,0.0005,dynamic,0.5,0.05,0.02,0.10,10,0
+E,0.0005,dynamic,0.7,0.05,0.04,0.05,20,0
+F,0.0005,dynamic,0.7,0.05,0.01,0.15,20,0
+G,0.0005,dynamic,0.7,0.05,0.02,0.10,10,2
+H,0.0005,dynamic,0.7,0.05,0.02,0.10,10,4

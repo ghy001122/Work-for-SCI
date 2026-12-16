@@ -1,0 +1,106 @@
+{
+  "measured_utc": "2026-12-16T11:51:51.621037+00:00",
+  "command": "python -B work/spectroflow_final/src/time_release.py --mode stress",
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4",
+    "python": "3.12.4",
+    "device": "cpu",
+    "B_batch": 4,
+    "B_threads": 2,
+    "torch_final_threads": 1,
+    "MKL_THREADING_LAYER": "SEQUENTIAL"
+  },
+  "inputs": {
+    "fold": 0,
+    "n": 8,
+    "mode": "stress",
+    "masked_interval_cm": [
+      374.0,
+      555.3
+    ],
+    "restored_grid_points": null,
+    "query_ids": [
+      "pair-R040021",
+      "pair-R040043",
+      "pair-R040050",
+      "pair-R040055",
+      "pair-R040063",
+      "pair-R040064",
+      "pair-R040072",
+      "pair-R040073"
+    ],
+    "rows": [
+      9,
+      16,
+      18,
+      20,
+      24,
+      25,
+      30,
+      31
+    ],
+    "donors": 120,
+    "train_folds": [
+      1,
+      2,
+      3
+    ],
+    "native_ir": "runs/LogPhyMoE-Sprint/cache/stress_s2026_f0.npz",
+    "sealed_reference": "sealed/stress0.npz",
+    "ir_reconstruction_bitwise_equal": true
+  },
+  "release": {
+    "B": "runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/B/fold_0/epoch_200/model.pth",
+    "A": "A",
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "move_cm": 0,
+    "B_stage_model": "models/bshared/t123_m0.pt",
+    "policy": {
+      "pool": "balanced",
+      "arm": "full",
+      "cut": 0.15
+    },
+    "stage_B_shortlist": 93,
+    "generated": 1,
+    "output_shape": [
+      8,
+      625
+    ],
+    "finite": true,
+    "output_minimum": 3.739340172614902e-05
+  },
+  "seconds": {
+    "frozen_library_and_locks": 0.42397210001945496,
+    "native_ir_read_regrid_mask_normalize_features": 0.017843500012531877,
+    "B_load_stripe_encode_decode_readout": 10.497252699977253,
+    "geometry_donor_search_experts_router_and_families": 2.5180000999826007,
+    "full_candidate_generation_all_move_caps": 0.5616911000106484,
+    "stage_A_load_three_seeds_ensemble_decide": 0.12237019999884069,
+    "stage_B_load_gate_shortlist_and_all_arms": 0.7582465000450611,
+    "stage_B_apply_to_625_points": 0.0003602999495342374
+  },
+  "total_with_library_s": 14.899736499995925,
+  "mean_with_library_ms_per_view": 1862.4670624994906,
+  "native_IR_to_output_s": 14.47576439997647,
+  "native_IR_to_output_ms_per_view": 1809.4705499970587,
+  "gpu_comparison": {
+    "production_device": "Tesla V100-PCIE-32GB",
+    "B_max_absolute_difference": 0.014851834625005722,
+    "B_different_views": 8,
+    "final_max_absolute_difference": 0.0019547119736671448,
+    "final_different_views": 8
+  },
+  "limitations": [
+    "One un-warmed eight-view batch in one CPU process. Per-view values are batch means, not individual latencies.",
+    "Clock starts after Python imports and module-level geometry loading. Frozen donor setup is timed separately.",
+    "Includes native archive reading, model loads, all three candidate caps and the six Stage B arms used by _gen. Excludes fitting, query labels, scoring, comparison and output writes.",
+    "The CPU B encoder/decoder uses a CPU per-ID latent draw and a batch of four. The production B path uses CUDA with a per-ID call. Device RNG and rounding can change predictions. This is engineering timing only and never replaces any sealed score."
+  ]
+}

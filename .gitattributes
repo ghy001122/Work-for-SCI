@@ -36,3 +36,7 @@ evidence/physroute-psg-20261214/tables/*.gz binary
 # Preserve the PhyEx v2 seal, Windows line endings and numerical ledgers.
 evidence/phyex-former-v2-20261216/** -text whitespace=cr-at-eol
 evidence/phyex-former-v2-20261216/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
+
+# Keep SpectroFlow candidate arrays, mixed line endings and SHA-256 checks intact.
+evidence/spectroflow-20261216/** -text whitespace=cr-at-eol
+evidence/spectroflow-20261216/models/**/*.pt binary

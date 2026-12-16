@@ -6,6 +6,12 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## 2026-12-16 SpectroFlow 公开证据
+
+[快照与命令](../evidence/spectroflow-20261216/README.md)包括 5 张主表、2 张补表、5 幅图、正式与诊断源表、4 个常规折、4 个压力折和 1 个外部预测包。常规及外部封存文件逐字节保留。压力包与推理输入按字段保留，投影前后的哈希和包含字段见[投影清单](../evidence/spectroflow-20261216/projections.csv)。已发布的 [RPA 开发缓存](../evidence/rpa-former-20261212/cache/inputs2026.npz)为内部重检提供同一份分段参考。
+
+35 份 PyTorch 权重用于重放新增选择器、对照和第二阶段，另有 4 份 NumPy 补测头。提供从冻结候选到最终谱的推理、原检峰器重检、配对区间和模拟补测队列复算。外部从[逐条匹配计数](../evidence/spectroflow-20261216/tables/external_observations.csv)重算，未重新发布原始外部档案。完整重训和原始仪器数据采集超出快照范围。[公开边界](../evidence/spectroflow-20261216/PUBLICATION_SCOPE.json) · [文件校验](../evidence/spectroflow-20261216/tables/manifest.csv)
+
 ## 2026-12-16 物理响应修复与神经补线
 
 [PhyEx-Former v2](../reports/phyex-former-v2.md)复用 88 种、160 件的开发队列。以同一参考波数对齐三专家、原版、固定修复、按锁定回退保留一级和完整策略。主档 10 次新增命中对应 9 个不同标本–波数身份。新记录仅补充内部开发证据，不改变既有外部档案的揭盲状态。

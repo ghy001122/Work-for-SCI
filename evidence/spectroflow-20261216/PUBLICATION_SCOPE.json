@@ -1,0 +1,122 @@
+{
+  "study": "SpectroFlow",
+  "protocol": "SF-final-20261216",
+  "study_date": "2026-12-16",
+  "previous_repository_commit": "1987349e984a84bfada5aab643de097fe9e93f7a",
+  "status": "Frozen, exploratory grouped development comparison and retrospective external association. No external refit or new blind validation.",
+  "decision": "retain the inner-selected releases; do not promote over W or claim a generalization advantage",
+  "goals": {
+    "G1": "FAIL",
+    "G1_stretch": "FAIL",
+    "G2": "FAIL",
+    "G2_stretch": "FAIL",
+    "G3": "PARTIAL",
+    "G3_stretch": "FAIL",
+    "G4": "FAIL",
+    "G4_stretch": "NA",
+    "G5": "PASS",
+    "G5_stretch": "FAIL"
+  },
+  "public_snapshot": {
+    "main_tables": 5,
+    "supplementary_tables": 2,
+    "figures": 5,
+    "core_methods": 18,
+    "stress_methods_in_tables": 15,
+    "stress_methods_in_public_seals": [
+      "StageA",
+      "MLP",
+      "W",
+      "Wplus",
+      "SpectroFlow"
+    ],
+    "evidence": [
+      "Preprocessing and split description",
+      "Stage A grid, trials, fit logs, deployment locks and index",
+      "Frozen internal, stress and external predictions",
+      "Source counts, aggregate metrics, paired effects and G3 trajectories",
+      "Pretraining retrieval diagnostic",
+      "Public CPU replay adapters"
+    ],
+    "trained_assets": {
+      "selector_and_mlp_pt": 30,
+      "stage_b_pt": 5,
+      "voi_npz": 4
+    },
+    "candidate_scope": "Final 0 cm-1 transport setting only. Original input and stress projections documented in projections.csv.",
+    "seals_unchanged": [
+      "sealed/f0.npz",
+      "sealed/f1.npz",
+      "sealed/f2.npz",
+      "sealed/f3.npz",
+      "sealed/external.npz"
+    ],
+    "unchanged_external_sha256": "8f1c830cfc9d69828391846e9f81de0ffdbfbd1e4783f5a367a35cc706214820",
+    "internal_reference": "../rpa-former-20261212/cache/inputs2026.npz",
+    "internal_reference_sha256": "4f7afd6595f3f0bdc1ef5483d9b35642a2994d59d631af82f8825d1cc5dc5ae8",
+    "integrity": "tables/manifest.csv covers every snapshot file except itself. Each published reduced NPY member was compared bytewise with its original."
+  },
+  "cohorts": {
+    "grouped_development": {
+      "species": 88,
+      "specimens": 160,
+      "core_views": 800,
+      "degraded_views": 640,
+      "top1_queries": 72,
+      "top1_species": 38,
+      "reference_identities": 794,
+      "all_miss_identities": 537,
+      "stress_primary_views": 1760,
+      "stress_diagnostic_views": 480
+    },
+    "retrospective_external": [
+      {
+        "species": 303,
+        "specimens": 392,
+        "observations": 734
+      },
+      {
+        "species": 305,
+        "specimens": 394,
+        "observations": 736
+      }
+    ],
+    "repair_ids": [
+      "R250003",
+      "R250132"
+    ]
+  },
+  "public_replay": {
+    "software": {
+      "Python": "3.12.4",
+      "NumPy": "1.26.4",
+      "SciPy": "1.13.1",
+      "pandas": "2.2.2",
+      "torch": "2.5.1+cpu"
+    },
+    "commands_in": "README.md",
+    "target_checks": 29,
+    "core_redetections": 14400,
+    "stress_redetections": 11200,
+    "paired_f1_intervals": 68,
+    "restoration_policies": 330,
+    "restoration_priorities": 38400,
+    "restoration_outcomes": 1280,
+    "weight_rows": 3434,
+    "observed_max_released_spectrum_error": 0,
+    "observed_action_disagreements": 0,
+    "observed_max_probability_error": 1.688798269006142e-07,
+    "implementation": "Read-only review entry points. Selected production modules retain method logic. Driver is restricted to loading, weights use weights_only=True and original receipt writes are disabled. Candidate and supervision sources are explanatory excerpts. External eligibility and detector alignment use the original historical study records."
+  },
+  "exclusions": [
+    "Raw SpectroGen and RRUFF archive files and external target intensity matrices",
+    "Full training and inner inputs, upstream weights and orchestration, discarded checkpoints and private execution notes",
+    "Private manuscript and review correspondence",
+    "Fresh independent validation, external re-extraction, hardware timing reproduction and laboratory intervention"
+  ],
+  "source_attribution": [
+    "https://doi.org/10.1016/j.matt.2025.102434",
+    "https://www.rruff.net/about/",
+    "../../docs/data-and-evidence.md"
+  ]
+}

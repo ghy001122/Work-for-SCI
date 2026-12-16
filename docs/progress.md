@@ -1,6 +1,6 @@
 # 研究进程与主张状态
 
-更新于 2026-12-16。**完成 PhyEx-Former v2，保留原版三专家 PhysRoute-Former，转入英文论文撰写。** 最新开发评价的四退化宏峰 F1 差为 +0.003074，新增 10 次、丢失 1 次、少报 7 个假峰。改谱均来自固定修复；新增神经头在主档没有发布补线。A、B 两项工程标准均未通过，未增加外部验证。[本轮报告](../reports/phyex-former-v2.md) · [实际判定](../evidence/phyex-former-v2-20261216/tables/verdict.json) · [复算入口](../evidence/phyex-former-v2-20261216/README.md) · [首次外部结果](../reports/table4-external.md)
+更新于 2026-12-16。**SpectroFlow 已完成一次固定预算研究并冻结，英文初稿已完成。** 四种退化合计少 69 个假峰，新增 38 次真峰命中、丢失 37 次。相对原版宏 F1 差为 +0.001072，区间跨零。满足全部三项假峰上限的平滑规则优于最终网络。可写贡献聚焦误报控制、逐峰增失、修复机会与有限补测模拟。未获得新的独立外部验证。[图文报告](../reports/spectroflow.md) · [结果与边界](../evidence/spectroflow-20261216/RESULTS.md) · [复算](../evidence/spectroflow-20261216/README.md) · [首次外部验证](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -32,9 +32,14 @@
 | 2026-12-14 · PSG 正式检验 | 四退化保留 291 个真峰，新增 0，FP 550。两条替代路径均未通过。两档工作点各有两种预算，八个封存文件全部核对。 | [逐半折门限](../evidence/physroute-psg-20261214/tables/release_counts.csv) · [谱级复核](../evidence/physroute-psg-20261214/validation/from_spectra.json) · [权重复核](../evidence/physroute-psg-20261214/validation/weights_cpu.json) |
 | 2026-12-16 · PhyEx-Former v2 选择 | 16 条训练轨迹，64 个检查点。折 0 留原版，折 1、2 重拟，折 3 仅一级；按 11/11 种交叉标定，再封存两个工作点。 | [内选比较](../evidence/phyex-former-v2-20261216/tables/inner_funnel.csv) · [标定复算](../evidence/phyex-former-v2-20261216/validation/selection.json) · [权重重放](../evidence/phyex-former-v2-20261216/validation/weights_cpu.json) |
 | 2026-12-16 · 响应修复与实际发布 | F 相对原版净增 9 次真命中，保留 290/291，唯一三专家外恢复来自抑制显峰。两种同池简单排序的 F1 点估计均高于 F。 | [增失清单](../evidence/phyex-former-v2-20261216/tables/primary_peak_changes.csv) · [配对表](../evidence/phyex-former-v2-20261216/tables/table2_paired.csv) · [从封存谱重检](../evidence/phyex-former-v2-20261216/validation/from_spectra.json) |
+| 2026-12-16 · SpectroFlow 模型和对照 | 四折 44/22 轮换内选，三种子概率平均，原版 R 与固定 P、W、Smooth、MLP 同表。A/A/D/E 配置进入四折，未选神经形变。 | [选型](../evidence/spectroflow-20261216/tables/paper_S2.csv) · [逐观测](../evidence/spectroflow-20261216/tables/views.csv) |
+| 2026-12-16 · SpectroFlow 核心与压力 | 退化 F1 为 0.152820，四类压力 F1 为 0.141441。末折相对 W 的 41 次净损失中，40 次集中在与单供体 D 相同的底谱。 | [判据](../evidence/spectroflow-20261216/tables/targets.csv) · [失败定位](../evidence/spectroflow-20261216/tables/fold3_notes.md) |
+| 2026-12-16 · 固定候选与正式恢复 | 两种条件流在固定提案中各净增 8 次匹配。正式输出在三专家四工况全漏的 537 个身份中恢复 7 个。 | [固定候选](../evidence/spectroflow-20261216/results/g3/fixed_summary.csv) · [正式实例](../evidence/spectroflow-20261216/tables/recovered.csv) |
+| 2026-12-16 · 外部回顾与补测模拟 | 303/305 种 F1 为 0.103859/0.106183。每工况模拟完整恢复 25% 标本相对随机提高 0.013518，区间跨零。 | [迁移](../evidence/spectroflow-20261216/tables/paper_4.csv) · [补测](../evidence/spectroflow-20261216/tables/paper_5.csv) |
 
-## 三次扩展如何影响论文结论
+## 后续扩展如何影响论文结论
 
+- SpectroFlow 的生成器在相同提案上有局部修复能力。诊断回放产生 728 个假峰，超过 560 个上限。内选实际采用物理投影或模板。保留所有失败折和已选动作，补测主点估计仅支持限定预算下的软件模拟。[完整数字](../evidence/spectroflow-20261216/RESULTS.md)
 - PhyEx v2 的一级固定修复对照提高 .009643，锁定回退抵消 .006569，二级实际贡献为零。全部真峰增失集中于折 3。可报告响应修复、候选排序和有限复核模拟，不能把一级变化归给二级或宣称稳定跨工况领先。[分解](../evidence/phyex-former-v2-20261216/tables/decomposition.csv) · [各折与工况](../evidence/phyex-former-v2-20261216/figures/fig2_effects.png) · [英文结论](../evidence/phyex-former-v2-20261216/reports/RESULTS.md)
 
 - PSG 从合法训练库提取峰族，对每条新增线约束中心、宽度、面积与原峰保留。两次内选恢复发生在不同物种和工况。锁定后，400 个视图直接回退，另 400 个没有提案过门限。[内选与正式案例](../evidence/physroute-psg-20261214/figures/Fig3.png)

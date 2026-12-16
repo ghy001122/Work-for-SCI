@@ -1,0 +1,9 @@
+fold,domain,rows,analyzed_views,max_p_error,invalid_action,nonfinite,mismatched_locked_readout,D_input_mismatch,W_input_mismatch,upstream_D_mismatch,A_restore_errors,B_restore_errors
+0,degraded,200,160,9.348150342702866e-08,0,0,0,0,0,,,
+0,stress,560,440,1.1149919965092181e-07,0,0,0,0,0,,,
+1,degraded,200,160,8.461696165973365e-08,0,0,0,0,0,,,
+1,stress,560,440,1.183968074691677e-07,0,0,0,0,0,,,
+2,degraded,200,160,9.817692148139656e-08,0,0,0,0,0,,,
+2,stress,560,440,1.0904235159259201e-07,0,0,0,0,0,,,
+3,degraded,200,160,9.320986760208427e-08,0,0,0,0,0,0.0,0.0,0.0
+3,stress,560,440,8.916928595503748e-08,0,0,0,0,0,0.0,0.0,0.0
