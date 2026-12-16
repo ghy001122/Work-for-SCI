@@ -1,0 +1,7 @@
+point,budget,action,in_union,gone_on_withdraw,other_near,expert_pair_origin,identities
+fp100,near,add,1,1.0,not_second_stage,different_species,1
+fp100,near,add,1,1.0,not_second_stage,identical_specimen,3
+fp130,near,add,1,1.0,not_second_stage,identical_specimen,9
+fp130,near,suppress,0,1.0,not_second_stage,different_species,1
+fp130,strict,add,1,1.0,not_second_stage,identical_specimen,9
+fp130,strict,suppress,0,1.0,not_second_stage,different_species,1

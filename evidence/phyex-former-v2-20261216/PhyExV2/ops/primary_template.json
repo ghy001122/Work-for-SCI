@@ -1,0 +1,17 @@
+{
+  "point":"fp130","budget":"near",
+  "counts":{"n_species":null,"n_specimens":null,"observations":null,"n_top1":null,"n_top1_species":null},
+  "positive_species":null,
+  "clean":{
+    "R":{"macro_f1":null,"rmse":null,"top1":null},
+    "D":{"macro_f1":null},
+    "F":{"macro_f1":null,"rmse":null,"top1":null}
+  },
+  "degraded":{
+    "R":{"macro_f1":null,"actual_fp":null,"rmse":null,"tp":null,"fp":null,"recall":null,"zero_rate":null},
+    "R1":{"macro_f1":null},"R2":{"macro_f1":null},
+    "P":{"macro_f1":null,"actual_fp":null,"tp":null,"fp":null},
+    "L":{"macro_f1":null,"actual_fp":null,"tp":null,"fp":null},
+    "F":{"macro_f1":null,"actual_fp":null,"rmse":null,"tp":null,"fp":null,"recall":null,"zero_rate":null,"keep":null,"lost":null,"gained":null,"outside":null}
+  }
+}

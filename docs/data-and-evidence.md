@@ -6,9 +6,15 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## 2026-12-16 物理响应修复与神经补线
+
+[PhyEx-Former v2](../reports/phyex-former-v2.md)复用 88 种、160 件的开发队列。以同一参考波数对齐三专家、原版、固定修复、按锁定回退保留一级和完整策略。主档 10 次新增命中对应 9 个不同标本–波数身份。新记录仅补充内部开发证据，不改变既有外部档案的揭盲状态。
+
+[公开快照](../evidence/phyex-former-v2-20261216/README.md)保留 8 个封存文件、两份入选和两份重拟权重、逐峰与逐视图账本、四表四图及论文方法和结果。复算复用历史快照已公开的参考谱、专家输出与统一匹配器；原始仪器包、全部训练缓存与未入选权重不重复发布。[依赖](../evidence/phyex-former-v2-20261216/inherited_inputs.csv) · [公开范围](../evidence/phyex-former-v2-20261216/PUBLICATION_SCOPE.json) · [封存清单](../evidence/phyex-former-v2-20261216/SEALS.json) · [复算回执](../evidence/phyex-former-v2-20261216/validation/)
+
 ## 2026-12-14 跨供体峰集合生成与漏峰追踪
 
-[PSG 研究报告](../reports/physroute-psg.md)把原三专家逐峰记录和最新峰集合结果关联到同件、同工况、同参考波数。每件标本的四种退化共用同一参考谱。3,176 个峰次对应 794 个不同参考峰，不能把多个工况作为独立标本。八份封存覆盖两个工作点。近预算和严格预算在同一文件中分别保留实际输出、门限与动作。
+[PSG 研究报告](../reports/physroute-psg.md)把原三专家逐峰记录和该轮峰集合结果关联到同件、同工况、同参考波数。每件标本的四种退化共用同一参考谱。3,176 个峰次对应 794 个不同参考峰，不能把多个工况作为独立标本。八份封存覆盖两个工作点。近预算和严格预算在同一文件中分别保留实际输出、门限与动作。
 
 [复核入口](../evidence/physroute-psg-20261214/README.md)提供三份入选及三份重拟权重、供体记录、训练与标定明细、内部评分和图源。查询实测 Raman 仅用于合法监督或评分。外部表沿用原版回顾结果。输入来自同一仓库的 RPA、原版与七动作快照。[跨目录文件清单](../evidence/physroute-psg-20261214/inherited_inputs.csv) · [公开范围](../evidence/physroute-psg-20261214/PUBLICATION_SCOPE.json)
 

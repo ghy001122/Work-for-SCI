@@ -1,6 +1,6 @@
 # 研究进程与主张状态
 
-更新于 2026-12-14。**原版三专家 PhysRoute-Former 保留为主方法。** 同日先完成七动作调制，再完成跨供体峰集合生成（PSG）。后者的内选恢复两峰，正式四折与原版同谱。当前转入论文撰写，没有新增独立验证。[本轮四表四图](../reports/physroute-psg.md) · [版本决定](../evidence/physroute-psg-20261214/configs/verdict.json) · [复算入口](../evidence/physroute-psg-20261214/README.md) · [首次外部结果](../reports/table4-external.md)
+更新于 2026-12-16。**完成 PhyEx-Former v2，保留原版三专家 PhysRoute-Former，转入英文论文撰写。** 最新开发评价的四退化宏峰 F1 差为 +0.003074，新增 10 次、丢失 1 次、少报 7 个假峰。改谱均来自固定修复；新增神经头在主档没有发布补线。A、B 两项工程标准均未通过，未增加外部验证。[本轮报告](../reports/phyex-former-v2.md) · [实际判定](../evidence/phyex-former-v2-20261216/tables/verdict.json) · [复算入口](../evidence/phyex-former-v2-20261216/README.md) · [首次外部结果](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -30,8 +30,12 @@
 | 2026-12-14 · 七动作结果 | 主点退化宏峰 F1 为 0.14462，原版为 0.15175。相对动作未发布。A/B/S 全部未过，无新增外部模型。 | [四步分解](../evidence/physroute-dapom-20261214/reports/FOURSTEP.md) · [配对表](../evidence/physroute-dapom-20261214/tables/official_paired.csv) · [谱级复核](../evidence/physroute-dapom-20261214/validation/from_spectra.json) |
 | 2026-12-14 · PSG 跨供体峰生成 | 四折完成 8 条基础轨迹、4 条局部抑制对照和 3 次重拟。PSG 在折 2、3 启用，匹配 MLP 仅折 2 启用。 | [选择记录](../evidence/physroute-psg-20261214/reports/MODEL_SELECTION.md) · [核验](../evidence/physroute-psg-20261214/validation/selection.json) |
 | 2026-12-14 · PSG 正式检验 | 四退化保留 291 个真峰，新增 0，FP 550。两条替代路径均未通过。两档工作点各有两种预算，八个封存文件全部核对。 | [逐半折门限](../evidence/physroute-psg-20261214/tables/release_counts.csv) · [谱级复核](../evidence/physroute-psg-20261214/validation/from_spectra.json) · [权重复核](../evidence/physroute-psg-20261214/validation/weights_cpu.json) |
+| 2026-12-16 · PhyEx-Former v2 选择 | 16 条训练轨迹，64 个检查点。折 0 留原版，折 1、2 重拟，折 3 仅一级；按 11/11 种交叉标定，再封存两个工作点。 | [内选比较](../evidence/phyex-former-v2-20261216/tables/inner_funnel.csv) · [标定复算](../evidence/phyex-former-v2-20261216/validation/selection.json) · [权重重放](../evidence/phyex-former-v2-20261216/validation/weights_cpu.json) |
+| 2026-12-16 · 响应修复与实际发布 | F 相对原版净增 9 次真命中，保留 290/291，唯一三专家外恢复来自抑制显峰。两种同池简单排序的 F1 点估计均高于 F。 | [增失清单](../evidence/phyex-former-v2-20261216/tables/primary_peak_changes.csv) · [配对表](../evidence/phyex-former-v2-20261216/tables/table2_paired.csv) · [从封存谱重检](../evidence/phyex-former-v2-20261216/validation/from_spectra.json) |
 
-## 两次扩展如何影响论文结论
+## 三次扩展如何影响论文结论
+
+- PhyEx v2 的一级固定修复对照提高 .009643，锁定回退抵消 .006569，二级实际贡献为零。全部真峰增失集中于折 3。可报告响应修复、候选排序和有限复核模拟，不能把一级变化归给二级或宣称稳定跨工况领先。[分解](../evidence/phyex-former-v2-20261216/tables/decomposition.csv) · [各折与工况](../evidence/phyex-former-v2-20261216/figures/fig2_effects.png) · [英文结论](../evidence/phyex-former-v2-20261216/reports/RESULTS.md)
 
 - PSG 从合法训练库提取峰族，对每条新增线约束中心、宽度、面积与原峰保留。两次内选恢复发生在不同物种和工况。锁定后，400 个视图直接回退，另 400 个没有提案过门限。[内选与正式案例](../evidence/physroute-psg-20261214/figures/Fig3.png)
 - 逐峰关联显示三专家共同漏掉 2,705 个峰次，其中 2,100 个有几何候选。该统计使用正式评分后的参考位置，支持分析漏峰来源，不能记为新增检出。[关联表](../evidence/physroute-psg-20261214/tables/miss_crosswalk.csv)

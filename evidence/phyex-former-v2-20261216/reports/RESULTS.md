@@ -1,0 +1,17 @@
+# Results and limitations
+
+## Peak recovery in held-out mineral species
+
+We evaluated 160 specimens from 88 mineral species in four development folds. Each specimen contributed four simulated degradation conditions. At the prespecified fp130 near-budget setting, the final cascade achieved a species-macro peak F1 of 0.154822 versus 0.151748 for frozen PhysRoute-Former (paired difference +0.003074; descriptive 95% interval −0.000963 to +0.009491, 10,000 within-fold species bootstrap replicates). The cascade retained 290 of 291 baseline matches, gained ten matches and lost one, and reduced false positives from 550 to 543. Species-macro false positives per spectrum decreased from 0.969223 to 0.961553. Masked RMSE decreased from 0.128678 to 0.128656 and degraded retrieval Top-1 increased from 0.326754 to 0.333333. Clean F1 (0.213973), RMSE (0.124653) and Top-1 (0.508772; 72 queries across 38 species) were unchanged.
+
+Four species improved, three declined and 81 were unchanged. Excluding Baryte reduced the F1 difference to +0.000235; excluding Mask10 reduced it to +0.000602. The ten gains involved nine distinct specimen–reference identities in Baryte, Epidote and Pectolite. The only loss was at 216 cm⁻¹ in Cuprite under SNR20. Only one gain was absent from all three expert match sets for the same view: suppression of a neighboring response exposed the 988 cm⁻¹ Baryte peak under Mask25. An expert already matched this identity under Mask10.
+
+## Attribution and controls
+
+Unconditional first-stage repair increased F1 by 0.009643 (descriptive 95% interval 0.002300 to 0.018713), with 17 net additional matches and 11 fewer false positives. Locked fallback reduced this gain by 0.006569. The second stage made no further change at the primary setting. In the two refitted folds, 25 of 283 valid top choices were retrospectively favorable. Half-fold fallback excluded 13 and calibration disabled the remaining 12. Three direct IR substitutions changed 26, 22 and 25 top choices, respectively, without changing released spectra. Retrieval summaries retained information about the original query. At fp100 near, six secondary edits added six false positives without changing true positives. Same-pool voting (0.156783) and prior ranking (0.157315) both exceeded the final cascade in primary F1.
+
+## Review simulation and interpretation
+
+After excluding 110 full-axis empty predictions, distance-based prioritization was expected to flag 117.07 of 295 predictions with false positives and no true positives, compared with 90.85 for random review of the same eligible pools at 160 total slots. Fractional counts reflect ties. An expected 177.93 misleading predictions remained outside prioritized review. No human correction was measured.
+
+Neither promotion criterion was met. Recovery gains fell short in magnitude, breadth, net matches and matches beyond the three experts. The false-positive reduction was below 0.05 per spectrum and F1 trailed R2 by 0.003500, beyond the 0.003 margin. We retain frozen PhysRoute-Former as the primary method. The results support a limited effect of fixed response repair and a role for direct IR in candidate ranking. They do not establish a benefit of the learned selector in released peak recovery. Repeated views are correlated, degradations are simulated, and the development species have informed prior research. These intervals describe internal variability; independent experimental generalization remains untested for this extension.

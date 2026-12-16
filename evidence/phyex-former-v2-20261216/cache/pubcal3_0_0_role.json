@@ -1,0 +1,52 @@
+{
+  "input": "PhysRoute-Former-Final\\cache\\pubcal3_0_0.npz",
+  "anchor_source": "PhysRoute.hard",
+  "stream": 2,
+  "views": 115,
+  "scope": [
+    "outer"
+  ],
+  "counts": [
+    46,
+    23,
+    46
+  ],
+  "species": [
+    "Andradite",
+    "Azurite",
+    "Carrollite",
+    "Colemanite",
+    "Cuprite",
+    "Diopside",
+    "Forsterite",
+    "Hubnerite",
+    "Lawsonite",
+    "Thomsonite-Ca",
+    "Witherite"
+  ],
+  "sample_ids": [
+    "pair-R040009",
+    "pair-R040018",
+    "pair-R040040",
+    "pair-R040052",
+    "pair-R040057",
+    "pair-R040097",
+    "pair-R040165",
+    "pair-R050042",
+    "pair-R050069",
+    "pair-R050089",
+    "pair-R050091",
+    "pair-R050102",
+    "pair-R050139",
+    "pair-R050148",
+    "pair-R050256",
+    "pair-R050311",
+    "pair-R050374",
+    "pair-R050377",
+    "pair-R050384",
+    "pair-R050406",
+    "pair-R050638",
+    "pair-R050666",
+    "pair-R070123"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "verified_files": 24,
+  "inner": [
+    {
+      "fold": 0,
+      "rows": 2800,
+      "checkpoints": 16,
+      "feasible": 11,
+      "lock": {
+        "mode": "base",
+        "reason": "no improvement over frozen route"
+      }
+    },
+    {
+      "fold": 1,
+      "rows": 3120,
+      "checkpoints": 16,
+      "feasible": 16,
+      "lock": {
+        "mode": "refit",
+        "seed": 2027,
+        "lr": 0.0005,
+        "epochs": 4
+      }
+    },
+    {
+      "fold": 2,
+      "rows": 3280,
+      "checkpoints": 16,
+      "feasible": 10,
+      "lock": {
+        "mode": "refit",
+        "seed": 2026,
+        "lr": 0.0005,
+        "epochs": 2
+      }
+    },
+    {
+      "fold": 3,
+      "rows": 3280,
+      "checkpoints": 16,
+      "feasible": 16,
+      "lock": {
+        "mode": "first_only",
+        "reason": "only fixed repairs selected in both directions"
+      }
+    }
+  ],
+  "thresholds": 96,
+  "calibration_rows": 4400
+}

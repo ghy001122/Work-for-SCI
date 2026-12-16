@@ -1,0 +1,5 @@
+command ['train.py', 'refit', '1', '--fit-only', '--seed', '2027', '--lr', '0.0005', '--epoch', '4'] torch 2.0.0+cu118 device cuda
+refit1 2027 0.0005 {'epoch': 1, 'steps': 15, 'mean_batch_loss': 3.6207366373020387, 'positive_pairs': 11737, 'max_grad_norm': 2.758669137954712, 'seconds': 1.0261949747800827}
+refit1 2027 0.0005 {'epoch': 2, 'steps': 15, 'mean_batch_loss': 3.3040164695582095, 'positive_pairs': 11737, 'max_grad_norm': 2.1664552688598633, 'seconds': 0.5514383167028427}
+refit1 2027 0.0005 {'epoch': 3, 'steps': 15, 'mean_batch_loss': 3.2220659428754757, 'positive_pairs': 11737, 'max_grad_norm': 1.5621823072433472, 'seconds': 0.5514245629310608}
+refit1 2027 0.0005 {'epoch': 4, 'steps': 15, 'mean_batch_loss': 3.181142493451213, 'positive_pairs': 11737, 'max_grad_norm': 2.0188372135162354, 'seconds': 0.6088885515928268}

@@ -1,0 +1,19 @@
+{
+  "source": [
+    "views.csv",
+    "peaks.csv"
+  ],
+  "replay": "Independent CSV aggregation; same grade.py",
+  "primary": "fp130_near",
+  "passed": true,
+  "max_abs_error": 0.0,
+  "grade_A": false,
+  "grade_B": false,
+  "counts": {
+    "n_species": 88,
+    "n_specimens": 160,
+    "observations": 640,
+    "n_top1": 72,
+    "n_top1_species": 38
+  }
+}

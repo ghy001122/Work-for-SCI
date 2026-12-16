@@ -1,0 +1,18 @@
+{
+  "mode": "figures",
+  "sealed_files_verified": 24,
+  "matched_figure_data": {
+    "fig1_architecture.csv": 12,
+    "fig2_effects.csv": 30,
+    "fig3_cases.csv": 4,
+    "fig3_curves.csv": 1875,
+    "fig4_flow.csv": 5,
+    "fig4_review.csv": 10
+  },
+  "equal_RGB_on_this_host": {
+    "fig1_architecture.png": true,
+    "fig2_effects.png": true,
+    "fig3_spectra.png": true,
+    "fig4_flow_review.png": true
+  }
+}

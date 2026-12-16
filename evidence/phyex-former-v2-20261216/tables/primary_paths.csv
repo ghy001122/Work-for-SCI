@@ -1,0 +1,9 @@
+fold,half,lock,mode,tau,views,changed_vs_R,first_potentially_changed,valid_top,favorable_top,secondary_edits,gained,lost,net_fp
+0,0,base,base,+inf,72,0,9,0,,0,0,0,0
+0,1,base,base,+inf,88,0,8,0,,0,0,0,0
+1,0,refit,base,+inf,52,0,12,40,1,0,0,0,0
+1,1,refit,cascade,+inf,108,8,8,100,12,0,0,0,4
+2,0,refit,base,+inf,76,0,5,71,7,0,0,0,0
+2,1,refit,base,+inf,84,0,12,72,5,0,0,0,0
+3,0,first_only,cascade,+inf,68,16,16,0,,0,10,0,-1
+3,1,first_only,cascade,+inf,92,12,12,0,,0,0,1,-10

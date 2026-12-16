@@ -1,0 +1,45 @@
+{
+  "name": "PhyEx-Former v2",
+  "protocol": "phyex_v2_singlerun_1",
+  "upstream_reference": "551b50a36164e97905d125b6d9f269b1ff97b4b0",
+  "task": "measured IR to relative Raman for held-out mineral species",
+  "data": {
+    "split_seed": 2026, "folds": [0,1,2,3],
+    "species": 88, "specimens": 160, "reference_peaks": 794,
+    "per_fold_species": {"train":44,"val":22,"refit":66,"pubcal_per_direction":11,"pub":22},
+    "stream":{"train":0,"val":1,"refit":0,"pubcal":2,"pub":3},
+    "scope":{"train":["nested1","nested2"],"val":["inner0"],"refit":["inner0","inner1","inner2"],"pubcal":["outer"],"pub":["outer"]},
+    "conditions":["clean","mask10","mask25","snr20","snr10"],
+    "retrieval_clean_species":38,"retrieval_clean_queries":72
+  },
+  "candidate":{
+    "max_donors":12,"max_families":24,"max_additions_per_view":1,
+    "first_stage":"fixed_both","risk_low_inclusive":0.25,"risk_high_inclusive":0.75,
+    "suppression_cap":0.2,"candidate_prominence":0.04,"peak_prominence":0.1,
+    "ir_half_window_cm":24,"companion_exclusion_cm":16,"tolerance_cm":8,"peak_gap_cm":8,
+    "height_attempts":[0.12,0.18],"fit_height_quantile":0.95,
+    "heads":4,"width":48,"prior_gate_initial":0,"nominal_new_parameters":45023
+  },
+  "fit":{
+    "seeds":[2026,2027],"learning_rates":[0.001,0.0005],
+    "optimizer":"AdamW","weight_decay":0.0001,"clip_grad_norm":1.0,
+    "epochs":8,"checkpoint_epochs":[2,4,6,8],"specimens_per_batch":8,
+    "condition_weights":[0.5,0.125,0.125,0.125,0.125],
+    "consistency_weight":0.05,"inner_split_seed":2026,
+    "max_inner_trajectories":16,"max_refits":4,"max_total_fits":20
+  },
+  "calibration":{
+    "point_index":{"fp130":0,"fp100":1},
+    "budget_fp_increase":{"near":0.05,"strict":0.0},
+    "max_clean_f1_drop_vs_route":0.003,
+    "eligible_scores":"all finite valid top scores, tied groups together, plus KEEP",
+    "threshold_side":"opposite species half", "first_only_cut":"+inf",
+    "primary_point":"fp130","primary_budget":"near"
+  },
+  "acceptance":{
+    "common":{"clean_f1_vs_D_min":-0.003,"clean_top1_vs_route_min":-0.015,"rmse_delta_max_each":0.001},
+    "A":{"f1_delta_min":0.010,"macro_fp_delta_max":0.05,"outside_min":10,"net_tp_min":15,"positive_species_min":8,"retention_min":0.95},
+    "B":{"min_f1_delta_vs_route_R1_R2":-0.003,"macro_fp_delta_max":-0.05,"recall_delta_min":-0.003,"zero_rate_delta_max":0.01,"retention_min":0.95}
+  },
+  "analysis":{"bootstrap_draws":10000,"seed":2026,"ir_swaps":3,"review_slots_per_batch":10,"batch_views":40,"new_external_fit":false}
+}

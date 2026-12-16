@@ -1,10 +1,20 @@
 # PhysRoute-Former · Predicting relative Raman spectra from infrared measurements
 
-[中文首页](README.md) · [Peak-set study and replay](evidence/physroute-psg-20261214/README.md) · [Study history](docs/progress.md) · [Original model](reports/physroute-former.md) · [Seven actions](reports/physroute-dapom.md) · [Latest report](reports/physroute-psg.md)
+[中文首页](README.md) · [Methods](evidence/phyex-former-v2-20261216/reports/METHODS.md) · [Results and limitations](evidence/phyex-former-v2-20261216/reports/RESULTS.md) · [Figures and data](reports/phyex-former-v2.md) · [CPU verification](evidence/phyex-former-v2-20261216/README.md) · [Study history](docs/progress.md)
 
-**14 December 2026.** We retained the original three-expert PhysRoute-Former. Across 640 degraded views, it recovered 70 more reference peaks and introduced 404 fewer false peaks than the original registration method D. The fixed R2 expert had the highest degraded F1 in the table below and produced 73 more false peaks than PhysRoute. Both the seven-action study (DAPOM) and the subsequent peak-set study (PSG) are complete.
+**16 December 2026 · We retain the original three-expert PhysRoute-Former.** We predict relative Raman spectra from measured infrared spectra of the same specimen, holding out entire mineral species. The latest experiment, PhyEx-Former v2, combined fixed response repair with a learned selector of donor-derived spectral lines. Neither the peak recovery nor the false-positive criterion for replacing the original method was met.
 
-## Can donors supply missing peaks?
+## Which stage changed the released spectra?
+
+At `fp130 / near`, the final policy raised mean degraded peak F1 from 0.151748 to 0.154822. The difference was **+0.003074** (descriptive within-fold species bootstrap 95% interval −0.000963 to +0.009491). The policy retained 290 of 291 original matches, gained ten and lost one, with seven fewer false positives. Four species improved, 81 tied and three declined. Omitting Baryte reduced the difference to +0.000235. [Species changes](evidence/phyex-former-v2-20261216/tables/primary_species_changes.csv) · [Peak changes](evidence/phyex-former-v2-20261216/tables/primary_peak_changes.csv)
+
+The fixed repair control improved F1 by 0.009643. Locked fallback removed 0.006569 of that gain. The dual-axis selector changed candidate rankings under direct IR substitutions, but **released no secondary line** at the primary setting. A secondary operating point released six lines, all adding false positives. Vote and prior ranking on the same pool both gave higher primary F1 point estimates than the full policy. The two initialization seeds were inner selection options, not independent replications. [Full comparison](evidence/phyex-former-v2-20261216/tables/primary_summary.csv) · [Decisions](evidence/phyex-former-v2-20261216/tables/primary_paths.csv) · [Criteria](evidence/phyex-former-v2-20261216/tables/verdict.json)
+
+![Released spectra: suppression, recovery of an expert match and an extra false peak](evidence/phyex-former-v2-20261216/figures/fig3_spectra.png)
+
+The only new match missed by all three experts in the same view was at 988 cm⁻¹ in Baryte under Mask25. It appeared after a neighboring response was attenuated. The same reference identity already had expert support under Mask10. In a separate simulation using 160 review slots, ordering nonempty predictions by retrieval distance was expected to flag 117.07 misleading views versus 90.85 at random. This did not test human correction. [Review simulation](evidence/phyex-former-v2-20261216/tables/table4_review.csv)
+
+## Earlier peak-set study
 
 PSG groups measured Raman lines from up to 12 training species. A neural set decoder uses visible IR windows, line overlap and evidence shared across donors to predict a score, bounded position and nonnegative area for each group. A pseudo-Voigt profile adds each selected component subject to a check on the existing predicted peaks.
 
@@ -39,6 +49,12 @@ The primary setting is `fp130`. Degradation averages weight low-end masking of 1
 | DAPOM matched MLP policy | 0.21173 | 0.14575 | 0.12893 | 0.11386 | 284 | 564 |
 | DAPOM graph policy | 0.21173 | 0.14462 | 0.12892 | 0.11290 | 284 | 569 |
 | PSG, matched MLP and deterministic edits (each) | 0.21397 | 0.15175 | 0.12868 | 0.11822 | 291 | 550 |
+| PhyEx fixed repair control (P) | 0.21499 | 0.16139 | 0.12857 | 0.12744 | 308 | 539 |
+| Same-pool vote | 0.21217 | 0.15678 | 0.12858 | 0.12293 | 307 | 554 |
+| Same-pool prior | 0.21835 | 0.15732 | 0.12857 | 0.12336 | 307 | 552 |
+| PhyEx-Former v2 (F) | 0.21397 | 0.15482 | 0.12866 | 0.12045 | 300 | 543 |
+
+PhyEx v2 [Table 1 · performance](evidence/phyex-former-v2-20261216/tables/table1_performance.csv) · [Table 2 · contrasts](evidence/phyex-former-v2-20261216/tables/table2_paired.csv) · [Table 3 · edits](evidence/phyex-former-v2-20261216/tables/table3_edits.csv) · [Table 4 · simulated review](evidence/phyex-former-v2-20261216/tables/table4_review.csv)
 
 PSG [Table 1 · clean](evidence/physroute-psg-20261214/tables/Table1_clean.csv) · [Table 2 · degradation](evidence/physroute-psg-20261214/tables/Table2_degraded.csv) · [Table 3 · mechanisms](evidence/physroute-psg-20261214/tables/Table3_mechanism.csv) · [Table 4 · coverage and original-model transfer](evidence/physroute-psg-20261214/tables/Table4_coverage.csv)
 
@@ -50,18 +66,17 @@ DAPOM [Table 1 · clean](evidence/physroute-dapom-20261214/tables/Table1_clean.c
 
 ## External evidence
 
-The original [pre-specified evaluation](reports/table4-external.md) concerned S4_B10 against two local baseline reproductions. It supported a peak F1 gain at a union F1 of 0.10935. Joint improvement in whole-spectrum RMSE was unsupported. The archive was subsequently reused. Original PhysRoute achieved a **retrospective** F1 of 0.11227 on 303 species, 392 specimens and 734 observations at 532, 780 or 785 nm. The original rule produced identical spectra. A [sensitivity analysis](evidence/physroute-dapom-20261214/tables/SI_transfer305.csv) after two coordinate-order repairs included 305 species and gave 0.11473. Neither DAPOM nor PSG was deployed on these specimens.
+The original [pre-specified evaluation](reports/table4-external.md) concerned S4_B10 against two local baseline reproductions. It supported a peak F1 gain at a union F1 of 0.10935. Joint improvement in whole-spectrum RMSE was unsupported. The archive was subsequently reused. Original PhysRoute achieved a **retrospective** F1 of 0.11227 on 303 species, 392 specimens and 734 observations at 532, 780 or 785 nm. The original rule produced identical spectra. A [sensitivity analysis](evidence/physroute-dapom-20261214/tables/SI_transfer305.csv) after two coordinate-order repairs included 305 species and gave 0.11473. DAPOM, PSG and PhyEx v2 were not evaluated on these external specimens.
 
 ## Verify locally
 
-Run these commands from the repository root with Python 3.12 and assertions enabled. The first needs only the standard library and the CSV files. With dependencies installed, verify the archived counts, inner selection, reciprocal calibration and 22 tables from sealed spectra and archived controls. External rows retain their original denominators and retrospective status.
+Use Python 3.12 with assertions enabled, from the repository root. The first command needs only the standard library. The other checks reproduce the 64 inner checkpoint decisions, 96 threshold or fallback records, fixed repairs and 23 CSV tables including all four main tables.
 
 ```bash
-python -I -B evidence/physroute-psg-20261214/check_core.py
+python -I -B evidence/phyex-former-v2-20261216/score_replay.py
 python -m pip install -r requirements-replay.txt
-python -B evidence/physroute-psg-20261214/src/replay.py
-python -B evidence/physroute-psg-20261214/src/check_selection.py
-python -B evidence/physroute-psg-20261214/src/rescore_public.py
+python -B evidence/phyex-former-v2-20261216/check_selection.py
+python -B evidence/phyex-former-v2-20261216/replay.py spectra
 ```
 
-[Optional weight and figure replay](evidence/physroute-psg-20261214/README.md) covers three validation checkpoints and three refits. See the [publication scope](evidence/physroute-psg-20261214/PUBLICATION_SCOPE.json) and [earlier DAPOM replay](evidence/physroute-dapom-20261214/README.md). The public inputs support verification without the laboratory archives, historical baseline weights or remote infrastructure.
+[Optional CPU inference and figures](evidence/phyex-former-v2-20261216/README.md) · [Scope](evidence/phyex-former-v2-20261216/PUBLICATION_SCOPE.json) · [Earlier PSG replay](evidence/physroute-psg-20261214/README.md) · [Seven actions](evidence/physroute-dapom-20261214/README.md) · [Original model](reports/physroute-former.md). The snapshot supports verification using archived candidates, not an end-to-end refit from raw measurements.

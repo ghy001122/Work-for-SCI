@@ -1,0 +1,38 @@
+{
+  "role": "train0",
+  "seed": 2026,
+  "lr": 0.001,
+  "epochs": 8,
+  "data": {
+    "role": "train0",
+    "species": 44,
+    "specimens": 85,
+    "rows": 1275,
+    "active_rows": 1115,
+    "legal": 23117,
+    "good": 1683,
+    "good_outside": 1517
+  },
+  "batch_specs": [
+    7,
+    29,
+    68,
+    109,
+    112,
+    138,
+    147,
+    153
+  ],
+  "batch_rows": 120,
+  "active_actions": 2155,
+  "positive_pairs": 753,
+  "loss": 3.9111080169677734,
+  "grad_norm": 2.2163174152374268,
+  "delta_l2": 0.2076438069343567,
+  "params": 45023,
+  "prior_gate_norm": 0.006928198505192995,
+  "device": "cuda",
+  "torch_version": "2.0.0+cu118",
+  "hardware": "Tesla V100-PCIE-32GB",
+  "reload": true
+}

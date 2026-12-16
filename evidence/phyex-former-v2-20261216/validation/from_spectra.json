@@ -1,0 +1,37 @@
+{
+  "mode": "spectra",
+  "sealed_files_verified": 24,
+  "repaired_or_retained_rows": 1600,
+  "table_rows": {
+    "by_fold.csv": 2016,
+    "by_half.csv": 4032,
+    "candidate_sources.csv": 33460,
+    "cost.csv": 8,
+    "decomposition.csv": 168,
+    "funnel.csv": 72,
+    "origin_edits.csv": 269,
+    "paired_species.csv": 13728,
+    "peak_mechanisms.csv": 48,
+    "peak_sources.csv": 6,
+    "peaks.csv": 15880,
+    "permutation_views.csv": 9600,
+    "permutations.csv": 72,
+    "review_assignment.csv": 15360,
+    "review_views.csv": 15360,
+    "species.csv": 42592,
+    "stage_funnel.csv": 753,
+    "table1_performance.csv": 504,
+    "table2_paired.csv": 3672,
+    "table3_edits.csv": 333,
+    "table4_review.csv": 1808,
+    "unique_peaks.csv": 3176,
+    "views.csv": 48000
+  },
+  "matched_csv": 23,
+  "matched_json": [
+    "full_precision.json",
+    "verdict.json"
+  ],
+  "grade_A": false,
+  "grade_B": false
+}

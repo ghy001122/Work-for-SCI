@@ -1,0 +1,5 @@
+panel,category,n,median_delta_f1,sample_id,species,condition,action,delta_f1,gain,loss,delta_fp,seal,row
+A,Outside the expert union,1,0.6666666666666666,pair-R050342,Baryte,mask25,suppress,0.6666666666666666,1.0,0.0,-2.0,pub3_0.npz,109.0
+B,Recovered expert match,9,0.2,pair-R040089,Epidote,mask10,add,0.2,1.0,0.0,0.0,pub3_0.npz,48.0
+C,Favorable secondary ADD,0,,,,,,,,,,,
+D,Loss or extra false peak,8,0.0,pair-R040019,Fluoro-richterite,mask10,add,0.0,0.0,0.0,1.0,pub3_0.npz,42.0

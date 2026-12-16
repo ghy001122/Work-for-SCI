@@ -1,0 +1,802 @@
+{
+  "(2026, 0.001, 2)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2026, 0.001, 4)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2026, 0.001, 6)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": -0.3631724715232849,
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.05176979882862236,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 1,
+        "net_tp": 2,
+        "edits": 6,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2026, 0.001, 8)": {
+    "points": {
+      "0": {
+        "mode": "cascade",
+        "tau": -0.49806129932403564,
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03702267429540156,
+        "deg_fp": 0.7992424242424242,
+        "outside3": 1,
+        "net_tp": 0,
+        "edits": 18,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.11239878570067251,
+      "deg_f1": 0.04031032247609787,
+      "deg_fp": 0.7263257575757577,
+      "outside3": 1,
+      "net_tp": 1,
+      "edits": 37,
+      "feasible": false
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": false,
+    "budget": "near"
+  },
+  "(2026, 0.0005, 2)": {
+    "points": {
+      "0": {
+        "mode": "cascade",
+        "tau": -1.2157437801361084,
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.040394857667584945,
+        "deg_fp": 0.8219696969696969,
+        "outside3": 1,
+        "net_tp": 0,
+        "edits": 18,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.11067142809096196,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.7291666666666667,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 30,
+      "feasible": false
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": false,
+    "budget": "near"
+  },
+  "(2026, 0.0005, 4)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2026, 0.0005, 6)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": -1.7316441535949707,
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04746539111512373,
+        "deg_fp": 0.5852272727272727,
+        "outside3": 1,
+        "net_tp": 2,
+        "edits": 9,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2026, 0.0005, 8)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": -1.326751708984375,
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.05176979882862236,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 1,
+        "net_tp": 2,
+        "edits": 6,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2027, 0.001, 2)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2027, 0.001, 4)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": -1.8344309329986572,
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04746539111512373,
+        "deg_fp": 0.5738636363636364,
+        "outside3": 1,
+        "net_tp": 2,
+        "edits": 8,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2027, 0.001, 6)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": -0.3263295888900757,
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.050958110516934045,
+        "deg_fp": 0.5681818181818182,
+        "outside3": 1,
+        "net_tp": 2,
+        "edits": 7,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2027, 0.001, 8)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": -0.09557926654815674,
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.05176979882862236,
+        "deg_fp": 0.5681818181818182,
+        "outside3": 1,
+        "net_tp": 2,
+        "edits": 8,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6723484848484849,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 17,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  },
+  "(2027, 0.0005, 2)": {
+    "points": {
+      "0": {
+        "mode": "cascade",
+        "tau": -1.2466562986373901,
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.04292011019283747,
+        "deg_fp": 0.8219696969696969,
+        "outside3": 1,
+        "net_tp": 0,
+        "edits": 18,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.0397027429211499,
+      "deg_fp": 0.7433712121212122,
+      "outside3": 2,
+      "net_tp": 2,
+      "edits": 35,
+      "feasible": false
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": false,
+    "budget": "near"
+  },
+  "(2027, 0.0005, 4)": {
+    "points": {
+      "0": {
+        "mode": "cascade",
+        "tau": -2.124493360519409,
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03689317416590144,
+        "deg_fp": 0.8068181818181818,
+        "outside3": 1,
+        "net_tp": 0,
+        "edits": 18,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.11817079147267825,
+      "deg_f1": 0.04119083815924514,
+      "deg_fp": 0.7405303030303031,
+      "outside3": 2,
+      "net_tp": 2,
+      "edits": 37,
+      "feasible": false
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": false,
+    "budget": "near"
+  },
+  "(2027, 0.0005, 6)": {
+    "points": {
+      "0": {
+        "mode": "cascade",
+        "tau": -1.6944615840911865,
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03702267429540156,
+        "deg_fp": 0.8219696969696969,
+        "outside3": 1,
+        "net_tp": 0,
+        "edits": 18,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": -1.5561254024505615,
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04746539111512373,
+        "deg_fp": 0.5738636363636364,
+        "outside3": 1,
+        "net_tp": 2,
+        "edits": 8,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.11809864140052818,
+      "deg_f1": 0.042824294572113314,
+      "deg_fp": 0.7234848484848485,
+      "outside3": 4,
+      "net_tp": 4,
+      "edits": 38,
+      "feasible": false
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": false,
+    "budget": "near"
+  },
+  "(2027, 0.0005, 8)": {
+    "points": {
+      "0": {
+        "mode": "base",
+        "tau": "+inf",
+        "clean_f1": 0.09586539246916605,
+        "deg_f1": 0.03534435261707989,
+        "deg_fp": 0.7727272727272727,
+        "outside3": 0,
+        "net_tp": 0,
+        "edits": 0,
+        "feasible": true,
+        "cal_half": 1,
+        "apply_half": 0
+      },
+      "1": {
+        "mode": "cascade",
+        "tau": "+inf",
+        "clean_f1": 0.14062897886427297,
+        "deg_f1": 0.04608798064680417,
+        "deg_fp": 0.5568181818181818,
+        "outside3": 0,
+        "net_tp": 1,
+        "edits": 5,
+        "feasible": true,
+        "cal_half": 0,
+        "apply_half": 1
+      }
+    },
+    "pooled": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6609848484848485,
+      "outside3": 0,
+      "net_tp": -1,
+      "edits": 15,
+      "feasible": true
+    },
+    "base": {
+      "clean_f1": 0.1182471856667195,
+      "deg_f1": 0.03882222723800264,
+      "deg_fp": 0.6590909090909091,
+      "outside3": 0,
+      "net_tp": 0,
+      "edits": 0,
+      "feasible": true
+    },
+    "feasible": true,
+    "budget": "near"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "PhyEx-Former v2",
+  "date": "2026-12-16",
+  "source": "runs/PhyEx-Former-v2",
+  "upstream": "551b50a36164e97905d125b6d9f269b1ff97b4b0",
+  "protocol": "phyex_v2_singlerun_1",
+  "evaluation": "Species-disjoint internal development, 88 species / 160 specimens; 640 degradation views, not independent specimens. No new external evaluation.",
+  "primary": "fp130/near",
+  "decision": "Neither A nor B; retain PhysRoute-Former. Secondary head made zero primary edits.",
+  "includes": [
+    "All eight original sealed files with the remaining 16 sealed assets, role and calibration records, inner and formal ledgers, figures and reports.",
+    "Two validation checkpoints with their validation inputs, two refits, ordinary and intervention predictions, all four formal folds with trial features.",
+    "Selection and calibration replay from recorded choices and per-view sufficient statistics. Frozen response repair and measured-segment rescoring. CPU inference with archived candidate pools."
+  ],
+  "excludes": [
+    "Raw instrument archives and credentials; compute and transfer scripts; historical full training environments and optimizer states.",
+    "Full training caches and targets, unselected checkpoint binaries, original calibration tensors, and any external data release from this round."
+  ],
+  "adaptations": [
+    "Public paths and scratch output for score_summary, score, plot; score_replay prints its receipt without rewriting the archive.",
+    "Queue utility is the unchanged inclusion function and its constants, without the historical driver. Public train loader uses weights_only=True.",
+    "Derived calibration_frames is computed from frozen pubcal tensors, saved scores and the original calibration_frame; excludes F on fold 0 (base).",
+    "primary_* CSV tables are derived navigation extracts. New wrappers and validation receipts belong to the public snapshot."
+  ],
+  "inherited": "inherited_inputs.csv",
+  "manifest": "artifact_manifest.csv"
+}

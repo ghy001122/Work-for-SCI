@@ -32,3 +32,7 @@ evidence/physroute-dapom-20261214/figures/*.svg whitespace=cr-at-eol,-blank-at-e
 evidence/physroute-psg-20261214/** -text whitespace=cr-at-eol
 evidence/physroute-psg-20261214/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
 evidence/physroute-psg-20261214/tables/*.gz binary
+
+# Preserve the PhyEx v2 seal, Windows line endings and numerical ledgers.
+evidence/phyex-former-v2-20261216/** -text whitespace=cr-at-eol
+evidence/phyex-former-v2-20261216/figures/*.svg whitespace=cr-at-eol,-blank-at-eol

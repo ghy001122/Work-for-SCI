@@ -16,6 +16,14 @@ RPA 的重度遮挡实验显示，修复幅度触界不足以恢复检峰。本�
 
 [模块与论文出处](../evidence/physroute-former-20261213/PROTOCOL.md) · [实际架构](../evidence/physroute-former-20261213/figures/Fig1.svg) · [检索与幅度交互](../evidence/physroute-former-20261213/tables/cross_effects.csv) · [路由实测](../evidence/physroute-former-20261213/tables/routing_effects.csv)
 
+## PhyEx-Former v2：能否在保留锚谱时恢复几条漏峰
+
+原版选择一条完整谱。PSG 表明其他供体在目标位置附近有峰，不等于该峰能安全地加入预测。PhyEx 将这一过程拆成固定修复与神经选择两步。先按 D 的距离分位选择高一致性补线或孤立响应抑制，再给未被改动的谱生成非负试谱。先重检，只有全轴旧峰仍在且仅多一个合规峰的提案才能进入二级选择。
+
+二级以“供体 × 峰族”为轴，在每个供体中编码相隔超过 16 cm⁻¹ 的伴随峰，再用不同供体的支持与可观测反例形成差分。背景先验比较候选供体与合法训练库的出现率。局部 IR 仅在有连续观测支持时提供信息，不能把 IR 缺测当作 Raman 峰不存在。网络对同一标本五视图进行分组监督，输出有益、有害与中性的排序分数。主档的正式增量只来自一级，二级的实验依据限于排序变化。
+
+[整体架构](../evidence/phyex-former-v2-20261216/figures/fig1_architecture.png) · [方法、先验及迁移来源](../evidence/phyex-former-v2-20261216/reports/METHODS.md) · [网络源码](../evidence/phyex-former-v2-20261216/PhyExV2/kit/phyex.py) · [从候选到发布](../reports/phyex-former-v2.md)
+
 ## 跨供体峰集合生成怎样补充整谱选择
 
 原版只能在 D、R1、R2 中选一整条谱。PSG 检验三者共同遗漏的峰是否能从其他训练种的实测谱线补回。它从共同可见 IR 区间选取全局和局部供体。峰集合注意力同时使用局部 IR 窗口、峰距、谱线重叠和共享供体。模型预测存在分数、受限峰位和非负面积，以固定宽度的伪 Voigt 核写回原谱，并对原有预测峰逐一检查。

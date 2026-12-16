@@ -1,0 +1,18 @@
+{
+  "verified_files": 24,
+  "torch": "2.5.1+cpu",
+  "inner": {
+    "1": {
+      "rows": 195,
+      "max_abs_cpu_gpu_error": 1.0728836059570312e-06
+    },
+    "2": {
+      "rows": 205,
+      "max_abs_cpu_gpu_error": 7.152557373046875e-07
+    }
+  },
+  "ordinary": 800,
+  "paired_IR_forward": 4800,
+  "checked_outputs": 28800,
+  "max_abs_score_error": 0.0
+}

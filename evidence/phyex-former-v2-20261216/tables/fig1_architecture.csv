@@ -1,0 +1,13 @@
+stage,step,label,detail
+1,1,Measured IR,"1,814 grid points + mask / One input view at a time"
+1,2,Three experts,"D, R1, R2 from fit-only donors / Frozen background included"
+1,3,PhysRoute-Former,OSA-Conformer · PO-FiLM / SA-Delta · HBEGA
+1,4,R  /  original prediction,One selected 625-point curve / D-distance percentile u
+2,1,P  /  fixed repair,u ≤ 0.25: pair-supported ADD / u ≥ 0.75: attenuate up to 20%
+2,2,Eligibility,Lock any first-stage change / Only unchanged rows proceed
+2,3,Fit-bank evidence,≤12 donors × ≤24 families / Support vs. measured absence
+2,4,Trial spectra,Nonnegative pseudo-Voigt / One new peak; retain old peaks
+3,1,IR query,Global patches + measured / local window (±24 cm⁻¹)
+3,2,Dual-axis Transformer,Companions >16 cm⁻¹ away / Support − gated negatives
+3,3,Set choice + KEEP,Trial effects + gated prior / One score per eligible proposal
+3,4,F  /  released spectrum,"Opposite-half mode and cut / R, fixed repair or one ADD"

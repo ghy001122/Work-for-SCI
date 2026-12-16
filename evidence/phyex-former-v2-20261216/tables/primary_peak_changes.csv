@@ -1,0 +1,12 @@
+fold,half,sample_id,species,condition,ref,D,R1,R2,R,P,L,F,gained,lost,outside,action,category,added_centre,withdrawn_position,seal,row
+3,0,pair-R040036,Baryte,mask10,988,,994.0,994.0,,994.0,994.0,994.0,1,0,0,add,existing_expert_response,994.0,,pub3_0.npz,44
+3,0,pair-R040089,Epidote,mask10,1090,,1092.0,1092.0,,1092.0,1092.0,1092.0,1,0,0,add,existing_expert_response,1092.0,,pub3_0.npz,48
+3,0,pair-R040092,Epidote,mask10,1086,,1092.0,1092.0,,1092.0,1092.0,1092.0,1,0,0,add,existing_expert_response,1092.0,,pub3_0.npz,49
+3,0,pair-R050064,Epidote,mask10,1088,,1092.0,1092.0,,1092.0,1092.0,1092.0,1,0,0,add,existing_expert_response,1092.0,,pub3_0.npz,58
+3,0,pair-R050303,Epidote,mask10,1084,,1084.0,1084.0,,1084.0,1084.0,1084.0,1,0,0,add,existing_expert_response,1084.0,,pub3_0.npz,67
+3,0,pair-R050342,Baryte,mask10,988,,994.0,994.0,,994.0,994.0,994.0,1,0,0,add,existing_expert_response,994.0,,pub3_0.npz,69
+3,0,pair-R050375,Baryte,mask10,990,,994.0,994.0,,994.0,994.0,994.0,1,0,0,add,existing_expert_response,994.0,,pub3_0.npz,71
+3,0,pair-R050342,Baryte,mask25,988,,,,,988.0,988.0,988.0,1,0,1,suppress,suppression_reveal,,,pub3_0.npz,109
+3,1,pair-R050384,Cuprite,snr20,216,,220.0,,220.0,,,,0,1,0,suppress,,,220.0,pub3_0.npz,153
+3,0,pair-R050396,Pectolite,snr20,972,974.0,974.0,,,972.0,972.0,972.0,1,0,0,add,existing_expert_response,972.0,,pub3_0.npz,154
+3,0,pair-R060101,Pectolite,snr20,976,974.0,974.0,,,974.0,974.0,974.0,1,0,0,add,existing_expert_response,974.0,,pub3_0.npz,158

@@ -1,0 +1,35 @@
+command ['train.py', 'inner', '1'] torch 2.0.0+cu118 device cuda
+{'role': 'train1', 'species': 44, 'specimens': 81, 'rows': 1215, 'active_rows': 1098, 'legal': 22997, 'good': 2247, 'good_outside': 2145}
+first_update {'role': 'train1', 'seed': 2026, 'lr': 0.001, 'epochs': 8, 'data': {'role': 'train1', 'species': 44, 'specimens': 81, 'rows': 1215, 'active_rows': 1098, 'legal': 22997, 'good': 2247, 'good_outside': 2145}, 'batch_specs': [39, 63, 64, 66, 104, 130, 150, 159], 'batch_rows': 120, 'active_actions': 2135, 'positive_pairs': 1095, 'loss': 3.9515833854675293, 'grad_norm': 1.7557201385498047, 'delta_l2': 0.20838265120983124, 'params': 45023, 'prior_gate_norm': 0.006928162649273872, 'device': 'cuda', 'torch_version': '2.0.0+cu118', 'hardware': 'Tesla V100-PCIE-32GB', 'reload': True}
+train1 2026 0.001 {'epoch': 1, 'steps': 11, 'mean_batch_loss': 3.6384666671185157, 'positive_pairs': 8232, 'max_grad_norm': 3.1244473457336426, 'seconds': 0.885150134563446}
+train1 2026 0.001 {'epoch': 2, 'steps': 11, 'mean_batch_loss': 3.3123419954122246, 'positive_pairs': 8232, 'max_grad_norm': 2.286569356918335, 'seconds': 0.40308868885040283}
+train1 2026 0.001 {'epoch': 3, 'steps': 11, 'mean_batch_loss': 3.229624322354718, 'positive_pairs': 8232, 'max_grad_norm': 2.0015063285827637, 'seconds': 0.3991701602935791}
+train1 2026 0.001 {'epoch': 4, 'steps': 11, 'mean_batch_loss': 3.172586146713355, 'positive_pairs': 8232, 'max_grad_norm': 5.9385600090026855, 'seconds': 0.4012722074985504}
+train1 2026 0.001 {'epoch': 5, 'steps': 11, 'mean_batch_loss': 3.1334862717030534, 'positive_pairs': 8232, 'max_grad_norm': 2.440105676651001, 'seconds': 0.4009747952222824}
+train1 2026 0.001 {'epoch': 6, 'steps': 11, 'mean_batch_loss': 3.063001793459816, 'positive_pairs': 8232, 'max_grad_norm': 7.074546813964844, 'seconds': 0.41616277396678925}
+train1 2026 0.001 {'epoch': 7, 'steps': 11, 'mean_batch_loss': 3.01045074183366, 'positive_pairs': 8232, 'max_grad_norm': 5.042313098907471, 'seconds': 0.39973948895931244}
+train1 2026 0.001 {'epoch': 8, 'steps': 11, 'mean_batch_loss': 2.947269009302066, 'positive_pairs': 8232, 'max_grad_norm': 4.983290195465088, 'seconds': 0.40688203275203705}
+train1 2026 0.0005 {'epoch': 1, 'steps': 11, 'mean_batch_loss': 3.803887794546063, 'positive_pairs': 8232, 'max_grad_norm': 3.323467493057251, 'seconds': 0.40945857763290405}
+train1 2026 0.0005 {'epoch': 2, 'steps': 11, 'mean_batch_loss': 3.4645746694168786, 'positive_pairs': 8232, 'max_grad_norm': 2.6565189361572266, 'seconds': 0.40030454099178314}
+train1 2026 0.0005 {'epoch': 3, 'steps': 11, 'mean_batch_loss': 3.320908457262849, 'positive_pairs': 8232, 'max_grad_norm': 1.943710446357727, 'seconds': 0.4165942668914795}
+train1 2026 0.0005 {'epoch': 4, 'steps': 11, 'mean_batch_loss': 3.2526145130060637, 'positive_pairs': 8232, 'max_grad_norm': 4.93809175491333, 'seconds': 0.40451645851135254}
+train1 2026 0.0005 {'epoch': 5, 'steps': 11, 'mean_batch_loss': 3.215919850393715, 'positive_pairs': 8232, 'max_grad_norm': 2.164504051208496, 'seconds': 0.3983075022697449}
+train1 2026 0.0005 {'epoch': 6, 'steps': 11, 'mean_batch_loss': 3.181982908263824, 'positive_pairs': 8232, 'max_grad_norm': 6.1683878898620605, 'seconds': 0.4031888246536255}
+train1 2026 0.0005 {'epoch': 7, 'steps': 11, 'mean_batch_loss': 3.1435891466878196, 'positive_pairs': 8232, 'max_grad_norm': 4.71730899810791, 'seconds': 0.40032362937927246}
+train1 2026 0.0005 {'epoch': 8, 'steps': 11, 'mean_batch_loss': 3.0939617782803004, 'positive_pairs': 8232, 'max_grad_norm': 4.599863529205322, 'seconds': 0.4039670377969742}
+train1 2027 0.001 {'epoch': 1, 'steps': 11, 'mean_batch_loss': 3.5917737233578286, 'positive_pairs': 8232, 'max_grad_norm': 2.9227678775787354, 'seconds': 0.39921727776527405}
+train1 2027 0.001 {'epoch': 2, 'steps': 11, 'mean_batch_loss': 3.252716348589071, 'positive_pairs': 8232, 'max_grad_norm': 2.3284735679626465, 'seconds': 0.39494065940380096}
+train1 2027 0.001 {'epoch': 3, 'steps': 11, 'mean_batch_loss': 3.187675307049137, 'positive_pairs': 8232, 'max_grad_norm': 2.057718515396118, 'seconds': 0.4063745439052582}
+train1 2027 0.001 {'epoch': 4, 'steps': 11, 'mean_batch_loss': 3.144173974178633, 'positive_pairs': 8232, 'max_grad_norm': 2.960481643676758, 'seconds': 0.3956596106290817}
+train1 2027 0.001 {'epoch': 5, 'steps': 11, 'mean_batch_loss': 3.081115865688977, 'positive_pairs': 8232, 'max_grad_norm': 4.302392959594727, 'seconds': 0.40722571313381195}
+train1 2027 0.001 {'epoch': 6, 'steps': 11, 'mean_batch_loss': 3.016403395627223, 'positive_pairs': 8232, 'max_grad_norm': 5.148220062255859, 'seconds': 0.3932304382324219}
+train1 2027 0.001 {'epoch': 7, 'steps': 11, 'mean_batch_loss': 2.9724621351406912, 'positive_pairs': 8232, 'max_grad_norm': 4.279038429260254, 'seconds': 0.40294860303401947}
+train1 2027 0.001 {'epoch': 8, 'steps': 11, 'mean_batch_loss': 2.929459533493293, 'positive_pairs': 8232, 'max_grad_norm': 3.6167540550231934, 'seconds': 0.3944435119628906}
+train1 2027 0.0005 {'epoch': 1, 'steps': 11, 'mean_batch_loss': 3.7114588708300955, 'positive_pairs': 8232, 'max_grad_norm': 3.1327078342437744, 'seconds': 0.39731529355049133}
+train1 2027 0.0005 {'epoch': 2, 'steps': 11, 'mean_batch_loss': 3.374440466835936, 'positive_pairs': 8232, 'max_grad_norm': 2.6570732593536377, 'seconds': 0.4069176912307739}
+train1 2027 0.0005 {'epoch': 3, 'steps': 11, 'mean_batch_loss': 3.255807358740345, 'positive_pairs': 8232, 'max_grad_norm': 1.7196784019470215, 'seconds': 0.39137157797813416}
+train1 2027 0.0005 {'epoch': 4, 'steps': 11, 'mean_batch_loss': 3.2098590311609985, 'positive_pairs': 8232, 'max_grad_norm': 2.97981333732605, 'seconds': 0.41081826388835907}
+train1 2027 0.0005 {'epoch': 5, 'steps': 11, 'mean_batch_loss': 3.1867915790547845, 'positive_pairs': 8232, 'max_grad_norm': 3.4982051849365234, 'seconds': 0.39983734488487244}
+train1 2027 0.0005 {'epoch': 6, 'steps': 11, 'mean_batch_loss': 3.1543871523818496, 'positive_pairs': 8232, 'max_grad_norm': 2.3338496685028076, 'seconds': 0.4043094962835312}
+train1 2027 0.0005 {'epoch': 7, 'steps': 11, 'mean_batch_loss': 3.114449369454721, 'positive_pairs': 8232, 'max_grad_norm': 2.793158769607544, 'seconds': 0.4275180548429489}
+train1 2027 0.0005 {'epoch': 8, 'steps': 11, 'mean_batch_loss': 3.0567732490178, 'positive_pairs': 8232, 'max_grad_norm': 2.6030311584472656, 'seconds': 0.40077003836631775}
