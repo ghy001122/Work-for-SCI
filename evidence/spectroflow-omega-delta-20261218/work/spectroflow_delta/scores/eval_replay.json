@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "G1–4, from observation, matching, shift and retrieval ledgers. No refit or arm selection.",
+  "measurements": 34,
+  "max_abs_error": 5.551115123125783e-17,
+  "exact": 21,
+  "per_observation_assignments": "Checked for all methods against every TP, unmatched peak count, gain, loss and retention.",
+  "source_locator_max_error": 0,
+  "main_goals_checked_separately": true
+}

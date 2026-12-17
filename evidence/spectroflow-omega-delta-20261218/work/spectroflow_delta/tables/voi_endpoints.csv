@@ -1,0 +1,13 @@
+metric,value,source,row_key,column,denominator,track,comparator
+voi10_vs_risk,0.0013430485502344547,tables/voi_paired.csv,global_vs_distance_10,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,distance
+voi10_vs_random,0.002555379706084465,tables/voi_paired.csv,global_vs_random_10,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,random
+voi10_vs_few,-0.002710396431527512,tables/voi_paired.csv,global_vs_few_10,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,few
+voi25,0.16672028754893525,tables/voi.csv,global_triage_four_25,f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,absolute
+voi25_fp_delta,29.75,tables/voi.csv,global_triage_four_25,delta_total_fp,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,random
+voi25_fp_upper95,53.35660993469241,tables/voi.csv,global_triage_four_25,delta_total_fp_hi,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,random
+voi25_vs_risk,-0.0027993910486945883,tables/voi_paired.csv,global_vs_distance_25,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,distance
+voi25_vs_random,-0.002988785955016421,tables/voi_paired.csv,global_vs_random_25,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,random
+voi25_vs_few,-0.01075911545998462,tables/voi_paired.csv,global_vs_few_25,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,few
+voi50_vs_risk,-0.005417209149600144,tables/voi_paired.csv,global_vs_distance_50,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,distance
+voi50_vs_random,-0.00656339942485093,tables/voi_paired.csv,global_vs_random_50,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,random
+voi50_vs_few,-0.01680629343296003,tables/voi_paired.csv,global_vs_few_50,delta_f1,88 species / 160 specimens / 640 views,strict_simulated_reacquisition,few

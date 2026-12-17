@@ -1,0 +1,122 @@
+{
+  "rebuilt": true,
+  "from_locked_spectra": true,
+  "seconds": 312.6550078999717,
+  "commands": [
+    {
+      "command": "omega_validation.py",
+      "exit": 0,
+      "seconds": 18.567849999992177
+    },
+    {
+      "command": "omega_g24_check.py",
+      "exit": 0,
+      "seconds": 10.777572499995586
+    },
+    {
+      "command": "omega_transfer.py",
+      "exit": 0,
+      "seconds": 9.66431849997025
+    },
+    {
+      "command": "omega_core.py score",
+      "exit": 0,
+      "seconds": 22.26018089998979
+    },
+    {
+      "command": "omega_g3.py score",
+      "exit": 0,
+      "seconds": 46.88186169997789
+    },
+    {
+      "command": "omega_g3_replay.py",
+      "exit": 0,
+      "seconds": 2.4536473999614827
+    },
+    {
+      "command": "omega_g3_bank.py score",
+      "exit": 0,
+      "seconds": 158.3620351999998
+    },
+    {
+      "command": "omega_voi.py score",
+      "exit": 0,
+      "seconds": 34.87069130002055
+    },
+    {
+      "command": "omega_voi.py replay",
+      "exit": 0,
+      "seconds": 1.7483639999991283
+    },
+    {
+      "command": "records.py",
+      "exit": 0,
+      "seconds": 3.320086799969431
+    },
+    {
+      "command": "fig1.py",
+      "exit": 0,
+      "seconds": 2.834919000044465
+    },
+    {
+      "command": "endpoints.py",
+      "exit": 0,
+      "seconds": 0.910961200017482
+    }
+  ],
+  "metrics": 46,
+  "max_unrounded_error": 0.0,
+  "exact": 46,
+  "unrounded_differences": {
+    "clean_f1": 0.0,
+    "top1": 0.0,
+    "clean_mfp": 0.0,
+    "deg_f1": 0.0,
+    "deg_mfp": 0.0,
+    "deg_fp": 0.0,
+    "mask25": 0.0,
+    "snr10": 0.0,
+    "clean_vs_S": 0.0,
+    "clean_vs_W": 0.0,
+    "clean_vs_Simple": 0.0,
+    "deg_vs_S": 0.0,
+    "deg_vs_W": 0.0,
+    "deg_vs_Simple": 0.0,
+    "stress_f1": 0.0,
+    "stress_fp": 0.0,
+    "stress_empty": 0.0,
+    "stress_mislead_vs_R2": 0.0,
+    "stress_vs_S": 0.0,
+    "stress_vs_W": 0.0,
+    "stress_vs_R2": 0.0,
+    "net_tp": 0.0,
+    "hard537": 0.0,
+    "shift_mae_diff": 0.0,
+    "shift_net_tp": 0.0,
+    "shift_release_unique": 0.0,
+    "ext303_f1": 0.0,
+    "ext303_vs_S": 0.0,
+    "ext303_net_tp": 0.0,
+    "ext303_edits": 0.0,
+    "ext305_f1": 0.0,
+    "ext305_vs_S": 0.0,
+    "ext305_net_tp": 0.0,
+    "ext305_edits": 0.0,
+    "voi25": 0.0,
+    "voi25_vs_random": 0.0,
+    "voi25_fp_delta": 0.0,
+    "voi25_fp_upper95": 0.0,
+    "voi10_vs_random": 0.0,
+    "voi10_vs_risk": 0.0,
+    "voi10_vs_few": 0.0,
+    "voi25_vs_risk": 0.0,
+    "voi25_vs_few": 0.0,
+    "voi50_vs_random": 0.0,
+    "voi50_vs_risk": 0.0,
+    "voi50_vs_few": 0.0
+  },
+  "numeric_goal_check": {
+    "exit_code": 1,
+    "rules": 46
+  }
+}

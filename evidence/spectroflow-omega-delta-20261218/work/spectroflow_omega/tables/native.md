@@ -1,0 +1,9 @@
+# Native CPU timing
+
+The first eight clean inputs of fold 0 took 2.076110 s in one batch (259.514 ms per input). The measured pass included IR retrieval against the fitted 66-species library, background, experts, family construction and unshifted trials (1.178569 s), physical features and three-seed proposal including quality modulation and rendering (0.874926 s), and three-seed arbitration through hard release (0.022616 s). Neural checkpoint I/O and initialization are included. The elapsed time includes incidental computation of W in the shared parent builder. No rendered lookup table, saved query candidate or precomputed query prediction supplied an input.
+
+One CPU process ran one batch without a warm-up. BLAS, OpenMP, and PyTorch intra-op and inter-op thread counts were set to one. The host was shared. The result is an amortized first-batch time, not an isolated single-query latency. Python imports and legacy module startup (4.492862 s) and initial IR loading, fitted library setup and donor-only risk reference (1.425977 s) were measured separately. Time from script entry to release was 7.994949 s. Interpreter startup, instrument acquisition, preprocessing before the archived normalized IR grid, scoring and the parity check are excluded.
+
+Fold 0 used recipe 1 and bias precision. The three seeds loaded 65,598 proposal, 5,670 arbitration and 1,686 quality parameters in total. Quality residuals were computed but ineligible for this recipe. These counts exclude the fitted donor library. The run matched 8/8 stored actions and 8/8 complete spectra exactly. Maximum absolute deviations were 0 for the release and 0 for S. Model and output files were unchanged.
+
+Run `python -B src/omega_native.py` from the Omega directory to obtain a new timing on the current host. Durations depend on hardware and contention.

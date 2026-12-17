@@ -1,8 +1,60 @@
 # 从红外谱预测未见矿物种的 Raman 谱
 
-[English overview](README.en.md) · [最新图文报告](reports/spectroflow-repair.md) · [四主表、三补表与五图](evidence/spectroflow-repair-20261216/README.md) · [研究沿革](docs/progress.md) · [数据来源](docs/data-and-evidence.md)
+[English overview](README.en.md) · [最新图文评审](reports/spectroflow-omega-delta.md) · [研究沿革](docs/progress.md) · [英文初稿](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md) · [表图、代码与复算](evidence/spectroflow-omega-delta-20261218/README.md)
 
-给定一件矿物的实测红外谱（IR），能找回同一标本的哪些 Raman 峰？如果 IR 缺失一段或混入噪声，哪些峰还找得到，代价是多少假峰？本项目从 [SpectroGen 复现](reports/spectrogen-v32.md)出发，用按物种隔离的实测数据检验这些问题。预测目标是**相对强度谱**，模型可使用查询 IR、有效掩码、坐标和相应训练库，不能用查询 Raman 或矿物名称选谱。
+一件矿物只有红外谱（IR），能预测同一标本的哪些 Raman 峰？当这件矿物所属的物种从未出现在训练库中，算法每找回一个峰，又要付出多少假峰？本项目从 [SpectroGen 复现](reports/spectrogen-v32.md)出发，用同标本实测配对回答这些问题。预测对象是相对强度谱，查询 Raman 和物种名称不参与推理。
+
+## 2026 年 12 月 18 日 · SpectroFlow Ω 与 Δ 已冻结
+
+**候选排序提高了，排第一的线却更容易选错。** 在 536 条同时有安全与不安全候选的退化视图中，将神经分数与物理分混合，视图内 AUC 由 0.6162 升到 0.6458，首选安全率从 26.32% 降到 23.04%。安全加线要求新增真实匹配、保住全部原命中且不增加假峰。按标本与波数去重后，Δ 比父谱 S **少覆盖 15 个真峰**，重复命中多 17 次，累计仅净增 2 次。
+
+[Ω](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/FINAL.md) 与 [Δ](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/FINAL.md) 分别通过 7/46、12/46 项主判，冲刺均为 0/8。保留原版 [PhysRoute-Former](reports/physroute-former.md) 的冻结版本。**论文建议聚焦在误报预算下，神经网络的候选排序如何转化为实际峰恢复。** 现有结果能解释收益和失败发生在哪些环节，尚不足以主张新网络全面优于强物理规则。
+
+| 同轨四折开发比较 | 正常宏 F1 | 退化宏 F1 | 退化 TP / FP | 三项误报上限 |
+|---|---:|---:|---:|:---:|
+| 平滑父谱 S | 0.230152 | 0.154303 | 291 / 569 | 未全过 |
+| 稳健专家 R2 | 0.202879 | 0.157903 | 299 / 603 | 未全过 |
+| 前轮神经编辑 Ω | 0.223947 | 0.151021 | 280 / 550 | 未全过 |
+| 同初始候选物理规则 Rule | 0.211591 | 0.153188 | 285 / 484 | 通过 |
+| 同动作谱仿射对照 Simple | 0.215799 | 0.140576 | 234 / 450 | 通过 |
+| **神经峰编辑 Δ** | **0.204029** | **0.157664** | **293 / 535** | **通过** |
+
+88 种、160 件、每件四种模拟退化，共 640 条视图。正常和退化宏假峰上限分别为 1.171、0.960，退化总假峰上限为 550。Ω、Δ 共用重建的供体和父谱。旧 Repair 的 Smooth 使用不同上游标定，比较请按轮次分开。[全精度主表](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/core.csv) · [物种配对区间](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/core_paired.csv) · [逐项判定](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/comparison.csv)
+
+- **收益归属**　Δ 比 S 新命中 42 次、丢失 40 次，少报 34 个假峰。相对 Rule，Δ 多 8 次真命中、多 51 个假峰，宏 F1 差 +0.004476，描述性 95% 区间 [−0.008117, +0.018677]。强噪声 SNR10 对 S 的增幅为 0.042916，对 Rule 仅 0.003724。
+- **为什么会失效**　大部分 AUC 提升来自排在第 11 位及以后的错误候选。正常谱被移除的 78 个检出中，27 个原本能匹配真峰。固定五动作，即使逐件知道检索答案，宏 Top-1 上限也只有 50.88%，低于 51.5% 门槛。[机制分析](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/README.md) · [逐峰核对](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/evidence/MECHANISM.md)
+- **外部证据**　303 种和 305 种是[嵌套回顾](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/external.csv)。[另登记的同档案 8 种 9 件](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/RESULTS.md)已按锁定协议评分一次，Δ 相对 S 为 −0.019444，只有两个物种的差值非零。无法据此证明跨站点泛化或等效。
+
+![混合排序、固定动作检索上限、训练侧可达性与补测上限](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/figures/preview.png)
+
+图 A 是混合分与物理分的实际配对差。图 B、C 中的空心点和图 D 的曲线用已知结果求上限，不能作为模型成绩。[英文解读与图源](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/SUPPLEMENT.md)
+
+## 评审阅读路线
+
+| 目的 | 建议阅读 |
+|---|---|
+| 理解问题和历次攻坚 | [研究背景](docs/background-and-methods.md) · [分阶段证据](docs/progress.md) · [数据来源](docs/data-and-evidence.md) · [物种隔离与评估](docs/study-protocol.md) |
+| 判断论文主张 | [最新综合报告](reports/spectroflow-omega-delta.md) · [Ω 英文稿](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/main.md) · [Ω 补充](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/supplement.md) · [Δ 英文稿](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md) · [锁后英文补充](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/SUPPLEMENT.md) |
+| 找源表和原图 | [十张主表、13 个分表](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/panels.csv) · [925 个数值位置](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/numbers.csv) · [Ω 图源](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/figures/) · [Δ 图源](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/figures/) · [补图](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/figures/) |
+| 对照实际算法 | [Ω 代码与锁](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/evidence/README.md) · [Δ 代码与锁](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/evidence/README.md) · [2×2 交叉回放](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/exchange.csv) · [原生耗时](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/native/README.md) |
+| 快速复算 | [公开复算指南](evidence/spectroflow-omega-delta-20261218/README.md) · [原复算回执](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/receipts/20261217T160623775988Z/verification.json) · [公开范围](evidence/spectroflow-omega-delta-20261218/PUBLICATION_SCOPE.json) · [文件清单](evidence/spectroflow-omega-delta-20261218/manifest.csv) |
+
+从仓库根目录运行。第一条只需 Python 3.12 标准库。完整检查使用 CPU，从已有特征、权重、封存谱和逐峰账开始。原性能验收器返回 1 表示未达标，复算驱动返回 0 表示结果可重现。
+
+~~~sh
+python -B -I -X utf8 evidence/spectroflow-omega-delta-20261218/check.py
+python -m pip install -r evidence/spectroflow-omega-delta-20261218/requirements-extra.txt
+python -B -I -X utf8 evidence/spectroflow-omega-delta-20261218/review.py --all
+~~~
+
+仅下载本轮目录的方法和不安装 PyTorch 的复算方案见[离线指南](evidence/spectroflow-omega-delta-20261218/README.md)。两份初稿共享数据，均为研究记录。公开快照未包含完整重训环境、隔离原始目标或未使用的新盲测集。
+
+## 此前工作与历史复算
+
+[基线](reports/spectrogen-v32.md) · [SpecBridge-X](reports/specbridgex-sprint1.md) · [V2](reports/specbridge-v2.md) · [PhySpec](reports/physpec-bridge.md) · [首次外部 Table 4](reports/table4-external.md) · [LogPhyMoE](reports/logphymoe-sprint.md) · [RPA](reports/rpa-former.md) · [三专家路由](reports/physroute-former.md) · [七动作](reports/physroute-dapom.md) · [PSG](reports/physroute-psg.md) · [PhyEx v2](reports/phyex-former-v2.md) · [SpectroFlow](reports/spectroflow.md) · [Repair](reports/spectroflow-repair.md)
+
+<details>
+<summary>展开截至 12 月 16 日的实验对照、原图与历史复算命令</summary>
 
 ## 2026 年 12 月 16 日 · SpectroFlow-Repair 已冻结
 
@@ -108,7 +160,7 @@ DAPOM 的[正常源表](evidence/physroute-dapom-20261214/tables/Table1_clean.cs
 | [首次外部验证](reports/table4-external.md) | 预先指定的 S4_B10 并集 F1 为 0.10935，相对复现的 B、B_G 分别高 0.05248、0.06856。两项 97.5% 配对区间下限均为正。 | 同一 RRUFF 档案的 303 个未见种、392 件、734 条观测。峰 F1 获支持，整谱 RMSE 未同时改善。 |
 | [原版 PhysRoute 回顾](evidence/physroute-dapom-20261214/tables/Table4_transfer.csv) | 同一共同队列并集 F1 为 0.11227，RMSE 0.14516，FP/谱 1.499。原版与旧规则同谱。 | 目标已揭盲。修复两件降序坐标后的 [305 种敏感性分析](evidence/physroute-dapom-20261214/tables/SI_transfer305.csv) 为 0.11473。DAPOM、PSG、PhyEx v2 均未进行新的外部评价。 |
 | [SpectroFlow 回顾](evidence/spectroflow-20261216/tables/external_scores.csv) | 303 个种的并集 F1 为 0.103859，低于 LogPhyMoE 的 0.114495。305 种敏感性结果为 0.106183，低于 R1 的 0.116607。 | 先冻结 394 件预测，再关联历史已揭盲目标。两个分母重叠，未新增独立验证。 |
-| [SpectroFlow-Repair 回顾](evidence/spectroflow-repair-20261216/tables/external_summary.md) | 两个嵌套队列为 0.115610 与 0.118295。全量选择 KEEP，所有预测均等于 Smooth。 |
+| [SpectroFlow-Repair 回顾](evidence/spectroflow-repair-20261216/tables/external_summary.md) | 两个嵌套队列为 0.115610 与 0.118295。全量选择 KEEP，所有预测均等于 Smooth。 | 同一档案回顾，不能把该结果归给编辑器。 |
 
 ## 从哪里开始
 
@@ -117,12 +169,12 @@ DAPOM 的[正常源表](evidence/physroute-dapom-20261214/tables/Table1_clean.cs
 | 数据从何而来，何谓“未见种” | [224 件／126 种的配对与分折](docs/data-and-evidence.md) · [评价协议与统计单位](docs/study-protocol.md) |
 | 研究如何从基线走到当前方法 | [背景与方法](docs/background-and-methods.md) · [分阶段结果](docs/progress.md) · [历史首页与原复算命令](HISTORY.md) |
 | 物理限制、神经网络和强规则分别起什么作用 | [原版三专家实验](reports/physroute-former.md) · [七动作检验](reports/physroute-dapom.md) · [跨供体峰集合生成](reports/physroute-psg.md) |
-| 本轮 SpectroFlow-Repair | [数值摘要](evidence/spectroflow-repair-20261216/RESULTS.md) · [图表和复算](evidence/spectroflow-repair-20261216/README.md) · [发布范围](evidence/spectroflow-repair-20261216/PUBLICATION_SCOPE.json) |
-| 上一轮 SpectroFlow 证据 | [复算入口](evidence/spectroflow-20261216/README.md) · [冻结索引](evidence/spectroflow-20261216/FROZEN.json) · [发布范围](evidence/spectroflow-20261216/PUBLICATION_SCOPE.json) |
+| SpectroFlow-Repair | [数值摘要](evidence/spectroflow-repair-20261216/RESULTS.md) · [图表和复算](evidence/spectroflow-repair-20261216/README.md) · [发布范围](evidence/spectroflow-repair-20261216/PUBLICATION_SCOPE.json) |
+| SpectroFlow 证据 | [复算入口](evidence/spectroflow-20261216/README.md) · [冻结索引](evidence/spectroflow-20261216/FROZEN.json) · [发布范围](evidence/spectroflow-20261216/PUBLICATION_SCOPE.json) |
 | PhyEx v2 四折证据 | [PhyEx 复算入口](evidence/phyex-former-v2-20261216/README.md) · [发布范围](evidence/phyex-former-v2-20261216/PUBLICATION_SCOPE.json) · [真实谱例](evidence/phyex-former-v2-20261216/figures/fig3_spectra.png) |
 | 复核历次实验 | [PSG 复算入口](evidence/physroute-psg-20261214/README.md) · [PSG 发布范围](evidence/physroute-psg-20261214/PUBLICATION_SCOPE.json) · [七动作复算](evidence/physroute-dapom-20261214/README.md) · [原版权重与回顾复算](evidence/physroute-former-20261213/README.md) |
 
-### 复核最新 SpectroFlow-Repair
+### 复核 SpectroFlow-Repair
 
 从仓库根目录运行下列命令。第一步只需 Python 标准库。后续使用数值依赖核对历史封存、内部逐峰评分和候选动作。另有五事件、补测队列及权重重放，见[分步复算与历史依赖](evidence/spectroflow-repair-20261216/README.md)。
 
@@ -134,7 +186,7 @@ python -B evidence/spectroflow-repair-20261216/src/rescore.py
 python -B evidence/spectroflow-repair-20261216/src/replay_menu.py
 ```
 
-### 复核上一轮 SpectroFlow
+### 复核 SpectroFlow
 
 在仓库根目录使用 Python 3.12。第一条命令只依赖标准库，核对公开文件、五项裁决及补测主点估计。安装下列数值依赖后可重检内部峰、复核物种区间与补测模拟。冻结权重重放另需 CPU 版 PyTorch，详见[分步指南](evidence/spectroflow-20261216/README.md)。
 
@@ -149,3 +201,5 @@ python -B evidence/spectroflow-20261216/src/replay_voi.py
 前一轮 PhyEx v2 的内选、标定和固定修复重建仍可按[原复算说明](evidence/phyex-former-v2-20261216/README.md)单独核对。
 
 仓库提供按阶段固定的研究证据、分析代码和派生输入。完整仪器档案、旧基线训练权重和全套训练环境留在原工作区。数据与代码来源见[归属说明](docs/data-and-evidence.md)。
+
+</details>

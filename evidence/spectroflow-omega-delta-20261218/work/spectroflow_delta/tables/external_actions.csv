@@ -1,0 +1,7 @@
+repaired,action,tp,fp,n_ref,gain,loss,retained,d_fp,changed,changed_detected
+False,0,278,619,3648,0,0,278,0,0,0
+False,1,50,257,946,0,30,50,-88,120,118
+False,2,26,111,273,11,0,15,47,58,58
+False,3,22,54,325,5,5,17,-2,30,30
+False,4,0,4,10,0,0,0,4,2,2
+True,0,5,2,11,0,0,5,0,0,0

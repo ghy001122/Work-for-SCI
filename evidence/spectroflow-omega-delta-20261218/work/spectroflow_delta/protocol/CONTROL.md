@@ -1,0 +1,5 @@
+# Same-menu comparator locked before inner selection
+
+The final primary Simple comparator is the original Ω SimpleArbiter. It is fitted to the actual five choices of each neural ensemble on training-side OOF inputs. It is an affine rule over the same posteriors, current peak count and edits. For the selected Delta recipe only, 127 preassigned offsets including direct compete under the same budget and objective. Its generator, slot validity and released spectra per slot are identical to Delta. Rule is the separately named deterministic physical comparator over the same initial peak pool, without trained candidate scores. It may form different slots. Both controls are always reported. No use of historical or formal results to choose between them.
+
+The neural recipe has three training configurations and 127 cuts each. The same-slot comparator has 127 offsets conditional on the selected recipe. The no-network ranking has 127 cuts. These match the readout search budgets, not the total fitting costs.

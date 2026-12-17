@@ -1,8 +1,8 @@
 # 研究进程与主张状态
 
-更新于 2026-12-16。**SpectroFlow-Repair 已完成并冻结。保留 Smooth 和强规则作为论文关键对照。** 旧系统的零检出谱减少 42 条，网络相对自身底谱新增 3 个匹配、丢失 2 个、多报 20 个假峰。外部全量选择 KEEP。当前证据支持解释峰恢复的条件、误报代价和候选排序局限，无法确认新增网络带来稳定优势。英文初稿及结果表已形成，仓库公开研究证据和表图，不含全文。
+更新于 2026-12-18。**Ω、Δ 和锁定后的诊断均已结束。保留原版 PhysRoute-Former。** 两轮各有 46 个主判，Ω 通过 7 个，Δ 通过 12 个。Δ 四退化对父谱 S 净增 2 次真匹配，按标本与参考波数去重后少覆盖 15 个峰。排序、首选和实收的差距是目前论文证据最完整的部分。新种试验已完成一次，所有已评分队列之后只能用于回顾。
 
-[本轮评审报告](../reports/spectroflow-repair.md) · [主张与证据](../evidence/spectroflow-repair-20261216/claims.csv) · [结果和复算](../evidence/spectroflow-repair-20261216/README.md) · [上一轮报告](../reports/spectroflow.md) · [首次外部验证](../reports/table4-external.md)
+[综合评审与写作边界](../reports/spectroflow-omega-delta.md) · [逐项判断](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/comparison.csv) · [英文主稿](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md) · [英文补充](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/SUPPLEMENT.md) · [表图和复算](../evidence/spectroflow-omega-delta-20261218/README.md) · [上一次 Repair](../reports/spectroflow-repair.md) · [首次外部 Table 4](../reports/table4-external.md)
 
 ## 阶段演进
 
@@ -42,9 +42,15 @@
 | 2026-12-16 · 峰恢复机制 | 三专家全漏 537 个身份中，403 个可达、5 个排第一、1 个最终恢复。两次损失都来自低于保护线的匹配。 | [五事件](../evidence/spectroflow-repair-20261216/tables/event_probe.md) · [候选](../evidence/spectroflow-repair-20261216/tables/menu.csv) |
 | 2026-12-16 · 尺度与条件生成 | 7,169 个有支持候选的平均原始成功概率从 72.33% 调整到 10.61%，实测 11.20%。固定 208 提案两种流各净增 3，回归净增 9。 | [校准与固定提案](../evidence/spectroflow-repair-20261216/tables/g3_notes.md) |
 | 2026-12-16 · 压力、外部与补测 | 四类压力 0.172317。外部 303/305 种均为 Smooth 输出。恢复四分之一完整 IR 时新排序相对随机 −0.004397。 | [压力与外部](../evidence/spectroflow-repair-20261216/tables/paper_S3.csv) · [补测](../evidence/spectroflow-repair-20261216/tables/voi_note.md) |
+| 2026-12-17 · SpectroFlow-Ω | 三轮内选、四折、部署和三个种子完成。相对同轨 S 新增 4、丢失 15、FP 减少 19。主判 7/46。 | [Ω 原判](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/FINAL.md) · [选择](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/tables/selection_feasibility.csv) · [原稿](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/main.md) |
+| 2026-12-17 · SpectroFlow-Δ | 三配方共 99 次神经拟合，3,175 条内选记录。正常 0.204029，四退化 0.157664，主判 12/46。对 Rule 多 8 TP、51 FP。 | [Δ 原判](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/FINAL.md) · [源表](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/core.csv) · [配对](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/core_paired.csv) |
+| 2026-12-17 · 同档案新种 | 与旧的 303/305 种嵌套回顾分开。8 种 9 件、45 个峰按原协议评分一次。Δ 对 S 的 F1 差 −0.019444，1 种提高、6 种持平、1 种下降。 | [登记](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/PROTOCOL.md) · [事件](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/UNBLIND_EVENT.json) · [实测](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/RESULTS.md) |
+| 2026-12-17 · 锁后机制分解 | 536 条可判别视图上，混合相对物理分 AUC +0.029612，首选安全率 −0.032813。固定五动作检索宏上限 50.8772%，低于预定 51.5%。 | [解释](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/README.md) · [分段](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/ranking_depth.csv) · [检索](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/gallery_check/check.csv) |
+| 2026-12-18 · 冻结交付 | 复算两轮 92 个主判值，最大绝对差不超过 1.57×10⁻¹³。两个算法未过验收，停止扩网。 | [交付](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/DELIVERY.md) · [复算回执](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/receipts/20261217T160623775988Z/verification.json) · [表内数值](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/numbers.csv) |
 
 ## 后续扩展如何影响论文结论
 
+- 研究版本与文章重点分开。保留原三专家系统，Δ 稿可直接承载误报预算下的峰恢复分析。Δ 相对 S 在 SNR10 提高 0.042916，相对 Rule 提高 0.003724，后者区间跨零。不能把指定条件的系统改善全归给神经排序。历史 537 个全漏身份与本轮同轨 541 个身份分列。[逐峰证据](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/evidence/MECHANISM.md) · [各条件与种子](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/seed_evidence/README.md)
 - SpectroFlow-Repair 相对旧系统的退化 F1 差为 +0.009681，删去折 3 后为 −0.010485。相对 Smooth 为 −0.001939，去掉折 2 后为 +0.000173。保留全部折和内选后的真实回退，不以固定探针、种子或已披露外部成绩换主方法。[29 项判定](../evidence/spectroflow-repair-20261216/tables/targets.csv) · [完整数字](../evidence/spectroflow-repair-20261216/RESULTS.md)
 
 - SpectroFlow 的生成器在相同提案上有局部修复能力。诊断回放产生 728 个假峰，超过 560 个上限。内选实际采用物理投影或模板。保留所有失败折和已选动作，补测主点估计仅支持限定预算下的软件模拟。[完整数字](../evidence/spectroflow-20261216/RESULTS.md)

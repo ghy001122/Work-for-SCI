@@ -1,0 +1,7 @@
+scope,event,source,views,species,rule_did_not_match,also_no_shift,additional
+clean,gain,cluster,7,4,4,6,0
+clean,gain,smoothed_IR,1,1,1,1,0
+clean,loss,parent,27,19,22,0,0
+degraded,gain,cluster,40,21,13,38,7
+degraded,gain,smoothed_IR,2,2,2,2,0
+degraded,loss,parent,40,21,29,0,0

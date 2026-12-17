@@ -1,0 +1,13 @@
+{
+  "event_id": "70d020ae-48e6-4b9f-b7dc-b6aaf8906cd0",
+  "event_sequence": 1,
+  "old_geometry": "physpec_bridge.geometry.Truth",
+  "compared": "Frozen predictions, all observations and peak identities, seven overall macros, raw counts, paired primary contrast and exact test",
+  "n_species": 8,
+  "n_models": 7,
+  "n_observations": 9,
+  "n_reference_peaks": 45,
+  "counts_and_peak_matches_identical": true,
+  "maximum_absolute_numeric_difference": 2.7755575615628914e-17,
+  "primary_delta": -0.019444444444444438
+}

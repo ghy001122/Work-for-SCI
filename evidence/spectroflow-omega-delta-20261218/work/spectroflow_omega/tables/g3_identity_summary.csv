@@ -1,0 +1,16 @@
+denominator,fold,n,views,specimens,species,S,omega,omega_only,S_only,both,untouched,recovered_specimens,recovered_species,gross_view_hits,reachable,preselected,reachable_new_over_S,preselected_new_over_S,first_reg,unique_over_all_templates,row_key
+historical,all,537,2148,141,82,9,9,0,0,9,528,8,6,10,427,56,418,47,43,0,historical|all
+historical,0,171,684,39,22,7,7,0,0,7,164,6,4,8,138,23,131,16,19,0,historical|0
+historical,1,115,460,32,19,0,0,0,0,0,115,0,0,0,89,7,89,7,4,0,historical|1
+historical,2,95,380,34,20,0,0,0,0,0,95,0,0,0,78,11,78,11,8,0,historical|2
+historical,3,156,624,36,21,2,2,0,0,2,154,2,2,2,122,15,120,13,12,0,historical|3
+same_track,all,541,2164,140,81,0,0,0,0,0,541,0,0,0,429,50,429,50,38,0,same_track|all
+same_track,0,163,652,38,21,0,0,0,0,0,163,0,0,0,131,16,131,16,12,0,same_track|0
+same_track,1,120,480,33,20,0,0,0,0,0,120,0,0,0,91,7,91,7,4,0,same_track|1
+same_track,2,94,376,34,20,0,0,0,0,0,94,0,0,0,77,10,77,10,8,0,same_track|2
+same_track,3,164,656,35,20,0,0,0,0,0,164,0,0,0,130,17,130,17,14,0,same_track|3
+all,all,794,3176,160,88,157,154,3,6,151,634,102,63,280,674,226,517,69,209,0,all|all
+all,0,205,820,40,22,30,30,0,0,30,175,23,16,53,172,47,142,17,43,0,all|0
+all,1,196,784,40,22,39,39,2,2,37,155,25,17,74,164,53,125,14,47,0,all|1
+all,2,171,684,40,22,40,39,1,2,38,130,27,16,81,153,60,113,20,56,0,all|2
+all,3,222,888,40,22,48,46,0,2,46,174,27,14,72,185,66,137,18,63,0,all|3

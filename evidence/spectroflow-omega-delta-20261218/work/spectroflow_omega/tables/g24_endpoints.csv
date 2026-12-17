@@ -1,0 +1,16 @@
+metric,value,source,row_key,column,denominator,track,comparator
+stress_f1,0.16622080429304437,tables/stress.csv,"{""unit"":""four_category"",""model"":""Omega""}",f1,88 species / 160 specimens / 1760 views,scoped-stress,none
+stress_fp,1641,tables/stress.csv,"{""unit"":""four_category"",""model"":""Omega""}",fp,88 species / 160 specimens / 1760 views,scoped-stress,none
+stress_empty,0.13211016414141413,tables/stress.csv,"{""unit"":""four_category"",""model"":""Omega""}",empty,88 species / 160 specimens / 1760 views,scoped-stress,none
+stress_vs_S,-0.0083895535820784125,tables/stress_paired.csv,"{""unit"":""four_category"",""model"":""Omega"",""metric"":""f1"",""comparator"":""S""}",delta,88 species / 160 specimens / 1760 views,scoped-stress,S
+stress_vs_W,-0.013048905187824634,tables/stress_paired.csv,"{""unit"":""four_category"",""model"":""Omega"",""metric"":""f1"",""comparator"":""W""}",delta,88 species / 160 specimens / 1760 views,scoped-stress,W
+stress_vs_R2,-0.015428449908295288,tables/stress_paired.csv,"{""unit"":""four_category"",""model"":""Omega"",""metric"":""f1"",""comparator"":""R2""}",delta,88 species / 160 specimens / 1760 views,scoped-stress,R2
+stress_mislead_vs_R2,0.0044034090909090941,tables/stress_paired.csv,"{""unit"":""four_category"",""model"":""Omega"",""metric"":""misleading"",""comparator"":""R2""}",delta,88 species / 160 specimens / 1760 views,scoped-stress,R2
+ext303_f1,0.11267442970019281,tables/external.csv,"{""cohort"":303,""wave"":0,""model"":""Omega""}",f1,303 species / 392 specimens / 734 observations,locked-retrospective,none
+ext303_vs_S,-0.0029359647522033822,tables/external.csv,"{""cohort"":303,""wave"":0,""model"":""Omega""}",delta_f1_S,303 species / 392 specimens / 734 observations,locked-retrospective,S
+ext303_net_tp,-18,tables/external.csv,"{""cohort"":303,""wave"":0,""model"":""Omega""}",net_tp,303 species / 392 specimens / 734 observations,locked-retrospective,S
+ext303_edits,373,tables/external.csv,"{""cohort"":303,""wave"":0,""model"":""Omega""}",edited_specimens,303 species / 392 specimens / 734 observations,locked-retrospective,S
+ext305_f1,0.11537820393166695,tables/external.csv,"{""cohort"":305,""wave"":0,""model"":""Omega""}",f1,305 species / 394 specimens / 736 observations,locked-retrospective,none
+ext305_vs_S,-0.0029167125243201031,tables/external.csv,"{""cohort"":305,""wave"":0,""model"":""Omega""}",delta_f1_S,305 species / 394 specimens / 736 observations,locked-retrospective,S
+ext305_net_tp,-18,tables/external.csv,"{""cohort"":305,""wave"":0,""model"":""Omega""}",net_tp,305 species / 394 specimens / 736 observations,locked-retrospective,S
+ext305_edits,373,tables/external.csv,"{""cohort"":305,""wave"":0,""model"":""Omega""}",edited_specimens,305 species / 394 specimens / 736 observations,locked-retrospective,S

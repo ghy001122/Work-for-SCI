@@ -1,0 +1,17 @@
+{
+  "stress": {
+    "cells_checked": 80,
+    "max_abs_error": 3.3306690738754696e-16
+  },
+  "external": {
+    "cells_checked": 160,
+    "max_abs_error": 2.220446049250313e-16
+  },
+  "paired_wave": {
+    "cells_checked": 20,
+    "max_abs_error": 1.1102230246251565e-16
+  },
+  "endpoints_checked": 15,
+  "max_endpoint_error": 2.888314587501384e-16,
+  "method": "Separate segmented detection and matching on released spectra. Explicit unit weights and direct species counting."
+}

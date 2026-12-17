@@ -1,0 +1,5 @@
+category,views,gain,loss,fp_change,net_tp
+combined,480,15,20,-42,-5
+low,480,15,33,-40,-18
+noise,480,40,20,-35,20
+position,320,17,33,-28,-16

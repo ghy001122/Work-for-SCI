@@ -1,0 +1,22 @@
+{
+  "rendered_source_values": {
+    "README.md": 70,
+    "SUPPLEMENT.md": 66
+  },
+  "format_mismatches": 0,
+  "links_checked": true,
+  "figure_panels": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "gallery_methods_agree": true,
+  "formal_status": {
+    "Omega": 7,
+    "Delta": 12,
+    "required": 46,
+    "stretch_pass": 0,
+    "stretch_total": 8
+  }
+}

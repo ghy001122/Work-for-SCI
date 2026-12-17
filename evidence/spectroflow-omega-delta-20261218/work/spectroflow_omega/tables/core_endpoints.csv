@@ -1,0 +1,15 @@
+metric,value,source,row_key,column,denominator,track,comparator
+clean_f1,0.22394651405494254,tables/core.csv,Omega_clean,f1,88 species / 160 views,"scoped LP, species-held-out development",
+clean_mfp,1.1778409090909092,tables/core.csv,Omega_clean,macro_fp,88 species / 160 views,"scoped LP, species-held-out development",
+top1,0.46929824561403505,tables/core.csv,Omega_clean,top1,38 species / 72 eligible queries,"scoped LP, species-held-out development",
+clean_vs_S,-0.0062055141885714593,tables/core_paired.csv,Omega_vs_S_clean_f1,delta,88 species / 160 views,"scoped LP, species-held-out development",S
+clean_vs_W,-0.006892705186226305,tables/core_paired.csv,Omega_vs_W_clean_f1,delta,88 species / 160 views,"scoped LP, species-held-out development",W
+clean_vs_Simple,0,tables/core_paired.csv,Omega_vs_Simple_clean_f1,delta,88 species / 160 views,"scoped LP, species-held-out development",Simple
+deg_f1,0.15102116937634957,tables/core.csv,Omega_degraded,f1,88 species / 640 views,"scoped LP, species-held-out development",
+deg_mfp,0.88494318181818177,tables/core.csv,Omega_degraded,macro_fp,88 species / 640 views,"scoped LP, species-held-out development",
+deg_fp,550,tables/core.csv,Omega_degraded,fp,88 species / 640 views,"scoped LP, species-held-out development",
+deg_vs_S,-0.0032818216793545807,tables/core_paired.csv,Omega_vs_S_degraded_f1,delta,88 species / 640 views,"scoped LP, species-held-out development",S
+deg_vs_W,-0.0041731330996010929,tables/core_paired.csv,Omega_vs_W_degraded_f1,delta,88 species / 640 views,"scoped LP, species-held-out development",W
+deg_vs_Simple,-0.0088441899630795455,tables/core_paired.csv,Omega_vs_Simple_degraded_f1,delta,88 species / 640 views,"scoped LP, species-held-out development",Simple
+mask25,0.13532993962252687,tables/core.csv,Omega_mask25,f1,88 species / 160 views,"scoped LP, species-held-out development",
+snr10,0.074749191444895627,tables/core.csv,Omega_snr10,f1,88 species / 160 views,"scoped LP, species-held-out development",

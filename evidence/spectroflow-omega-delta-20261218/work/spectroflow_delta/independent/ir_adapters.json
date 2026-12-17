@@ -1,0 +1,74 @@
+[
+  {
+    "id": "R040083",
+    "semicolon": false,
+    "native_points": 1881,
+    "duplicates": 0,
+    "descending": false,
+    "valid": 1812
+  },
+  {
+    "id": "R050234",
+    "semicolon": false,
+    "native_points": 1881,
+    "duplicates": 0,
+    "descending": false,
+    "valid": 1812
+  },
+  {
+    "id": "R050359",
+    "semicolon": false,
+    "native_points": 1869,
+    "duplicates": 0,
+    "descending": false,
+    "valid": 1801
+  },
+  {
+    "id": "R130040",
+    "semicolon": false,
+    "native_points": 308,
+    "duplicates": 0,
+    "descending": true,
+    "valid": 1691
+  },
+  {
+    "id": "R130081",
+    "semicolon": false,
+    "native_points": 1869,
+    "duplicates": 1256,
+    "descending": false,
+    "valid": 1801
+  },
+  {
+    "id": "R130082",
+    "semicolon": false,
+    "native_points": 1881,
+    "duplicates": 1255,
+    "descending": false,
+    "valid": 1814
+  },
+  {
+    "id": "R250141",
+    "semicolon": true,
+    "native_points": 1729,
+    "duplicates": 0,
+    "descending": false,
+    "valid": 1666
+  },
+  {
+    "id": "R250147",
+    "semicolon": false,
+    "native_points": 6950,
+    "duplicates": 0,
+    "descending": false,
+    "valid": 1676
+  },
+  {
+    "id": "R260008",
+    "semicolon": false,
+    "native_points": 3451,
+    "duplicates": 0,
+    "descending": false,
+    "valid": 1726
+  }
+]

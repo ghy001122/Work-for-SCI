@@ -1,0 +1,20 @@
+{
+ "panel": "t0_q1",
+ "checked_template_count": 149,
+ "cross_check": "official shift_targets vs combined-label implementation, official hard_select vs NumPy, blank and tie retain zero-spectrum K",
+ "t1": 82,
+ "masked": 200,
+ "no_local": 2103,
+ "slot_histogram": [
+  24,
+  169,
+  0,
+  2,
+  5
+ ],
+ "hard_rates": [
+  1.2727272727272727,
+  0.7606060606060606,
+  0.675
+ ]
+}

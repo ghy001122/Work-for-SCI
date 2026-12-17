@@ -1,0 +1,75 @@
+{
+  "utc": "2026-12-17T14:21:23.163913+00:00",
+  "status": "metadata_locked_before_new_inference",
+  "n_specimens": 9,
+  "n_species": 8,
+  "n_obs": 9,
+  "roster_sha256": "6ccdee64a9a4ff718db040ff132457ec92b78b27e1bfad1889439ca702f29025",
+  "screening_sha256": "0980f52919a20581cac9fa5aa8729807aaf4ad8b60cf450d5699d557aa7bbfb5",
+  "scope": "Additional same-archive species-disjoint Raman holdout. IR inventoried previously, not used to train. No independent instrument or site.",
+  "excluded_prior_514_633": "Previously scored species, unresolved CRD or archive contact, same-species Raman pretraining excluded.",
+  "registered_waves": [
+    514,
+    515,
+    632,
+    633
+  ],
+  "primary": "All eligible species, directly transferred spectra, macro paired F1 Delta minus S; equal species after pooling peak counts within species and nominal wavelength. Report TP, FP, RMSE. No threshold or model selection. No replacement.",
+  "secondary": "All individual observations, wave-specific and predeclared descriptive 514-515, 632-633 strata, controls W plus B when available. Exact enumeration paired sign flips and descriptive species bootstrap with fixed 10000 replicates.",
+  "ir_metadata_only_this_pass": true,
+  "raman_values_read": false,
+  "unblind_events": 0,
+  "primary_prediction_seals": 0,
+  "n_unmatched_ir": 49,
+  "n_accessions_other_waves": 17,
+  "sources": [
+    {
+      "source": "F:\\Work for SCI\\work\\specbridgex_s1_inputs\\dec07audit\\data\\pairs.csv",
+      "scope": "original_224",
+      "member_rows": 224,
+      "species": 126
+    },
+    {
+      "source": "F:\\Work for SCI\\work\\specbridgex_s1_inputs\\dec07audit\\data\\pairs.csv",
+      "scope": "training_and_frozen_donors",
+      "member_rows": 160,
+      "species": 88
+    },
+    {
+      "source": "F:\\Work for SCI\\work\\specbridgex_s1_inputs\\dec07audit\\data\\pairs.csv",
+      "scope": "historic_validation_or_test",
+      "member_rows": 64,
+      "species": 38
+    },
+    {
+      "source": "runs/v3_readme/file_split.csv",
+      "scope": "historical_model_split",
+      "member_rows": 160,
+      "species": 88
+    },
+    {
+      "source": "runs/v32_independent_preflight/metadata_disposition.csv",
+      "scope": "documented_previous_comparison",
+      "member_rows": 1,
+      "species": 1
+    },
+    {
+      "source": "data/manifest.parquet",
+      "scope": "broader_archive_model_contact_unresolved",
+      "member_rows": 190,
+      "species": 45
+    },
+    {
+      "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/theory/crd_groups.csv",
+      "scope": "crd_empirical_name_contact",
+      "member_rows": 0,
+      "species": 0
+    },
+    {
+      "source": "temp/SpecBridge-V2-next/sbv2-next-20261209/aux/seed-2026/theory/crd_groups.csv",
+      "scope": "crd_structure_ids_and_elements",
+      "member_rows": 43,
+      "species": 0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-17T14:32:26.907136+00:00",
+  "role": "Post-lock explanation only. No selection, no correction to reported endpoints.",
+  "hypotheses": [
+    "Did the old/current priorities concentrate the 25% global quota on spectra with no detected peaks, and how much of total FP change did each stratum account for?",
+    "What changes at the same views and budgets if only the explicit cost term is removed from the new priorities?",
+    "How does the old Omega priority rank the new predictions, holding the new generator fixed? This comparator needs a separate predictor."
+  ],
+  "diagnostic": "Strata use current full-axis counts only. Gains and losses are net changes versus exact random at equal quotas. Raw counts can be stratified additively. Macro F1 is computed on the entire panel.",
+  "comparison": "All three budgets and both modes. Fold-stratified species bootstrap, 10000 draws, seed 2026. Compare VOI-Delta minus no explicit cost and VOI-Delta minus frozen Omega ordering.",
+  "note": "These comparisons isolate an additive term or a complete ranking, never the causal effect of changing the upstream spectra or neural architecture."
+}

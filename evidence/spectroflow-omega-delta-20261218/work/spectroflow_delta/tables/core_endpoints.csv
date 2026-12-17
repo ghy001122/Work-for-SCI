@@ -1,0 +1,15 @@
+metric,value,source,row_key,column,denominator,track,comparator
+clean_f1,0.20402924629947775,tables/core.csv,Delta_clean,f1,88 species / 160 views,species-held-out development,
+clean_mfp,1.1418560606060606,tables/core.csv,Delta_clean,macro_fp,88 species / 160 views,species-held-out development,
+top1,0.40350877192982459,tables/core.csv,Delta_clean,top1,38 species / 72 eligible queries,species-held-out development,
+clean_vs_S,-0.026122781944036257,tables/core_paired.csv,Delta_vs_S_clean_f1,delta,88 species / 160 views,species-held-out development,S
+clean_vs_W,-0.026809972941691098,tables/core_paired.csv,Delta_vs_W_clean_f1,delta,88 species / 160 views,species-held-out development,W
+clean_vs_Simple,-0.01176932690824809,tables/core_paired.csv,Delta_vs_Simple_clean_f1,delta,88 species / 160 views,species-held-out development,Simple
+deg_f1,0.15766404010116786,tables/core.csv,Delta_degraded,f1,88 species / 640 views,species-held-out development,
+deg_mfp,0.85132575757575768,tables/core.csv,Delta_degraded,macro_fp,88 species / 640 views,species-held-out development,
+deg_fp,535,tables/core.csv,Delta_degraded,fp,88 species / 640 views,species-held-out development,
+deg_vs_S,0.0033610490454637058,tables/core_paired.csv,Delta_vs_S_degraded_f1,delta,88 species / 640 views,species-held-out development,S
+deg_vs_W,0.0024697376252171927,tables/core_paired.csv,Delta_vs_W_degraded_f1,delta,88 species / 640 views,species-held-out development,W
+deg_vs_Simple,0.017088503766968782,tables/core_paired.csv,Delta_vs_Simple_degraded_f1,delta,88 species / 640 views,species-held-out development,Simple
+mask25,0.13955215295904505,tables/core.csv,Delta_mask25,f1,88 species / 160 views,species-held-out development,
+snr10,0.11823930229592405,tables/core.csv,Delta_snr10,f1,88 species / 160 views,species-held-out development,

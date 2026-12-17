@@ -6,6 +6,15 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## 2026-12-18 · Ω 与 Δ 的公开复算范围
+
+[评审导航](../evidence/spectroflow-omega-delta-20261218/README.md) · [发布范围](../evidence/spectroflow-omega-delta-20261218/PUBLICATION_SCOPE.json) · [逐文件清单](../evidence/spectroflow-omega-delta-20261218/manifest.csv) · [完整报告](../reports/spectroflow-omega-delta.md)
+
+1. 主判按各自封存的预测谱和最小评分输入重建。最终版本包括 Ω 的 53 份和 Δ 的 37 份预测目录 NPZ，另列新种封存。Ω 保留原范围记录，Δ 保留 47 项来源哈希，新种封存另核 10 项绑定。这些集合有重叠。公开文件清单用于检查下载完整性。
+2. 权重复算从候选缓存开始。公开 339 个 Ω 和 99 个 Δ 的 PT 文件。包含 Ω 内选、Δ 四折前向和提案与代价交叉重放所需材料。保留原训练与评分逻辑供检查，部分原工程入口依赖未发布资产。公开复算命令见[说明](../evidence/spectroflow-omega-delta-20261218/README.md)。
+3. 303 种／392 件／734 条观测与 305 种／394 件／736 条观测来自[已有档案](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/external.csv)。独立登记的 8 种 9 件另列，[45 个参考身份](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/identities.csv)和[63 条模型观测](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/observations.csv)可复算原结果。未打包新种隔离原谱、原始整包、凭据、调度环境或全部上游代理拟合资产。
+4. [Ω 初稿](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/main.md)、[Δ 初稿](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md)与两份补充文本保留冻结原文。[13 个分表](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/panels.csv)配有[925 个源值定位](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/numbers.csv)。两轮与补充共 2,933 个索引引用包含重复值，覆盖范围以[复算记录](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/receipts/20261217T160623775988Z/verification.json)为准。
+
 ## 2026-12-16 SpectroFlow-Repair 公开证据
 
 [本轮快照](../evidence/spectroflow-repair-20261216/README.md)复用 [SpectroFlow 基线](../evidence/spectroflow-20261216/README.md)的供体输入、旧预测和历史门槛，内部重检另使用 RPA 阶段的两份缓存。保留相对目录即可复算。公开的 37 份预测中 5 份为原件，32 份按相对 Smooth 的差异行无损存储，包含内选重复记录。还原后可核对[原始封存摘要](../evidence/spectroflow-repair-20261216/SEALED.json)与[数组索引](../evidence/spectroflow-repair-20261216/archive_index.json)。

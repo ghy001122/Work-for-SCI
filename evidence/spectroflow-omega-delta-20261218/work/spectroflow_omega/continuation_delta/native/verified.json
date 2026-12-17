@@ -1,0 +1,13 @@
+{
+  "verified": 36,
+  "first_clean_queries": 8,
+  "replicates": 6,
+  "delta_native_points_changed": 13,
+  "delta_native_abs_error": 7.450580596923828e-09,
+  "peak_disagreements": 0,
+  "archive_shape_differences": 0,
+  "policy_changes": 0,
+  "new_fits": 0,
+  "measured_results": "native",
+  "numerics": "batch_check.csv"
+}

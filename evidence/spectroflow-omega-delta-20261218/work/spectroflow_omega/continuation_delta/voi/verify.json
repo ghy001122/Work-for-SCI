@@ -1,0 +1,32 @@
+{
+  "scope": "Outcome-informed finite-panel bounds only. No actionable ranks, assignments or species decisions.",
+  "exact": "Python arbitrary-precision integer extrema. Denominator is 4 * 88 * lcm of reduced local denominators.",
+  "common_denominator": 28907887135606657277299200,
+  "species_per_condition": 88,
+  "specimens_per_condition": 160,
+  "conditions": [
+    "mask10",
+    "mask25",
+    "snr20",
+    "snr10"
+  ],
+  "random_fp_exact": "2305/4",
+  "main_threshold_exact": "99/500",
+  "strict_fp_cap": 576,
+  "minimum_replacements": {
+    "net_fp_pass": 5,
+    "f1_pass": 16,
+    "both_pass": 17,
+    "stretch_both_pass": 20
+  },
+  "edit_search_complete_through": 24,
+  "checks": [
+    "Exhaustive synthetic grouped comparison with two queues, ties and an empty reference",
+    "Independent reverse-order quota DP gives identical unrestricted F1 extrema",
+    "Sorting individual cost changes gives identical integer FP extrema",
+    "Actual 25% priority matching and F1 are exactly the zero-replacement state",
+    "Random and three frozen controls match all twelve published budget rows for F1, TP and FP"
+  ],
+  "maximum_archive_error": 2.2737367544323206e-13,
+  "seconds": 4.09460890002083
+}

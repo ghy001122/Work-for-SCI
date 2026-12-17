@@ -1,0 +1,25 @@
+condition,task,score,rows,views,species,positive,prevalence,auroc,first_positive,top_precision,scope
+clean,retention,score,322,156,86,127,0.39440993788819878,0.69372097718554415,68,0.4358974358974359,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+clean,retention,simple_score,322,156,86,127,0.39440993788819878,0.74165152432868964,72,0.46153846153846156,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+clean,addition,score,4686,160,88,395,0.084293640631668804,0.6727775827534227,24,0.14999999999999999,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+clean,addition,simple_score,4686,160,88,395,0.084293640631668804,0.64578378649454704,30,0.1875,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+degraded,retention,score,859,531,88,291,0.33876600698486614,0.71495208363583562,196,0.36911487758945388,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+degraded,retention,simple_score,859,531,88,291,0.33876600698486614,0.75621944726779922,198,0.3728813559322034,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+degraded,addition,score,19789,640,88,1809,0.091414422153721767,0.64789707069644975,129,0.20156250000000001,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+degraded,addition,simple_score,19789,640,88,1809,0.091414422153721767,0.62126710410375507,143,0.22343750000000001,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask10,retention,score,258,144,81,98,0.37984496124031009,0.70637755102040811,65,0.4513888888888889,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask10,retention,simple_score,258,144,81,98,0.37984496124031009,0.73329081632653059,67,0.46527777777777779,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask10,addition,score,4814,160,88,428,0.088907353552139592,0.63048740469889319,27,0.16875000000000001,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask10,addition,simple_score,4814,160,88,428,0.088907353552139592,0.60599198383983022,25,0.15625,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask25,retention,score,191,134,81,59,0.30890052356020942,0.69542886492039035,42,0.31343283582089554,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask25,retention,simple_score,191,134,81,59,0.30890052356020942,0.72714432460195177,42,0.31343283582089554,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask25,addition,score,5128,160,88,455,0.088728549141965679,0.60530426132822879,26,0.16250000000000001,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+mask25,addition,simple_score,5128,160,88,455,0.088728549141965679,0.56836067848265581,32,0.20000000000000001,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr20,retention,score,238,145,82,95,0.39915966386554624,0.6616856827383143,62,0.42758620689655175,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr20,retention,simple_score,238,145,82,95,0.39915966386554624,0.73993375046006626,62,0.42758620689655175,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr20,addition,score,4841,160,88,412,0.085106382978723402,0.68092196840330832,26,0.16250000000000001,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr20,addition,simple_score,4841,160,88,412,0.085106382978723402,0.6482802008825328,34,0.21249999999999999,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr10,retention,score,172,108,64,39,0.22674418604651161,0.81550028918449968,27,0.25,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr10,retention,simple_score,172,108,64,39,0.22674418604651161,0.82263350684403314,27,0.25,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr10,addition,score,5006,160,88,514,0.10267678785457451,0.66934558973843683,50,0.3125,Restricted to supported rows for ranking diagnostics only. No model received target masks.
+snr10,addition,simple_score,5006,160,88,514,0.10267678785457451,0.65555583467019618,52,0.32500000000000001,Restricted to supported rows for ranking diagnostics only. No model received target masks.

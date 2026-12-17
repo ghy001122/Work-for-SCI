@@ -1,0 +1,260 @@
+{
+ "utc": "2026-12-17T13:15:03.759611+00:00",
+ "scope": [
+  {
+   "name": "core/f0",
+   "n": 200,
+   "role": "t123_q0_strict",
+   "slots": [
+    35,
+    165,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "core/f1",
+   "n": 200,
+   "role": "t023_q1_strict",
+   "slots": [
+    67,
+    133,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "core/f2",
+   "n": 200,
+   "role": "t013_q2_strict",
+   "slots": [
+    15,
+    174,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "name": "core/f3",
+   "n": 200,
+   "role": "t012_q3_strict",
+   "slots": [
+    48,
+    152,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stress/f0",
+   "n": 560,
+   "role": "t123_q0_stress",
+   "slots": [
+    90,
+    470,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stress/f1",
+   "n": 560,
+   "role": "t023_q1_stress",
+   "slots": [
+    154,
+    406,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stress/f2",
+   "n": 560,
+   "role": "t013_q2_stress",
+   "slots": [
+    56,
+    475,
+    8,
+    12,
+    9
+   ]
+  },
+  {
+   "name": "stress/f3",
+   "n": 560,
+   "role": "t012_q3_stress",
+   "slots": [
+    159,
+    401,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f0_0",
+   "n": 200,
+   "role": "t123_q0_strict_j0",
+   "slots": [
+    44,
+    156,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f0_1",
+   "n": 200,
+   "role": "t123_q0_strict_j1",
+   "slots": [
+    42,
+    158,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f0_2",
+   "n": 200,
+   "role": "t123_q0_strict_j2",
+   "slots": [
+    45,
+    155,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f1_0",
+   "n": 200,
+   "role": "t023_q1_strict_j0",
+   "slots": [
+    69,
+    131,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f1_1",
+   "n": 200,
+   "role": "t023_q1_strict_j1",
+   "slots": [
+    69,
+    131,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f1_2",
+   "n": 200,
+   "role": "t023_q1_strict_j2",
+   "slots": [
+    69,
+    131,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f2_0",
+   "n": 200,
+   "role": "t013_q2_strict_j0",
+   "slots": [
+    13,
+    173,
+    4,
+    4,
+    6
+   ]
+  },
+  {
+   "name": "jitter/f2_1",
+   "n": 200,
+   "role": "t013_q2_strict_j1",
+   "slots": [
+    13,
+    176,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "name": "jitter/f2_2",
+   "n": 200,
+   "role": "t013_q2_strict_j2",
+   "slots": [
+    13,
+    175,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "name": "jitter/f3_0",
+   "n": 200,
+   "role": "t012_q3_strict_j0",
+   "slots": [
+    59,
+    141,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f3_1",
+   "n": 200,
+   "role": "t012_q3_strict_j1",
+   "slots": [
+    59,
+    141,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "jitter/f3_2",
+   "n": 200,
+   "role": "t012_q3_strict_j2",
+   "slots": [
+    57,
+    143,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "external/f4",
+   "n": 394,
+   "role": "t0123_q4",
+   "slots": [
+    21,
+    373,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "voi": "locks/voi/priorities.json",
+ "freeze": "locks/GENERATOR.json",
+ "note": "All predictions and rankings fixed. This is retrospective evaluation."
+}

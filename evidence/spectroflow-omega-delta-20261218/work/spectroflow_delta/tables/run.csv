@@ -1,0 +1,2 @@
+fits,devices,parameters,fit_seconds,dp_panels,dp_and_affine_seconds,affine_fits,seed_set,locked_files_verified,event_id,events,max_replay_difference,printed_mismatches,checker_locator_errors,inner_policies,joint_feasible,checker_exit,group,passed,total,previous,stretch_pass,stretch_total
+99,['Tesla V100-PCIE-32GB'],"{1: 8600, 2: 20456, 3: 28304}",105.3487351834774,20,42.15630514919758,45,"[2026, 2027, 2028]",47,70d020ae-48e6-4b9f-b7dc-b6aaf8906cd0,1,1.5631940186722204e-13,0,0,3175,1397,1,all,12,46,7,0,8

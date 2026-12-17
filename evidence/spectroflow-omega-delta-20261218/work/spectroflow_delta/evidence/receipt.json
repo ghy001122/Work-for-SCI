@@ -1,0 +1,44 @@
+{
+  "fits": 99,
+  "devices": [
+    "Tesla V100-PCIE-32GB"
+  ],
+  "parameters": {
+    "1": 8600,
+    "2": 20456,
+    "3": 28304
+  },
+  "fit_seconds": 105.3487351834774,
+  "dp_panels": 20,
+  "dp_and_affine_seconds": 42.15630514919758,
+  "affine_fits": 45,
+  "seed_set": [
+    2026,
+    2027,
+    2028
+  ],
+  "locked_files_verified": 47,
+  "event_id": "70d020ae-48e6-4b9f-b7dc-b6aaf8906cd0",
+  "events": 1,
+  "max_replay_difference": 1.5631940186722204e-13,
+  "printed_mismatches": 0,
+  "checker_locator_errors": 0,
+  "inner_policies": 3175,
+  "joint_feasible": 1397,
+  "checker_exit": 1,
+  "group": "all",
+  "passed": 12,
+  "total": 46,
+  "previous": 7,
+  "stretch_pass": 0,
+  "stretch_total": 8,
+  "replay_runtime": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "torch": "2.5.1",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.4.2",
+    "matplotlib": "3.8.4"
+  },
+  "python": "3.12.4"
+}

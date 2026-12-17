@@ -1,0 +1,42 @@
+table,column,compared,max_abs
+core,f1,61,0
+core,mfp,61,0
+core,tp,61,0
+core,fp,61,0
+core,n_ref,61,0
+core,recall,61,0
+core,rmse,61,0
+core,empty,61,0
+core,misleading,61,0
+core,no_hit,61,0
+core,top1,11,0
+B_G core,f1,6,0
+B_G core,mfp,6,0
+B_G core,tp,6,0
+B_G core,fp,6,0
+B_G core,rmse,6,0
+stress,f1,108,0
+stress,mfp,108,0
+stress,tp,108,0
+stress,fp,108,0
+stress,n_ref,108,0
+stress,recall,108,0
+stress,rmse,108,0
+stress,empty,108,0
+stress,misleading,108,0
+stress,no_hit,108,0
+B_G stress,f1,11,0
+B_G stress,mfp,11,0
+B_G stress,tp,11,0
+B_G stress,fp,11,0
+B_G stress,rmse,11,0
+external,f1,88,0
+external,mfp,88,0
+external,tp,88,0
+external,fp,88,0
+external,n_ref,88,0
+external,recall,88,0
+external,rmse,88,0
+external,empty,88,0
+external,misleading,88,0
+external,no_hit,88,0

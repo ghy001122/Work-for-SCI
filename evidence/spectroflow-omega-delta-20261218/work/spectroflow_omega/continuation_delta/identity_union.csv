@@ -1,0 +1,13 @@
+scope,pool,n,distinct_coverage_upper,shared_S,distinct_new_upper,individual_outcome_aware_union
+historical,S,537,9,9,0,False
+historical,Delta,537,13,6,7,False
+historical,veto,537,16,9,7,True
+historical,five_published,537,19,9,10,True
+same_track,S,541,0,0,0,False
+same_track,Delta,541,7,0,7,False
+same_track,veto,541,7,0,7,True
+same_track,five_published,541,11,0,11,True
+all,S,794,157,157,0,False
+all,Delta,794,142,130,12,False
+all,veto,794,169,157,12,True
+all,five_published,794,175,157,18,True

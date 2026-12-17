@@ -1,0 +1,383 @@
+{
+  "name": "SpectroFlow-Omega",
+  "date": "2026-12-17",
+  "scope": "all numeric main criteria required. Evidence completeness is a separate check.",
+  "rules": [
+    {
+      "group": "G1",
+      "key": "clean_f1",
+      "description": "正常宏 F1",
+      "op": ">=",
+      "target": 0.232,
+      "stretch": 0.236,
+      "kind": "rate"
+    },
+    {
+      "group": "G1",
+      "key": "top1",
+      "description": "正常 Top-1，比例",
+      "op": ">=",
+      "target": 0.515,
+      "kind": "rate"
+    },
+    {
+      "group": "G1",
+      "key": "clean_mfp",
+      "description": "正常宏 FP",
+      "op": "<=",
+      "target": 1.171,
+      "kind": "nonnegative"
+    },
+    {
+      "group": "G1",
+      "key": "deg_f1",
+      "description": "四退化宏 F1",
+      "op": ">=",
+      "target": 0.176,
+      "stretch": 0.18,
+      "kind": "rate"
+    },
+    {
+      "group": "G1",
+      "key": "deg_mfp",
+      "description": "四退化宏 FP",
+      "op": "<=",
+      "target": 0.96,
+      "kind": "nonnegative"
+    },
+    {
+      "group": "G1",
+      "key": "deg_fp",
+      "description": "四退化总 FP",
+      "op": "<=",
+      "target": 550,
+      "kind": "count"
+    },
+    {
+      "group": "G1",
+      "key": "mask25",
+      "description": "Mask25 宏 F1",
+      "op": ">=",
+      "target": 0.15,
+      "kind": "rate"
+    },
+    {
+      "group": "G1",
+      "key": "snr10",
+      "description": "SNR10 宏 F1",
+      "op": ">=",
+      "target": 0.136,
+      "kind": "rate"
+    },
+    {
+      "group": "G1",
+      "key": "clean_vs_S",
+      "description": "clean 相对同轨 S 的宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G1",
+      "key": "clean_vs_W",
+      "description": "clean 相对同轨 W 的宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G1",
+      "key": "clean_vs_Simple",
+      "description": "clean 相对同轨 Simple 的宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G1",
+      "key": "deg_vs_S",
+      "description": "deg 相对同轨 S 的宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G1",
+      "key": "deg_vs_W",
+      "description": "deg 相对同轨 W 的宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G1",
+      "key": "deg_vs_Simple",
+      "description": "deg 相对同轨 Simple 的宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G2",
+      "key": "stress_f1",
+      "description": "七单元四类等权宏 F1",
+      "op": ">=",
+      "target": 0.183,
+      "stretch": 0.186,
+      "kind": "rate"
+    },
+    {
+      "group": "G2",
+      "key": "stress_fp",
+      "description": "未舍入的总 FP",
+      "op": "<",
+      "target": 1764,
+      "kind": "count"
+    },
+    {
+      "group": "G2",
+      "key": "stress_empty",
+      "description": "四类等权宏空谱率",
+      "op": "<=",
+      "target": 0.108728,
+      "kind": "rate"
+    },
+    {
+      "group": "G2",
+      "key": "stress_mislead_vs_R2",
+      "description": "有峰零命中宏比例差 Ω−R2",
+      "op": "<",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G2",
+      "key": "stress_vs_S",
+      "description": "压力相对 S 宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G2",
+      "key": "stress_vs_W",
+      "description": "压力相对 W 宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G2",
+      "key": "stress_vs_R2",
+      "description": "压力相对 R2 宏 F1 差",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G3",
+      "key": "net_tp",
+      "description": "四退化净 TP 相对 S",
+      "op": ">=",
+      "target": 20,
+      "stretch": 28,
+      "kind": "integer"
+    },
+    {
+      "group": "G3",
+      "key": "hard537",
+      "description": "实际发布命中的历史全漏身份去重数",
+      "op": ">=",
+      "target": 15,
+      "stretch": 22,
+      "kind": "count"
+    },
+    {
+      "group": "G3",
+      "key": "shift_mae_diff",
+      "description": "相同预选族定位 MAE 差，位移−模板",
+      "op": "<",
+      "target": 0,
+      "kind": "real"
+    },
+    {
+      "group": "G3",
+      "key": "shift_net_tp",
+      "description": "相同预选族机械替换的净 TP，位移−模板",
+      "op": ">",
+      "target": 0,
+      "kind": "integer"
+    },
+    {
+      "group": "G3",
+      "key": "shift_release_unique",
+      "description": "正式发布 ADD 中相对模板新增的参考身份数",
+      "op": ">=",
+      "target": 1,
+      "kind": "count"
+    },
+    {
+      "group": "G4",
+      "key": "ext303_f1",
+      "description": "303 外部宏 F1",
+      "op": ">=",
+      "target": 0.12,
+      "stretch": 0.123,
+      "kind": "rate"
+    },
+    {
+      "group": "G4",
+      "key": "ext303_vs_S",
+      "description": "303 外部宏 F1 差 Ω−S",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G4",
+      "key": "ext303_net_tp",
+      "description": "303 相对 S 净命中",
+      "op": ">",
+      "target": 0,
+      "kind": "integer"
+    },
+    {
+      "group": "G4",
+      "key": "ext303_edits",
+      "description": "303 非恒等神经改谱标本",
+      "op": ">=",
+      "target": 1,
+      "kind": "count"
+    },
+    {
+      "group": "G4",
+      "key": "ext305_f1",
+      "description": "305 外部宏 F1",
+      "op": ">=",
+      "target": 0.122,
+      "stretch": 0.125,
+      "kind": "rate"
+    },
+    {
+      "group": "G4",
+      "key": "ext305_vs_S",
+      "description": "305 外部宏 F1 差 Ω−S",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G4",
+      "key": "ext305_net_tp",
+      "description": "305 相对 S 净命中",
+      "op": ">",
+      "target": 0,
+      "kind": "integer"
+    },
+    {
+      "group": "G4",
+      "key": "ext305_edits",
+      "description": "305 非恒等神经改谱标本",
+      "op": ">=",
+      "target": 1,
+      "kind": "count"
+    },
+    {
+      "group": "G5",
+      "key": "voi25",
+      "description": "25% 全队列补后宏 F1",
+      "op": ">=",
+      "target": 0.198,
+      "stretch": 0.203,
+      "kind": "rate"
+    },
+    {
+      "group": "G5",
+      "key": "voi25_vs_random",
+      "description": "25% 宏 F1 相对自身随机",
+      "op": ">=",
+      "target": 0.016,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi25_fp_delta",
+      "description": "25% 相对自身随机，四退化总 FP 差 delta",
+      "op": "<",
+      "target": 0,
+      "kind": "real"
+    },
+    {
+      "group": "G5",
+      "key": "voi25_fp_upper95",
+      "description": "25% 相对自身随机，四退化总 FP 差 upper95",
+      "op": "<",
+      "target": 0,
+      "kind": "real"
+    },
+    {
+      "group": "G5",
+      "key": "voi10_vs_random",
+      "description": "10% 全队列宏 F1 差 Ω−random",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi10_vs_risk",
+      "description": "10% 全队列宏 F1 差 Ω−risk",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi10_vs_few",
+      "description": "10% 全队列宏 F1 差 Ω−few",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi25_vs_risk",
+      "description": "25% 全队列宏 F1 差 Ω−risk",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi25_vs_few",
+      "description": "25% 全队列宏 F1 差 Ω−few",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi50_vs_random",
+      "description": "50% 全队列宏 F1 差 Ω−random",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi50_vs_risk",
+      "description": "50% 全队列宏 F1 差 Ω−risk",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    },
+    {
+      "group": "G5",
+      "key": "voi50_vs_few",
+      "description": "50% 全队列宏 F1 差 Ω−few",
+      "op": ">",
+      "target": 0,
+      "kind": "delta"
+    }
+  ]
+}

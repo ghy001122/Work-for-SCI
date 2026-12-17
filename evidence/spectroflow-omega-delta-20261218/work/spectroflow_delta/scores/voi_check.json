@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "scope": "G5 point estimates, tie probabilities and pairwise differences. Intervals require the full score command.",
+  "compared": 29964,
+  "max_abs_error": 2.2737367544323206e-13,
+  "method": "Explicit species subset enumeration under each quota without replacement.",
+  "metrics": [
+    "f1",
+    "macro_fp",
+    "total_fp",
+    "total_tp",
+    "macro_recall"
+  ],
+  "global25": [
+    0.16672028754893525,
+    0.973532196969697,
+    606.0,
+    317.0,
+    0.13723757778965237
+  ],
+  "within25": [
+    0.1722099140254755,
+    0.9419981060606061,
+    593.0,
+    329.0,
+    0.14074808448213724
+  ]
+}

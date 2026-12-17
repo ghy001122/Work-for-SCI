@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "Post-seal internal replay only. Off-diagonal arms cannot replace a registered prediction.",
+  "diagonal_equal_spectra": 1600,
+  "diagonal_equal_actions": 1600,
+  "same_menu_simple_equal_spectra": 800,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "derived_from": "locks/GENERATOR.json",
+  "prices": [
+    "add",
+    "drop",
+    "swap"
+  ],
+  "network_intervention": "Peak scoring, menu order, suppression and bounded displacement change together.",
+  "columns": "First letter describes proposal machinery. Second letter describes OOF price vector. D is Delta, R is the analytic rule.",
+  "descriptive_interval": "10000 paired species draws with replacement, stratified by fold, seed 2026.",
+  "endpoints_replaced": false
+}

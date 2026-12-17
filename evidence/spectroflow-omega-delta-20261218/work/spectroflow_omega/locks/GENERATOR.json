@@ -1,0 +1,192 @@
+{
+ "locked": "2026-12-17T13:05:51.971950+00:00",
+ "seeds": [
+  2026,
+  2027,
+  2028
+ ],
+ "three_rounds": "1 reference, 2 evidence and higher capacity, 3 bidirectional T and quality residual. H0 and Hq controls only.",
+ "readout": "lexicographic positive excess, summed relative excess, negative OOF composite, negative degraded TP, declared order",
+ "rounds": {
+  "1": [
+   32,
+   0.001,
+   10,
+   16,
+   0.001,
+   1,
+   0.05
+  ],
+  "2": [
+   48,
+   0.0025,
+   5,
+   32,
+   0.004,
+   0.6,
+   0.022
+  ],
+  "3": [
+   48,
+   0.0035,
+   18,
+   24,
+   0.007,
+   0.38,
+   0.009
+  ]
+ },
+ "order": "F width, F lr, graph shrinkage, H width, H lr, DP temperature, dual lr",
+ "architecture": "K, one T0/T1 winner and three distinct single-atom edits. Independent experts and signed graph. tied argmax returns K.",
+ "controls": "Same-menu Simple with its own selected bias. T0, AB fixed-menu interventions under main H. Quality and no consistency controls own OOF H and offsets. Wbudget uses consensus of subthreshold support within 8. Seed arms condition on common ensemble proposals.",
+ "timing": "CPU wall times, excluding comparisons. Replayed frozen upstream separately.",
+ "scope": "protocol/scope.csv",
+ "calibration": "locks/g3_uq/complete.json",
+ "selected": [
+  {
+   "group": "1",
+   "bias": "precision",
+   "arch": "H",
+   "conditions": [
+    0.1937766152027771,
+    0.16762155211735041,
+    0.14128980926194548,
+    0.1921421257221377,
+    0.1227452378539335
+   ],
+   "score": 0.16251132989184192,
+   "deg": 0.1559496812388418,
+   "rates": [
+    1.2411616161616161,
+    1.0004419191919192,
+    0.9166666666666666
+   ],
+   "violation": 0.16870964888351203,
+   "tp": 215,
+   "fp": 440,
+   "counts": [
+    134,
+    439,
+    19,
+    7,
+    1
+   ]
+  },
+  {
+   "group": "1",
+   "bias": "precision",
+   "arch": "H",
+   "conditions": [
+    0.19902197465222676,
+    0.13725505106330163,
+    0.1003848588433495,
+    0.18091755569591197,
+    0.06211862644284587
+   ],
+   "score": 0.13604145242996368,
+   "deg": 0.12016902301135225,
+   "rates": [
+    1.0858585858585859,
+    0.8325757575757576,
+    0.8041666666666667
+   ],
+   "violation": 0.0,
+   "tp": 170,
+   "fp": 386,
+   "counts": [
+    153,
+    436,
+    6,
+    4,
+    1
+   ]
+  },
+  {
+   "group": "1",
+   "bias": "precision",
+   "arch": "H",
+   "conditions": [
+    0.1714255331597666,
+    0.11573032113323464,
+    0.09687380657968894,
+    0.13175788587203877,
+    0.06610806299769163
+   ],
+   "score": 0.11903460647849978,
+   "deg": 0.10261751914566349,
+   "rates": [
+    1.1015151515151516,
+    0.9688131313131313,
+    0.9354166666666667
+   ],
+   "violation": 0.09766519360269355,
+   "tp": 108,
+   "fp": 449,
+   "counts": [
+    147,
+    427,
+    18,
+    3,
+    5
+   ]
+  },
+  {
+   "group": "1",
+   "bias": "precision",
+   "arch": "H",
+   "conditions": [
+    0.12549088236134506,
+    0.15085700615438452,
+    0.09886671365280991,
+    0.11759779446945222,
+    0.06594006305599222
+   ],
+   "score": 0.1082856395458636,
+   "deg": 0.10831539433315972,
+   "rates": [
+    1.3047979797979798,
+    0.9216540404040403,
+    0.9041666666666667
+   ],
+   "violation": 0.16638080204262962,
+   "tp": 155,
+   "fp": 434,
+   "counts": [
+    124,
+    472,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "group": "1",
+   "bias": "precision",
+   "arch": "H",
+   "conditions": [
+    0.22394651405494254,
+    0.1988081289431996,
+    0.13532993962252687,
+    0.18380355931669842,
+    0.09184041492762253
+   ],
+   "score": 0.16612374502275362,
+   "deg": 0.15244551070251186,
+   "rates": [
+    1.1778409090909092,
+    0.8941287878787878,
+    0.871875
+   ],
+   "violation": 0.02038739228320785,
+   "tp": 284,
+   "fp": 558,
+   "counts": [
+    159,
+    631,
+    2,
+    3,
+    5
+   ]
+  }
+ ]
+}

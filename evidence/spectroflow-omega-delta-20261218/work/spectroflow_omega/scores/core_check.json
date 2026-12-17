@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "source": "scores/core_views.csv and core_stability.csv",
+  "methods": 29,
+  "view_method_records": 22560,
+  "main_table_values": 3380,
+  "species_contrasts": 1495,
+  "independent_paired_intervals": 42,
+  "bootstrap_draws": 10000,
+  "seed": 2026,
+  "clean_retrieval_events": {
+    "retained": 32,
+    "still_wrong": 38,
+    "lost": 1,
+    "gained": 1
+  },
+  "short_perturbation_comparisons": 2400,
+  "route_comparisons": 216,
+  "scope": "Independent aggregate and ledger check. Use omega_core.py score for full spectral redetection."
+}

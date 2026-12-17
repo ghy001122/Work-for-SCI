@@ -1,0 +1,6 @@
+scope,identities,species,S_views,Delta_views,S_unique,Delta_unique,exposure_change,exposure_change_lo95,exposure_change_hi95,coverage_change,coverage_change_lo95,coverage_change_hi95,repeat_change,repeat_change_lo95,repeat_change_hi95
+all,794,88,291,293,157,142,2,-23,27,-15,-31,0,17,1,34
+both,130,58,261,278,130,130,17,2,33,0,0,0,17,2,33
+neither,625,83,0,0,0,0,0,0,0,0,0,0,0,0,0
+only_Delta,12,9,0,15,0,12,15,5,28,12,5,22,3,0,6
+only_S,27,19,30,0,27,0,-30,-47,-16,-27,-41,-15,-3,-7,0

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "draws": 10000,
+  "seed": 2026,
+  "scope": "Paired total FP intervals, triage vs random only",
+  "formula": "Sum within-rank count increments weighted by exact inclusion probabilities after each resample.",
+  "comparisons": 6,
+  "max_abs_error": 3.126388037344441e-13,
+  "estimates": {
+    "global_10": {
+      "delta": 34.6,
+      "lo95": 11.768232044198893,
+      "hi95": 60.40011904761904
+    },
+    "global_25": {
+      "delta": 54.5,
+      "lo95": 19.598429650765585,
+      "hi95": 94.11580033463468
+    },
+    "global_50": {
+      "delta": 76.0,
+      "lo95": 37.64713286713287,
+      "hi95": 112.2118408232858
+    },
+    "within_fold_10": {
+      "delta": 39.6,
+      "lo95": 18.165604724421073,
+      "hi95": 52.916759577994355
+    },
+    "within_fold_25": {
+      "delta": 60.5,
+      "lo95": 34.16695461677105,
+      "hi95": 96.14311266949423
+    },
+    "within_fold_50": {
+      "delta": 77.0,
+      "lo95": 34.415227597638676,
+      "hi95": 118.0343562627257
+    }
+  }
+}

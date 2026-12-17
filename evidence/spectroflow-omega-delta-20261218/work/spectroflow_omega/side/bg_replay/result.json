@@ -1,0 +1,68 @@
+{
+  "start": "2026-12-17T13:55:55.110107+00:00",
+  "gpu": "Tesla V100-PCIE-32GB",
+  "torch": "2.0.0+cu118",
+  "codec": {
+    "stripe": "historical-gray-rows/project-uniform-axis-v1",
+    "curve": "white-1px-trace/minmax/column-darkness-centroid-v1"
+  },
+  "seed": 2026,
+  "epoch": 200,
+  "time_order": "Post-lock frozen comparator supplement only",
+  "weights": "runs/autodl/s0-v32-seed2026-20261202/stripe/seed-2026/BG",
+  "steps": [
+    {
+      "fold": 0,
+      "phase": "parity",
+      "count": 40,
+      "seconds": 9.270256265997887,
+      "max_abs_error": 2.9802322387695312e-08
+    },
+    {
+      "fold": 1,
+      "phase": "parity",
+      "count": 40,
+      "seconds": 8.464588597416878,
+      "max_abs_error": 1.4901161193847656e-08
+    },
+    {
+      "fold": 2,
+      "phase": "parity",
+      "count": 40,
+      "seconds": 8.69412337243557,
+      "max_abs_error": 1.4901161193847656e-08
+    },
+    {
+      "fold": 3,
+      "phase": "parity",
+      "count": 40,
+      "seconds": 8.641850650310516,
+      "max_abs_error": 2.9802322387695312e-08
+    },
+    {
+      "fold": 0,
+      "phase": "supplement",
+      "count": 720,
+      "seconds": 6.805472522974014
+    },
+    {
+      "fold": 1,
+      "phase": "supplement",
+      "count": 720,
+      "seconds": 6.883179411292076
+    },
+    {
+      "fold": 2,
+      "phase": "supplement",
+      "count": 720,
+      "seconds": 6.663071274757385
+    },
+    {
+      "fold": 3,
+      "phase": "supplement",
+      "count": 720,
+      "seconds": 6.620580315589905
+    }
+  ],
+  "end": "2026-12-17T13:56:57.592988+00:00"
+}

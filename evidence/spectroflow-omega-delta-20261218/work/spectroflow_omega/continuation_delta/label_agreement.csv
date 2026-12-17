@@ -1,0 +1,4 @@
+pool,total,known,safe,safe_outside_known,supported,TP,FP,FN,TN
+all,19914,19771,1809,0,19789,1809,0,0,17962
+neural_first,640,635,128,0,635,128,0,0,507
+rule_first,640,638,143,0,638,143,0,0,495

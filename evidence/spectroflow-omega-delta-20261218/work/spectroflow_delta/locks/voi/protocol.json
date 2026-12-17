@@ -1,0 +1,90 @@
+{
+  "utc": "2026-12-17T14:28:29.555081+00:00",
+  "version": "VOI-Delta-1",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "algorithm": "ExtraTreesRegressor",
+  "settings": {
+    "n_estimators": 160,
+    "max_depth": 8,
+    "min_samples_leaf": 6,
+    "max_features": 0.4,
+    "bootstrap": false,
+    "n_jobs": 1
+  },
+  "sklearn": "1.4.2",
+  "targets": [
+    "marginal_f1",
+    "gain",
+    "loss",
+    "after_count",
+    "axis_excess",
+    "empty",
+    "false_only",
+    "hit",
+    "zero_to_hit",
+    "zero_to_zero",
+    "hit_to_zero",
+    "hit_more",
+    "hit_fewer",
+    "hit_same"
+  ],
+  "scales": [
+    5.0,
+    0.65,
+    0.65,
+    0.28,
+    0.4,
+    0.35,
+    0.35,
+    0.35,
+    1.0,
+    0.4,
+    1.0,
+    0.7,
+    0.7,
+    0.4
+  ],
+  "training": "Only after generator selection. For each outer fold, pair the 480 degraded inner predictions with their 120 clean counterparts. Weight by inverse species multiplicity. Predictions derive from the same selected generator on 44 to 22 species. No target enters its own upstream donor/model fit. These pairs informed generator selection and are never called validation scores.",
+  "priority": "Mean of three seeds. 0.75 direct predicted species-marginal F1 change + 0.25 predicted six-event expectation + .05 * [p(zero-to-hit)-p(hit-to-zero)] + .02 * predicted change in true hits - price * predicted change in false peaks. Change in false peaks = predicted restored detection count + predicted (current full-axis minus supported count) - observed full-axis count - predicted change in true hits.",
+  "calibration": "Use pooled training predictions only. For each of the three inner groups use two opposing halves of 11 species to fit provisional heads. Compute seed-mean predicted priorities on the other half. Use the smallest listed price with expected change in false peaks at 25% at least 0.30 lower per action than random. If infeasible take minimum predicted change then smaller price. Use exact ties. Refit with all 66 species. This is a training-side cost calibration using predicted costs, never a validation estimate.",
+  "prices": [
+    0.01,
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.08,
+    0.1,
+    0.12,
+    0.15,
+    0.18
+  ],
+  "target_per_action": -0.3,
+  "features": "Current released full-axis line structure, observed IR curvature and masks, distance, expert disagreement, weak-line support and IR contrast. No post-intervention inputs or labels, specimen or species information, fold, condition label, target support or true success in the score.",
+  "evaluation": "Simulated same-specimen complete IR restoration. Global queue of 160 per condition is primary, four independent queues of 40 secondary. Uniform sampling and ties integrated exactly. Four conditions macro-averaged, counts summed. Cost is one full acquisition (1814 positions).",
+  "methods": [
+    "triage",
+    "distance",
+    "few",
+    "current",
+    "fixed",
+    "random",
+    "none"
+  ],
+  "budgets": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "draws": 10000,
+  "seed": 2026,
+  "history": "Only as comparator. Historical joint rank, complete arm, fixed before any scoring. Requires a separate archived predictor.",
+  "criterion": "Unmodified G5 goals including 95% two-sided upper limit strictly below zero for total FP difference at 25%. No use of G1/G2/G3/G4 outcomes."
+}

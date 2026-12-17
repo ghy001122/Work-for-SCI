@@ -1,0 +1,104 @@
+{
+  "utc": "2026-12-17T14:40:33.764768+00:00",
+  "binding": {
+    "models": [
+      "B",
+      "Delta",
+      "NoShift",
+      "Rule",
+      "S",
+      "Simple",
+      "W"
+    ],
+    "source_hashes": {
+      "independent/ROSTER_LOCK.json": "4c619231641d7ba83b894cc9440290186386b4d9a74cefdbfa77bf5822bfd532",
+      "independent/roster.csv": "6ccdee64a9a4ff718db040ff132457ec92b78b27e1bfad1889439ca702f29025",
+      "independent/INPUT_READY.json": "422fc005841aab45d61b74aaa4a515c6bbbb98037be3f118359fdadf2e92a8a6",
+      "independent/upstream.npz": "442c5820ec2a30695a0a36d3dad10cb49b9821f14260035eb8030a364c3e7cdc",
+      "independent/shared.npz": "1f4f70bca75a218f5d884dea41e868d1f10c92f52655293565840d2cf7ecc33a",
+      "independent/B.npz": "5bd42eb5dfeb1bc3fdaa997b5fb09c1420b310413da9f27deacdc5a2698cc998",
+      "independent/predictions.npz": "2fe6bc2ac7058463d6fbce5bde6344b1f3a0d36349a73db56cdfb57f6ca0eea8",
+      "locks/SEALED.json": "5e4ca99a48d9f5902649ca36675e5970cb26c8cb19ea94f9bc2f49940f1b4919",
+      "protocol/PLAN.md": "7d81e63689db5395af26175ca07e9566e3a4378c63d4e258140a29c43bd58af5",
+      "independent/paired.py": "4d81fefa97835a2a6f320ec7c417f0451bbaad1ad72bcd95a518042adaac2b29"
+    },
+    "members": [
+      {
+        "specimen_id": "R040083",
+        "archive": "fair_unoriented.zip",
+        "member": "Columbite-(Mn)__R040083__Raman__514______Raman_Data_Processed__100b71b895d30708489b1e8aa360.txt",
+        "bytes": 20574,
+        "crc32": 2973161829,
+        "wave": 514
+      },
+      {
+        "specimen_id": "R050234",
+        "archive": "fair_unoriented.zip",
+        "member": "Xanthoxenite__R050234__Raman__514______Raman_Data_Processed__654c915b8ba7e8bab01793a187e2.txt",
+        "bytes": 19725,
+        "crc32": 3769159697,
+        "wave": 514
+      },
+      {
+        "specimen_id": "R050359",
+        "archive": "fair_unoriented.zip",
+        "member": "Columbite-(Mn)__R050359__Raman__514______Raman_Data_Processed__c6e138dcb354227f5c9aea468e0d.txt",
+        "bytes": 20818,
+        "crc32": 3446283993,
+        "wave": 514
+      },
+      {
+        "specimen_id": "R130040",
+        "archive": "excellent_unoriented.zip",
+        "member": "Chukhrovite-(Ca)__R130040__Raman__632______Raman_Data_Processed__9dc296833fe5213a300aff2e0838.txt",
+        "bytes": 38675,
+        "crc32": 2985923997,
+        "wave": 632
+      },
+      {
+        "specimen_id": "R130081",
+        "archive": "excellent_unoriented.zip",
+        "member": "Plumbophyllite__R130081__Raman__514______Raman_Data_Processed__18b3704b1f3e5f1174d849aa2170.txt",
+        "bytes": 57688,
+        "crc32": 2386574621,
+        "wave": 514
+      },
+      {
+        "specimen_id": "R130082",
+        "archive": "excellent_unoriented.zip",
+        "member": "Afmite__R130082__Raman__514______Raman_Data_Processed__7c715a8da858a6a2fda6e83f6ef2.txt",
+        "bytes": 57239,
+        "crc32": 2161498428,
+        "wave": 514
+      },
+      {
+        "specimen_id": "R250141",
+        "archive": "excellent_unoriented.zip",
+        "member": "Marsaalamite-(Y)__R250141__Raman__633______Raman_Data_Processed__bf23c25bada6de3826cba49801b3.txt",
+        "bytes": 48728,
+        "crc32": 2414682038,
+        "wave": 633
+      },
+      {
+        "specimen_id": "R250147",
+        "archive": "excellent_unoriented.zip",
+        "member": "Asgruvanite-(Ce)__R250147__Raman__515______Raman_Data_Processed__7e2ddd4798f7b74afe5333e4a05c.txt",
+        "bytes": 25430,
+        "crc32": 4018190480,
+        "wave": 515
+      },
+      {
+        "specimen_id": "R260008",
+        "archive": "fair_unoriented.zip",
+        "member": "Yukonite__R260008__Raman__632______Raman_Data_Processed__723a061f239d17092adf01c21941.txt",
+        "bytes": 17524,
+        "crc32": 4173655183,
+        "wave": 632
+      }
+    ],
+    "primary": "all Delta minus S species macro F1",
+    "interval": "paired species bootstrap, percentile 95%, n=10000, seed=20261217. Description only.",
+    "exact": "all species sign vectors, two-sided absolute paired mean, ties inclusive, tolerance 1e-12"
+  },
+  "targets_parsed": false
+}

@@ -1,0 +1,6 @@
+metric,value,source,row_key,column,denominator,track,comparator
+net_tp,-11.0,tables/recovery.csv,degraded|all|all,net_tp,640,released,S
+hard537,9.0,tables/g3_identity_summary.csv,historical|all,omega,537,released,historical D/R1/R2 misses
+shift_mae_diff,0.36960185121395367,tables/shift.csv,reg|all,delta_mae,167,fixed family,template
+shift_net_tp,-8.0,tables/shift.csv,reg|all,delta_tp,640,fixed family,template
+shift_release_unique,0.0,tables/g3_swap.csv,single row,unique_reg_over_template,2,released reg ADD,its template

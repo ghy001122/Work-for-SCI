@@ -1,0 +1,46 @@
+{
+  "utc": "2026-12-17T14:39:15.226086+00:00",
+  "version": "VOI-Delta-1",
+  "timings": [
+    {
+      "fold": 0,
+      "views": 160,
+      "feature_seconds": 0.577890100015793,
+      "head_seconds": 0.3739021999645047,
+      "total_seconds": 0.9517922999802977,
+      "ms_per_view": 5.9487018748768605
+    },
+    {
+      "fold": 1,
+      "views": 160,
+      "feature_seconds": 0.5690509999985807,
+      "head_seconds": 0.25717890000669286,
+      "total_seconds": 0.8262299000052735,
+      "ms_per_view": 5.1639368750329595
+    },
+    {
+      "fold": 2,
+      "views": 160,
+      "feature_seconds": 0.5449385999818332,
+      "head_seconds": 0.2752968000131659,
+      "total_seconds": 0.8202353999949992,
+      "ms_per_view": 5.126471249968745
+    },
+    {
+      "fold": 3,
+      "views": 160,
+      "feature_seconds": 0.5143851999891922,
+      "head_seconds": 0.2490146000054665,
+      "total_seconds": 0.7633997999946587,
+      "ms_per_view": 4.771248749966617
+    }
+  ],
+  "views": 640,
+  "inputs": "Current degraded IR, mask, expert predictions, retrieval measures and released current prediction only.",
+  "priorities": [
+    "predictions\\voi\\f0.npz",
+    "predictions\\voi\\f1.npz",
+    "predictions\\voi\\f2.npz",
+    "predictions\\voi\\f3.npz"
+  ]
+}

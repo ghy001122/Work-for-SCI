@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-17T13:10:43.671550+00:00",
+  "inference_s": 5.176880099985283,
+  "roles": "4 x 160 degraded only",
+  "timings": [
+    {
+      "fold": 0,
+      "views": 160,
+      "feature_seconds": 2.8737546000047587,
+      "head_seconds": 0.15730329998768866,
+      "total_seconds": 3.0310578999924473,
+      "ms_per_view": 18.944111874952796
+    },
+    {
+      "fold": 1,
+      "views": 160,
+      "feature_seconds": 0.717696999956388,
+      "head_seconds": 0.035552000044845045,
+      "total_seconds": 0.7532490000012331,
+      "ms_per_view": 4.707806250007707
+    },
+    {
+      "fold": 2,
+      "views": 160,
+      "feature_seconds": 0.6344379000365734,
+      "head_seconds": 0.0388012999901548,
+      "total_seconds": 0.6732392000267282,
+      "ms_per_view": 4.207745000167051
+    },
+    {
+      "fold": 3,
+      "views": 160,
+      "feature_seconds": 0.6006909999996424,
+      "head_seconds": 0.0361136999563314,
+      "total_seconds": 0.6368046999559738,
+      "ms_per_view": 3.980029374724836
+    }
+  ],
+  "timing_scope": "CPU from cached current predictions and IR, includes file access and three head loads",
+  "heads": [
+    "fits\\voi\\f0.json",
+    "fits\\voi\\f1.json",
+    "fits\\voi\\f2.json",
+    "fits\\voi\\f3.json"
+  ],
+  "rule": "separate per-seed expected marginal F1 plus direction and count terms, mean priority"
+}

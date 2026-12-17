@@ -1,0 +1,12 @@
+fold,j,i,c,species,specimen,condition,slot,kind,k,reg,template_mu,center,detected,template_hit,published_hit,gain_over_template,loss_vs_template,new_over_both,delta_fp
+2,41,5,1,Bustamite,pair-R040014,mask10,3,template,3,0,357.0,357.0,356.0,646,646,,,,0
+2,72,141,1,Brazilianite,pair-R050504,mask10,4,full,1,0,646.0,645.8875318342166,646.0,,,,,,0
+2,82,8,2,Laumontite,pair-R040020,mask25,2,full,16,0,202.0,209.0446750404136,210.0,494,218|494,218,,218,-1
+2,91,43,2,Trilithionite,pair-R040105,mask25,4,full,0,0,528.0,524.0,524.0,,,,,,0
+2,106,116,2,Grossular,pair-R050312,mask25,2,half,5,0,524.0,525.0,526.0,372,372,,,,0
+2,113,144,2,Hauyne,pair-R050606,mask25,3,half,9,0,1067.0,1066.4292425611634,1068.0,,,,,,0
+2,114,148,2,Columbite-(Fe),pair-R060001,mask25,3,reg,0,1,394.0,393.3967254956563,394.0,,,,,,0
+2,116,150,2,Baddeleyite,pair-R060016,mask25,4,template,2,0,492.0,492.0,492.0,,,,,,0
+2,118,153,2,Eudialyte,pair-R060035,mask25,4,half,23,0,540.0,542.0,542.0,,,,,,0
+2,119,156,2,Baddeleyite,pair-R060078,mask25,4,reg,14,1,382.0,387.2803608576457,388.0,,,,,,0
+2,168,33,4,Clinozoisite,pair-R040085,snr10,2,template,1,0,915.0,915.0,914.0,920,920,,,,0

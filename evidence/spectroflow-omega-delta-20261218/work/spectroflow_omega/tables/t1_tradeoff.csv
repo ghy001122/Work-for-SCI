@@ -1,0 +1,5 @@
+event,views,species,fewer,equal,more,delta_tp,delta_fp,source
+lost,15,11,0,12,3,-15,3,scores/g3_views.csv
+gained,2,2,2,0,0,2,-2,scores/g3_views.csv
+unchanged,46,28,34,9,3,0,-29,scores/g3_views.csv
+all,63,34,36,21,6,-13,-28,scores/g3_views.csv

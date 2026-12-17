@@ -1,0 +1,5 @@
+safe_first,views,higher_auc_neural,lower_auc_neural,ties,unsupported_neural,unsupported_rule,median_rank_neural,median_rank_rule
+both,107,53,40,14,0,0,1.0,1.0
+neither,372,183,157,32,4,2,6.0,6.0
+neural,21,14,7,0,0,0,1.0,2.0
+physical,36,16,19,1,1,0,2.0,1.0

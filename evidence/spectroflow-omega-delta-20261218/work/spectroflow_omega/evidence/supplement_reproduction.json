@@ -1,0 +1,109 @@
+{
+  "scope": "Supplemental replay only. Original primary endpoints unchanged, not regenerated.",
+  "seconds": 21.00828609999735,
+  "commands": [
+    {
+      "command": "replay_selection.py",
+      "exit": 0,
+      "seconds": 10.516064700030256
+    },
+    {
+      "command": "bg_score.py",
+      "exit": 0,
+      "seconds": 7.625819200009573
+    }
+  ],
+  "primary_max_change": 0.0,
+  "selection": {
+    "passed": true,
+    "scope": "OOF selection only. No formal evaluations or external cases.",
+    "panels": "Panels 0 to 3 compare H, S, W and Simple on the same 66 training species per panel. Panel 4 covers 88 internal species for deployment. Overlapping panels must not be pooled as independent samples.",
+    "method": "The decision.logits forward pass reads three seed checkpoints on cached H features. Independent NumPy code applies all offsets, pools counts and checks lock ordering and all decisions. S is recomputed from slot K. W is the paired training-only control from each lock.",
+    "budget": "Same three caps for all methods. The raw degraded cap scales as 550/640 per view. This is 412.5 over 480 views, so 412 integer false peaks are permitted, and 550 over 640 views.",
+    "dominance": "Each counted H policy meets all caps and exceeds S, W and the same-round training-selected Simple on both clean and degraded F1. Control budget status is shown separately. Differences within 1e-12 are ties. These are descriptive comparisons, not significance tests.",
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "offsets": [
+      "direct",
+      "guard",
+      "precision",
+      "gain",
+      "exchange",
+      "caution"
+    ],
+    "checked_combinations": 240,
+    "max_abs_error": 4.440892098500626e-16,
+    "selection_and_counts_exact": true,
+    "by_panel": [
+      {
+        "panel": 0,
+        "n_H": 18,
+        "n_H_compliant": 0,
+        "n_H_compliant_beats_all_both": 0
+      },
+      {
+        "panel": 1,
+        "n_H": 18,
+        "n_H_compliant": 5,
+        "n_H_compliant_beats_all_both": 0
+      },
+      {
+        "panel": 2,
+        "n_H": 18,
+        "n_H_compliant": 0,
+        "n_H_compliant_beats_all_both": 0
+      },
+      {
+        "panel": 3,
+        "n_H": 18,
+        "n_H_compliant": 0,
+        "n_H_compliant_beats_all_both": 0
+      },
+      {
+        "panel": 4,
+        "n_H": 18,
+        "n_H_compliant": 0,
+        "n_H_compliant_beats_all_both": 0
+      }
+    ],
+    "details": "tables/selection_feasibility.csv"
+  },
+  "gaussian": {
+    "clean_spectra": 160,
+    "clean_max_abs": 2.9802322387695312e-08,
+    "peak_set_changes": 0,
+    "assigned_pair_changes": 0,
+    "clean_gallery_changes": 0,
+    "scored_degraded": 640,
+    "scored_stress": 1760,
+    "scored_supplement": 480,
+    "controls_checked": 350,
+    "controls_max_abs": 0.0,
+    "source": "side/bg_replay/SEAL.json",
+    "goal_reselected": false,
+    "primary_replaced": false
+  },
+  "paper": {
+    "status": "PASS",
+    "scope": "Regeneration and exact numeric checks for empirical values in the paper, supplement, claim index and final report. Protocol constants, labels, formulae, bibliographic details and ordered identifiers are fixed text. Numerical goal status is separate.",
+    "citations": 16,
+    "local_links": 111,
+    "article_words_including_tables": 5913,
+    "rendered_cells": 1674,
+    "source_tables": 38,
+    "by_document": {
+      "evidence/claims.csv": 121,
+      "manuscript/main.md": 668,
+      "manuscript/supplement.md": 647,
+      "FINAL.md": 238
+    },
+    "mismatches": 0,
+    "endpoint_source_max_abs_error": 0.0,
+    "locked_spectrum_replay_exact": 46,
+    "locked_spectrum_replay_max_abs_error": 0.0,
+    "goal_exit_code": 1
+  }
+}

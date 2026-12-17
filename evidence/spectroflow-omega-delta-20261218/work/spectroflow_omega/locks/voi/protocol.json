@@ -1,0 +1,64 @@
+{
+  "utc": "2026-12-17T12:45:22.259397+00:00",
+  "version": "omega-voi-v1",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "depth": 0,
+      "hidden": 32,
+      "lr": 0.001,
+      "count_weight": 1.0,
+      "target": "basic directed risk and retrieval evidence"
+    },
+    {
+      "round": 2,
+      "depth": 1,
+      "hidden": 40,
+      "lr": 0.002,
+      "count_weight": 1.35,
+      "target": "separate gap and noise burden, expert and peak disagreement"
+    },
+    {
+      "round": 3,
+      "depth": 2,
+      "hidden": 48,
+      "lr": 0.002,
+      "count_weight": 2.0,
+      "target": "predicted peak support, fragile evidence and residual interactions"
+    }
+  ],
+  "epochs": 48,
+  "clip": 1,
+  "weight_decay": 0.01,
+  "selection": "For f, form predictions of direct F/H(T minus q) on each q in T. Cross-fit each VOI recipe on the two prespecified 11-species halves of q in both directions. No held-out VOI species enters this upstream model. Compare proxy ranks only within the 66 training species. Pooling these small heads estimates training-side ordering, not independent performance.",
+  "criterion": "Macro F1 gain over exact random averaged with weights .25/.50/.25 over 10/25/50 percent. Subtract .04 times total FP change per view and .08 times its positive part, averaged at the same weights. Break ties by earlier round. All scores use all three seeds.",
+  "final": "Refit only the selected head with all three seeds using paired outputs under the final fixed generator policy. These pairs may have informed upstream selection and are never treated as validation outcomes.",
+  "features": "Current IR and mask, retrieval distance, expert disagreement, K risk, relative action probability, predicted peaks and subthreshold structure. No restored inputs or spectra, specimen/species/counts or condition labels in features.",
+  "ranking": "For each seed use E[dF1|events] + .05(P(zero to hit)-P(hit to zero)) + .02 E[dTP] - .02 E[dFP]. Average raw seed priorities.",
+  "controls": [
+    "triage",
+    "distance",
+    "few",
+    "current",
+    "fixed",
+    "random",
+    "none"
+  ],
+  "archive": "spectroflow_final/voi/priority*.npz, complete arm of joint score. The fixed queue requires the historical model and head.",
+  "main": "global 160 specimens per condition",
+  "secondary": "within_fold 40 specimens each",
+  "budgets": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "reference": "same-specimen clean prediction from the same policy, full 1814 positions per action",
+  "draws": 10000,
+  "seed": 2026,
+  "criterion_fp": "upper end of equal-tailed 95% interval for total FP difference versus random, strictly below zero"
+}

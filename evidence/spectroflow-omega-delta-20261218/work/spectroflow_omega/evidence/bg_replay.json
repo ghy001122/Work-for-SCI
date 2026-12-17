@@ -1,0 +1,15 @@
+{
+ "clean_spectra": 160,
+ "clean_max_abs": 2.9802322387695312e-08,
+ "peak_set_changes": 0,
+ "assigned_pair_changes": 0,
+ "clean_gallery_changes": 0,
+ "scored_degraded": 640,
+ "scored_stress": 1760,
+ "scored_supplement": 480,
+ "controls_checked": 350,
+ "controls_max_abs": 0.0,
+ "source": "side/bg_replay/SEAL.json",
+ "goal_reselected": false,
+ "primary_replaced": false
+}

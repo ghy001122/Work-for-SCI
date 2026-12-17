@@ -1,0 +1,3 @@
+starting_arm,changed_decisions,distinct_subsets,positive_net,positive_and_main_303,positive_and_main_305,positive_and_both,fraction_all,fraction_given_positive,best_303_given_positive,best_305_given_positive
+Delta,10,62088566355816,66,0,0,0,0.0,0.0,0.118786214830558,0.12144991178248878
+Delta,11,581374757695368,15918,5,729,5,8.600304594957885e-15,0.0003141098127905516,0.120127147243127,0.12278205119563107

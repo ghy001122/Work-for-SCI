@@ -1,0 +1,6 @@
+query,fit_groups,donor_groups,stage1_ensemble,stage2_ensemble,purpose
+0,123,123,F_t123_s2026|F_t123_s2027|F_t123_s2028,H_t123_s2026|H_t123_s2027|H_t123_s2028,grouped
+1,023,023,F_t023_s2026|F_t023_s2027|F_t023_s2028,H_t023_s2026|H_t023_s2027|H_t023_s2028,grouped
+2,013,013,F_t013_s2026|F_t013_s2027|F_t013_s2028,H_t013_s2026|H_t013_s2027|H_t013_s2028,grouped
+3,012,012,F_t012_s2026|F_t012_s2027|F_t012_s2028,H_t012_s2026|H_t012_s2027|H_t012_s2028,grouped
+E,0123,0123,F_t0123_s2026|F_t0123_s2027|F_t0123_s2028,H_t0123_s2026|H_t0123_s2027|H_t0123_s2028,retrospective

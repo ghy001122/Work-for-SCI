@@ -1,0 +1,232 @@
+{
+  "clean_f1": {
+    "source": "tables/endpoints.csv",
+    "row": "clean_f1",
+    "column": "value"
+  },
+  "top1": {
+    "source": "tables/endpoints.csv",
+    "row": "top1",
+    "column": "value"
+  },
+  "clean_mfp": {
+    "source": "tables/endpoints.csv",
+    "row": "clean_mfp",
+    "column": "value"
+  },
+  "deg_f1": {
+    "source": "tables/endpoints.csv",
+    "row": "deg_f1",
+    "column": "value"
+  },
+  "deg_mfp": {
+    "source": "tables/endpoints.csv",
+    "row": "deg_mfp",
+    "column": "value"
+  },
+  "deg_fp": {
+    "source": "tables/endpoints.csv",
+    "row": "deg_fp",
+    "column": "value"
+  },
+  "mask25": {
+    "source": "tables/endpoints.csv",
+    "row": "mask25",
+    "column": "value"
+  },
+  "snr10": {
+    "source": "tables/endpoints.csv",
+    "row": "snr10",
+    "column": "value"
+  },
+  "clean_vs_S": {
+    "source": "tables/endpoints.csv",
+    "row": "clean_vs_S",
+    "column": "value"
+  },
+  "clean_vs_W": {
+    "source": "tables/endpoints.csv",
+    "row": "clean_vs_W",
+    "column": "value"
+  },
+  "clean_vs_Simple": {
+    "source": "tables/endpoints.csv",
+    "row": "clean_vs_Simple",
+    "column": "value"
+  },
+  "deg_vs_S": {
+    "source": "tables/endpoints.csv",
+    "row": "deg_vs_S",
+    "column": "value"
+  },
+  "deg_vs_W": {
+    "source": "tables/endpoints.csv",
+    "row": "deg_vs_W",
+    "column": "value"
+  },
+  "deg_vs_Simple": {
+    "source": "tables/endpoints.csv",
+    "row": "deg_vs_Simple",
+    "column": "value"
+  },
+  "stress_f1": {
+    "source": "tables/endpoints.csv",
+    "row": "stress_f1",
+    "column": "value"
+  },
+  "stress_fp": {
+    "source": "tables/endpoints.csv",
+    "row": "stress_fp",
+    "column": "value"
+  },
+  "stress_empty": {
+    "source": "tables/endpoints.csv",
+    "row": "stress_empty",
+    "column": "value"
+  },
+  "stress_mislead_vs_R2": {
+    "source": "tables/endpoints.csv",
+    "row": "stress_mislead_vs_R2",
+    "column": "value"
+  },
+  "stress_vs_S": {
+    "source": "tables/endpoints.csv",
+    "row": "stress_vs_S",
+    "column": "value"
+  },
+  "stress_vs_W": {
+    "source": "tables/endpoints.csv",
+    "row": "stress_vs_W",
+    "column": "value"
+  },
+  "stress_vs_R2": {
+    "source": "tables/endpoints.csv",
+    "row": "stress_vs_R2",
+    "column": "value"
+  },
+  "net_tp": {
+    "source": "tables/endpoints.csv",
+    "row": "net_tp",
+    "column": "value"
+  },
+  "hard537": {
+    "source": "tables/endpoints.csv",
+    "row": "hard537",
+    "column": "value"
+  },
+  "shift_mae_diff": {
+    "source": "tables/endpoints.csv",
+    "row": "shift_mae_diff",
+    "column": "value"
+  },
+  "shift_net_tp": {
+    "source": "tables/endpoints.csv",
+    "row": "shift_net_tp",
+    "column": "value"
+  },
+  "shift_release_unique": {
+    "source": "tables/endpoints.csv",
+    "row": "shift_release_unique",
+    "column": "value"
+  },
+  "ext303_f1": {
+    "source": "tables/endpoints.csv",
+    "row": "ext303_f1",
+    "column": "value"
+  },
+  "ext303_vs_S": {
+    "source": "tables/endpoints.csv",
+    "row": "ext303_vs_S",
+    "column": "value"
+  },
+  "ext303_net_tp": {
+    "source": "tables/endpoints.csv",
+    "row": "ext303_net_tp",
+    "column": "value"
+  },
+  "ext303_edits": {
+    "source": "tables/endpoints.csv",
+    "row": "ext303_edits",
+    "column": "value"
+  },
+  "ext305_f1": {
+    "source": "tables/endpoints.csv",
+    "row": "ext305_f1",
+    "column": "value"
+  },
+  "ext305_vs_S": {
+    "source": "tables/endpoints.csv",
+    "row": "ext305_vs_S",
+    "column": "value"
+  },
+  "ext305_net_tp": {
+    "source": "tables/endpoints.csv",
+    "row": "ext305_net_tp",
+    "column": "value"
+  },
+  "ext305_edits": {
+    "source": "tables/endpoints.csv",
+    "row": "ext305_edits",
+    "column": "value"
+  },
+  "voi25": {
+    "source": "tables/endpoints.csv",
+    "row": "voi25",
+    "column": "value"
+  },
+  "voi25_vs_random": {
+    "source": "tables/endpoints.csv",
+    "row": "voi25_vs_random",
+    "column": "value"
+  },
+  "voi25_fp_delta": {
+    "source": "tables/endpoints.csv",
+    "row": "voi25_fp_delta",
+    "column": "value"
+  },
+  "voi25_fp_upper95": {
+    "source": "tables/endpoints.csv",
+    "row": "voi25_fp_upper95",
+    "column": "value"
+  },
+  "voi10_vs_random": {
+    "source": "tables/endpoints.csv",
+    "row": "voi10_vs_random",
+    "column": "value"
+  },
+  "voi10_vs_risk": {
+    "source": "tables/endpoints.csv",
+    "row": "voi10_vs_risk",
+    "column": "value"
+  },
+  "voi10_vs_few": {
+    "source": "tables/endpoints.csv",
+    "row": "voi10_vs_few",
+    "column": "value"
+  },
+  "voi25_vs_risk": {
+    "source": "tables/endpoints.csv",
+    "row": "voi25_vs_risk",
+    "column": "value"
+  },
+  "voi25_vs_few": {
+    "source": "tables/endpoints.csv",
+    "row": "voi25_vs_few",
+    "column": "value"
+  },
+  "voi50_vs_random": {
+    "source": "tables/endpoints.csv",
+    "row": "voi50_vs_random",
+    "column": "value"
+  },
+  "voi50_vs_risk": {
+    "source": "tables/endpoints.csv",
+    "row": "voi50_vs_risk",
+    "column": "value"
+  },
+  "voi50_vs_few": {
+    "source": "tables/endpoints.csv",
+    "row": "voi50_vs_few",
+    "column": "value"
+  }
+}

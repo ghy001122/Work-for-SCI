@@ -1,0 +1,23 @@
+{
+  "event_id": "70d020ae-48e6-4b9f-b7dc-b6aaf8906cd0",
+  "n_events": 1,
+  "registered_specimens": 9,
+  "registered_species": 8,
+  "scorable_specimens": 9,
+  "scorable_species": 8,
+  "unscorable": [],
+  "primary": {
+    "stratum": "all",
+    "comparison": "Delta - S",
+    "metric": "f1",
+    "species": 8,
+    "specimens": 9,
+    "delta": -0.019444444444444438,
+    "lower95": -0.08333333333333333,
+    "upper95": 0.025000000000000015,
+    "exact_p": 1.0,
+    "positive": 1,
+    "zero": 6,
+    "negative": 1
+  }
+}

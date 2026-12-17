@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Regeneration and exact numeric checks for empirical values in the paper, supplement, claim index and final report. Protocol constants, labels, formulae, bibliographic details and ordered identifiers are fixed text. Numerical goal status is separate.",
+  "citations": 16,
+  "local_links": 111,
+  "article_words_including_tables": 5913,
+  "rendered_cells": 1674,
+  "source_tables": 38,
+  "by_document": {
+    "evidence/claims.csv": 121,
+    "manuscript/main.md": 668,
+    "manuscript/supplement.md": 647,
+    "FINAL.md": 238
+  },
+  "mismatches": 0,
+  "endpoint_source_max_abs_error": 0.0,
+  "locked_spectrum_replay_exact": 46,
+  "locked_spectrum_replay_max_abs_error": 0.0,
+  "goal_exit_code": 1
+}

@@ -1,0 +1,5 @@
+cohort,wave,n_pairs,n_species,n_observations,n_specimens,n_unique_paired,n_triple,n_without_common,n_with_shares,n_no_support,n_matched_peaks,n_532,n_other,unmatched_532,unmatched_other,n_same_pred,n_different_pred,n_only_532,n_only_other,n_neither
+303,780,238,197,734,392,340,2,5,197,0,1057,1640,1741,583,684,84,0,5,3,965
+303,785,104,86,734,392,340,2,0,88,0,469,696,705,227,236,49,0,3,3,414
+305,780,238,197,736,394,340,2,5,197,0,1057,1640,1741,583,684,84,0,5,3,965
+305,785,104,86,736,394,340,2,0,88,0,469,696,705,227,236,49,0,3,3,414

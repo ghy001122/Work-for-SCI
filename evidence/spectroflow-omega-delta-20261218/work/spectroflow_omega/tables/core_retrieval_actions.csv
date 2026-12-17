@@ -1,0 +1,8 @@
+action,kind,event,queries,species,nearest_changed,edited
+0,K,still_wrong,2,1,0,0
+1,T0,lost,1,1,1,1
+1,T0,retained,24,17,0,24
+1,T0,still_wrong,30,19,0,30
+1,T1,gained,1,1,1,1
+1,T1,retained,8,4,0,8
+1,T1,still_wrong,6,3,1,6

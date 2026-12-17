@@ -45,3 +45,10 @@ evidence/spectroflow-20261216/models/**/*.pt binary
 evidence/spectroflow-repair-20261216/** -text whitespace=cr-at-eol
 evidence/spectroflow-repair-20261216/runs/**/*.pt binary
 evidence/spectroflow-repair-20261216/tables/*.gz binary
+
+# Preserve archived Omega and Delta payloads, seal hashes and source line endings.
+evidence/spectroflow-omega-delta-20261218/** -text whitespace=cr-at-eol
+evidence/spectroflow-omega-delta-20261218/**/*.pt binary
+evidence/spectroflow-omega-delta-20261218/**/*.gz binary
+evidence/spectroflow-omega-delta-20261218/**/*.svg whitespace=cr-at-eol,-blank-at-eol
+evidence/spectroflow-omega-delta-20261218/**/*.py whitespace=cr-at-eol,-blank-at-eof

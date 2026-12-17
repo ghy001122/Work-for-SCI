@@ -6,6 +6,16 @@ IR 和 Raman 都观察晶格或分子的振动响应，峰的可见性和强度�
 
 研究参照为 Zhu 与 Tadesse 的 SpectroGen。原工作提供 IR–Raman 数据和生成模型。本项目先重建同标本配对与物种隔离协议，完成本机对照，再从真实共同漏峰出发检验检索、逐峰编辑与新生。原论文的图像指标与本项目的数值谱指标各有评估条件。[SpectroGen 论文](https://doi.org/10.1016/j.matt.2025.102434) · [基线复核](../reports/spectrogen-v32.md)
 
+## SpectroFlow Ω 与 Δ 如何检验真实峰恢复
+
+**S 的含义按轮次限定。** 在 Ω 与 Δ 中，平滑父谱根据 IR 覆盖、粗糙度及供体距离，混合硬规则 G7、专家一致性修复 P 与稳健专家 R2。小训练库使用按支持归一、物种平衡的低通背景，66 种使用对应折先验，88 种部署使用既有背景和路由。旧 Repair 的内部标定和同名 Smooth 结果单列。[上游计算](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/src/omega_upstream.py) · [Ω 方法](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/main.md)
+
+**Ω** 用 PhysASU-Net 结合 IR 分块与供体家族证据，保留父谱，在保护式替换与容许漏掉一个弱检出的替换之间竞争，并可提供三个单线选择。训练时在固定动作集上用动态规划计算物种级期望峰 F1，模型输出实际可重检的谱。容许弱峰删除导致 15 个旧命中丢失。[动作统计](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/tables/t1_tradeoff.csv)
+
+**Δ** 把决定细化到已有峰与新增峰。物种库按出现、有效域内未出现、缺支持三态计算有正负方向的共现关系。局部 IR 卷积、专家特征和跨峰注意力共同估计保留、新增、可达和中心位移。混合物理分后，受保护的线形渲染提供保留、抑制、加一、交换、加二五种操作。完整峰表须通过几何检验。[特征](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/src/delta_inputs.py) · [网络](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/src/peaknet.py) · [动作与物理约束](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/src/delta_menu.py)
+
+**归因**　Rule 自行排序同一候选池，Simple 重用 Δ 的完整动作谱，NoShift 固定动作并取消中心位移。对比 S、Rule、Simple 的结果分别反映全部编辑、与物理规则的差异及相同动作下的读出差异。正负候选对的 AUC、首位安全率、逐谱 TP 和去重身份覆盖是不同终点。[对照定义](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/protocol/CONTROL.md) · [英文机制补充](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/SUPPLEMENT.md)
+
 ## SpectroFlow-Repair 如何区分底谱与编辑贡献
 
 此前的 SpectroFlow 偶尔选择整条谱都达不到检峰线的输出。保留原系统，并加入一个仅在 D 未经编辑且峰高不足时回退的对照，可以估计简单规则能解决多少空谱问题。新方法直接从已有的 Smooth 底谱出发。它按 IR 覆盖率、粗糙度和检索分位连续混合 G7、R2 与 P，使用弱峰一致性来限定线位。P 可能已含冻结神经路由的贡献。将 Repair 与 Smooth 配对，才能隔离本轮新增网络的作用。

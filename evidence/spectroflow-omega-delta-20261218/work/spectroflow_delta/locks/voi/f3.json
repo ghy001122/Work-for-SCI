@@ -1,0 +1,219 @@
+{
+  "utc": "2026-12-17T14:39:08.180053+00:00",
+  "fold": 3,
+  "version": "VOI-Delta-1",
+  "selected": {
+    "price": 0.015,
+    "predicted_delta_per_action": -0.30485027557452865,
+    "by_condition": [
+      -0.04296414507544033,
+      -0.3520714966280082,
+      -0.499649148634415,
+      -0.3247163119602511
+    ]
+  },
+  "grid": [
+    {
+      "price": 0.01,
+      "predicted_delta_per_action": -0.254267574555052,
+      "by_condition": [
+        0.057504659361265004,
+        -0.3520714966280082,
+        -0.39778714899321366,
+        -0.3247163119602511
+      ]
+    },
+    {
+      "price": 0.015,
+      "predicted_delta_per_action": -0.30485027557452865,
+      "by_condition": [
+        -0.04296414507544033,
+        -0.3520714966280082,
+        -0.499649148634415,
+        -0.3247163119602511
+      ]
+    },
+    {
+      "price": 0.02,
+      "predicted_delta_per_action": -0.3302666744096038,
+      "by_condition": [
+        -0.04296414507544033,
+        -0.45373709196830864,
+        -0.499649148634415,
+        -0.3247163119602511
+      ]
+    },
+    {
+      "price": 0.025,
+      "predicted_delta_per_action": -0.3726899857905459,
+      "by_condition": [
+        -0.19738082525567652,
+        -0.469013657311841,
+        -0.499649148634415,
+        -0.3247163119602511
+      ]
+    },
+    {
+      "price": 0.03,
+      "predicted_delta_per_action": -0.3851145555936686,
+      "by_condition": [
+        -0.19738082525567652,
+        -0.469013657311841,
+        -0.5493474278469057,
+        -0.3247163119602511
+      ]
+    },
+    {
+      "price": 0.04,
+      "predicted_delta_per_action": -0.44335812672506014,
+      "by_condition": [
+        -0.3602126959585241,
+        -0.4885640653231311,
+        -0.564604791338775,
+        -0.3600509542798105
+      ]
+    },
+    {
+      "price": 0.05,
+      "predicted_delta_per_action": -0.5171676185879045,
+      "by_condition": [
+        -0.5515117132990863,
+        -0.4885640653231311,
+        -0.6685437414495901,
+        -0.3600509542798105
+      ]
+    },
+    {
+      "price": 0.06,
+      "predicted_delta_per_action": -0.547855667335119,
+      "by_condition": [
+        -0.6196059907563165,
+        -0.4885640653231311,
+        -0.7232016589812181,
+        -0.3600509542798105
+      ]
+    },
+    {
+      "price": 0.08,
+      "predicted_delta_per_action": -0.6133879417351925,
+      "by_condition": [
+        -0.7162468467600439,
+        -0.5706663520302001,
+        -0.8065876138707154,
+        -0.3600509542798105
+      ]
+    },
+    {
+      "price": 0.1,
+      "predicted_delta_per_action": -0.6482239033098679,
+      "by_condition": [
+        -0.7962992275954065,
+        -0.6299578174935393,
+        -0.8065876138707154,
+        -0.3600509542798105
+      ]
+    },
+    {
+      "price": 0.12,
+      "predicted_delta_per_action": -0.6798708203378332,
+      "by_condition": [
+        -0.847183170269978,
+        -0.6299578174935393,
+        -0.8065876138707154,
+        -0.43575467971710025
+      ]
+    },
+    {
+      "price": 0.15,
+      "predicted_delta_per_action": -0.7077785237350012,
+      "by_condition": [
+        -0.9098876227031714,
+        -0.666251663695235,
+        -0.8065876138707154,
+        -0.448387194670883
+      ]
+    },
+    {
+      "price": 0.18,
+      "predicted_delta_per_action": -0.721998785918311,
+      "by_condition": [
+        -0.9258493305676971,
+        -0.666251663695235,
+        -0.815154234546293,
+        -0.4807399148640188
+      ]
+    }
+  ],
+  "species": 66,
+  "pairs": 480,
+  "features": [
+    "distance",
+    "full_peaks",
+    "coverage",
+    "ir_rough",
+    "margin",
+    "amplitude",
+    "energy",
+    "mean_y",
+    "strongest",
+    "weakest",
+    "strong_avg",
+    "subthreshold",
+    "weak_margin",
+    "near_threshold",
+    "fragile_count",
+    "strong_low",
+    "strong_high",
+    "expert_spread",
+    "expert_min_distance",
+    "expert_max_distance",
+    "vacancy",
+    "fragile_single",
+    "consensus",
+    "gap_runs",
+    "longest_gap",
+    "ir_mean",
+    "ir_std",
+    "median_rough",
+    "high_rough",
+    "rough_times_peaks",
+    "gap_times_distance",
+    "distance_times_peaks",
+    "D_n",
+    "D_distance",
+    "D_unique",
+    "R1_n",
+    "R1_distance",
+    "R1_unique",
+    "R2_n",
+    "R2_distance",
+    "R2_unique",
+    "G7_n",
+    "G7_distance",
+    "G7_unique",
+    "coverage_0",
+    "rough_0",
+    "coverage_1",
+    "rough_1",
+    "coverage_2",
+    "rough_2",
+    "residual_2.0",
+    "strong_contrast_2.0",
+    "strong_best_contrast_2.0",
+    "strong_covered_2.0",
+    "weak_contrast_2.0",
+    "weak_best_contrast_2.0",
+    "weak_covered_2.0",
+    "residual_8.0",
+    "strong_contrast_8.0",
+    "strong_best_contrast_8.0",
+    "strong_covered_8.0",
+    "weak_contrast_8.0",
+    "weak_best_contrast_8.0",
+    "weak_covered_8.0"
+  ],
+  "n_provisional": 18,
+  "n_final": 3,
+  "seconds": 7.179793099989183,
+  "prep_seconds": 1.7934039999963716
+}

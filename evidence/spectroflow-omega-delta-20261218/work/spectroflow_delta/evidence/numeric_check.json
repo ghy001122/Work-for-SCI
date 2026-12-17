@@ -1,0 +1,10 @@
+{
+  "verified": {
+    "manuscript/main.md": 542,
+    "FINAL.md": 581
+  },
+  "source_tables": 33,
+  "display_mismatches": 0,
+  "raw_locator_mismatches": 0,
+  "scope": "Marked results, including empirical table entries and repeated uses. Row 1 is the first CSV data record. Design constants, specimen labels, references, captions in linked figures and bibliography are outside the count."
+}

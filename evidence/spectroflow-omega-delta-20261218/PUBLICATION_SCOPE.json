@@ -1,0 +1,141 @@
+{
+  "snapshot": "spectroflow-omega-delta-20261218",
+  "as_of": "2026-12-18",
+  "prior_public_commit": "d814c5b3063e5f826e301c24eb5143366094cd92",
+  "scope": "Public research evidence for review. No training, reselection, new target access or new submission.",
+  "upstream_review_bundle": {
+    "filename": "SpectroFlow_Omega_Delta_frozen_review_20261218.zip",
+    "bytes": 321661828,
+    "sha256": "b3b8b18a4a65d6b4cc2d97af9db22f395b7e961ef8f93c36a9cf0c346af5ea65",
+    "included_as_zip": false
+  },
+  "decision": {
+    "Omega_main": 7,
+    "Delta_main": 12,
+    "main_n": 46,
+    "stretch_met_each": 0,
+    "stretch_n": 8,
+    "promotion": false,
+    "retained": "PhysRoute-Former (original frozen study)",
+    "performance_checker_exit_each": 1
+  },
+  "interpretation": {
+    "development_species": 88,
+    "development_specimens": 160,
+    "reference_identities": 794,
+    "views_per_specimen": 5,
+    "retrospective_nested_cohorts": [
+      [
+        303,
+        392,
+        734
+      ],
+      [
+        305,
+        394,
+        736
+      ]
+    ],
+    "additional_same_archive_test": {
+      "species": 8,
+      "specimens": 9,
+      "reference_peaks": 45,
+      "original_unblind_events": 1,
+      "new_events": 0
+    },
+    "diagnostics_after_lock": true
+  },
+  "publication_files_including_manifest": 1898,
+  "manifest": "manifest.csv",
+  "manifest_excludes": [
+    "manifest.csv"
+  ],
+  "unchanged_drafts_and_decisions": {
+    "work/spectroflow_omega/manuscript/main.md": "446d7aa8b98d9d78f219dd656f91f79c84cf9b202b3b0965c16c13d81ecce7b0",
+    "work/spectroflow_omega/manuscript/supplement.md": "e703d148e04ee37356fba36d107c9c256686cc9b4a7cb8e2be857a834c493919",
+    "work/spectroflow_delta/manuscript/main.md": "efb9a91dc08e983ed53ea02751126d7e941c70243ec0fe9e7de9cad209c84ab5",
+    "work/spectroflow_omega/continuation_delta/SUPPLEMENT.md": "f3ad9de6ec5a8f38a30518fe1cba7a70d1f88c79c901efe16f330f0ddd9933b9",
+    "work/spectroflow_omega/FINAL.md": "3281cf578f4c48da7c150e8f5f3f4a9d692cbb5124dcf41ac0e594ff9e8e6fe2",
+    "work/spectroflow_delta/FINAL.md": "1e85567e2d9c611c055e368becc793933bce06f98dd5ee81784bf7d9d6410b89"
+  },
+  "replay": {
+    "quick": "python -B -I -X utf8 check.py",
+    "base": "python -B -I -X utf8 review.py",
+    "full": "python -B -I -X utf8 review.py --all",
+    "tested_python": "3.12.4",
+    "cpu_only": true,
+    "training_reproduction": false,
+    "full_raw_rebuild": false,
+    "expected_full_steps": 11,
+    "entrypoints": "See README.md. Bound inputs are verified before replay. The original Omega release records scope, not per-file checksums. Publication hashes only establish the bytes of this snapshot.",
+    "original_reference": "work/spectroflow_omega/continuation_delta/receipts/20261217T160623775988Z/verification.json"
+  },
+  "included_counts": {
+    "pt_Omega": 339,
+    "pt_Delta": 99,
+    "prediction_directory_npz_Omega": 53,
+    "prediction_directory_npz_Delta": 37,
+    "paper_panels": 13,
+    "printed_values_in_tables": 925,
+    "draft_reference_occurrences": 2933
+  },
+  "adapted_from_review_bundle": [
+    "work/spectroflow_delta/evidence/MECHANISM.md",
+    "work/spectroflow_delta/evidence/README.md",
+    "work/spectroflow_delta/independent/PROTOCOL.md",
+    "work/spectroflow_delta/src/check_selection.py",
+    "work/spectroflow_delta/src/delta_menu.py",
+    "work/spectroflow_delta/src/eval_replay.py",
+    "work/spectroflow_omega/continuation_delta/DELIVERY.md",
+    "work/spectroflow_omega/continuation_delta/README.md",
+    "work/spectroflow_omega/continuation_delta/gallery_check/verify.py",
+    "work/spectroflow_omega/continuation_delta/ranks.py",
+    "work/spectroflow_omega/continuation_delta/readout.py",
+    "work/spectroflow_omega/continuation_delta/seed_evidence/README.md",
+    "work/spectroflow_omega/evidence/README.md",
+    "work/spectroflow_omega/side/bg_replay/pre_supplement/FINAL.md",
+    "work/spectroflow_omega/src/replay_selection.py"
+  ],
+  "added_to_review_bundle_selection": [
+    ".gitignore",
+    "README.md",
+    "check.py",
+    "replay_delta.py",
+    "requirements-extra.txt",
+    "review.py",
+    "work/spectroflow_omega/cache/H/t012_q3_oof.npz",
+    "work/spectroflow_omega/cache/H/t013_q2_oof.npz",
+    "work/spectroflow_omega/cache/H/t01_q2.npz",
+    "work/spectroflow_omega/cache/H/t01_q3.npz",
+    "work/spectroflow_omega/cache/H/t023_q1_oof.npz",
+    "work/spectroflow_omega/cache/H/t02_q1.npz",
+    "work/spectroflow_omega/cache/H/t02_q3.npz",
+    "work/spectroflow_omega/cache/H/t03_q1.npz",
+    "work/spectroflow_omega/cache/H/t03_q2.npz",
+    "work/spectroflow_omega/cache/H/t123_q0_oof.npz",
+    "work/spectroflow_omega/cache/H/t12_q0.npz",
+    "work/spectroflow_omega/cache/H/t12_q3.npz",
+    "work/spectroflow_omega/cache/H/t13_q0.npz",
+    "work/spectroflow_omega/cache/H/t13_q2.npz",
+    "work/spectroflow_omega/cache/H/t23_q0.npz",
+    "work/spectroflow_omega/cache/H/t23_q1.npz",
+    "work/spectroflow_omega/continuation_delta/portable_verification.json",
+    "work/spectroflow_omega/continuation_delta/review_tools/frozen_geometry.py"
+  ],
+  "changes": [
+    "Reader indices, portable replay, stage-aware links and receipt routing. Selection, ledger and diagnostic checks compare in memory or in temporary directories.",
+    "The Delta menu reads precomputed features through local imports. The development scorer uses the original geometry and compact scoring arrays. No prices, weights, outputs or target criteria changed.",
+    "Added 16 Omega H input caches, frozen geometry, CPU replay and a hash/ledger verifier. Original methods and historical paths are provided for provenance, not all original execution paths are standalone.",
+    "The original Delta roster lock contains a generic project-root path to a historical pairs.csv. That path is preserved for seal integrity and not required by replay."
+  ],
+  "not_distributed": [
+    "Bulk raw archives and the isolated additional-test Raman source files",
+    "Private task material, infrastructure scripts, scheduler logs, redundant receipts and intermediate workspace state",
+    "Some upstream/proxy fit assets including joblib files and smaller-role Omega feature weights, full training corpora and original execution environment"
+  ],
+  "sources": [
+    "https://doi.org/10.1016/j.matt.2025.102434",
+    "https://www.rruff.net/about/"
+  ],
+  "terms": "Scientific data and earlier implementations retain their own provenance and terms. See ../../docs/data-and-evidence.md."
+}

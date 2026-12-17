@@ -1,0 +1,7 @@
+﻿Localization,Nominal,Units,Coverage,Detected & covered,Vacuous,Mean width
+empirical,80%,443,0.841986,0.117443,0.000000,30.01
+empirical,90%,443,0.939052,0.130982,0.000000,40.00
+split matched,80%,73,0.890411,0.890411,0.000000,44.88
+split matched,90%,73,0.958904,0.958904,0.000000,46.96
+split joint,80%,88,1.000000,0.011364,1.000000,∞
+split joint,90%,88,1.000000,0.011364,1.000000,∞

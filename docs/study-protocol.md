@@ -2,6 +2,16 @@
 
 2026-12-11 完成单档案未见矿物种外部验证。开发期沿用冻结 B/B_G、11/11 标定与双代表选择。Table 4 使用在历史 IR 审计之前登记的队列和主次比较，按下文所列修订执行。[Table 4 规则摘录](../evidence/physpec-table4-20261211/protocol.json) · [PhySpec-Bridge 开发规格](physpec-bridge/README.md) · [V2 历史规格](specbridge-v2/README.md)
 
+## 2026-12-17 至 18 日 · Ω、Δ 与新种检验
+
+[两轮主判](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/comparison.csv) · [Ω 角色](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/protocol/scope.csv) · [Δ 方案](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/protocol/PLAN.md) · [选择规则](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/protocol/READOUT.md) · [Δ 内选锁](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/locks/GENERATOR.json) · [正式预测锁](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/locks/SEALED.json)
+
+- 开发期 88 种、160 件，按物种四折，每折 22 种、40 件，同标本五视图不拆开。其余 66 种内轮换 44 种拟合、22 种选型。训练特征另排除自身供体组。66 种重拟后评价固定留出折，部署用 88 种训练侧折外结果。旧阶段的对侧 11/11 标定仅适用于当时协议。2026–2028 三种子全部集成。
+- Mask10、Mask25 是人工低端缺失，SNR20、SNR10 是加性高斯噪声模拟。连续有效段内突出度 0.10、最小距离 8 cm⁻¹，±8 cm⁻¹ 一对一匹配。先按种与工况合并计数，再对物种和工况等权。检索仅限 38 种、72 个有同种参考件的正常查询。外部无独立检索库。
+- 三项误报上限为正常宏 1.171、退化宏 0.960、退化总数 550/640 视图。训练侧按面板规模折算原始 FP 额度。Δ 先最小化正的相对超限和，再最大化 0.30 正常 + 0.50 退化 + 0.10 Mask25 + 0.10 SNR10 的宏 F1 加权和，按退化命中数与固定次序破平。Rule、Simple 和神经配方有各自的冻结选项。没有按正式成绩选种子或动作。
+- 46 项主判和 8 项冲刺覆盖内部识别、压力、峰恢复、旧外部回顾和模拟补测。另列已见 IR 库存、未参与拟合的 [8 种 9 件](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/PROTOCOL.md)，以相对 S 的物种宏 F1 配对差为主，直接跨激发迁移。预测先[单独封存](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/SEAL.json)，原[唯一事件](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/UNBLIND_EVENT.json)已发生。该试验不抵换验收条件。复算从既有记录开始。
+- 内部区间按折分层，以物种配对重抽 10,000 次。锁后分析、模拟补测与已知结果条件下的上限按描述性证据解释，不能用于改选。[重放边界](../evidence/spectroflow-omega-delta-20261218/PUBLICATION_SCOPE.json)
+
 ## 2026-12-16 SpectroFlow-Repair 的锁定与判据
 
 SF-Repair-01 沿用 [原始 29 条判据](../evidence/spectroflow-repair-20261216/input/context/targets_original.csv)与历史上游。每折 22 种整组留出，其余组按 44/22 做轮换内选，66 种重拟。外部全量用 88 种。每个训练范围的 Repair 和匹配 MLP 各训练三种子，先分别平均两个输出的原始 logits，再排序和放行。每种架构、每个评估范围比较 KEEP 与 ADD、JOINT 两种模式各六个内层数值门限，共 130 个候选。四折实际为 JOINT、JOINT、JOINT、KEEP，全量部署为 KEEP。固定 6% 探针和单种子只用于诊断。

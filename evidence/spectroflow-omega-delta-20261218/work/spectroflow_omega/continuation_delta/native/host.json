@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-17T15:53:15.756265+00:00",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "torch": "2.5.1+cpu",
+  "numpy": "1.26.4",
+  "torch_threads": 1,
+  "interop": 1,
+  "workers": 1,
+  "imports_s": 3.5682081000413746,
+  "library_and_setup_s": 0.4943869999842718,
+  "ids": [
+    "pair-R040021",
+    "pair-R040043",
+    "pair-R040050",
+    "pair-R040055",
+    "pair-R040063",
+    "pair-R040064",
+    "pair-R040072",
+    "pair-R040073"
+  ],
+  "scope": "t123_q0_strict",
+  "stream": 3,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "delta_recipe": 2,
+  "omega_recipe": "1",
+  "cycles": 6,
+  "donor_species": 66,
+  "donor_specimens": 120,
+  "output_points": 625,
+  "source_points": 1814
+}

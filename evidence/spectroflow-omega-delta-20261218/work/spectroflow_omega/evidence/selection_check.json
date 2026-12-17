@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "scope": "OOF selection only. No formal evaluations or external cases.",
+  "panels": "Panels 0 to 3 compare H, S, W and Simple on the same 66 training species per panel. Panel 4 covers 88 internal species for deployment. Overlapping panels must not be pooled as independent samples.",
+  "method": "The decision.logits forward pass reads three seed checkpoints on cached H features. Independent NumPy code applies all offsets, pools counts and checks lock ordering and all decisions. S is recomputed from slot K. W is the paired training-only control from each lock.",
+  "budget": "Same three caps for all methods. The raw degraded cap scales as 550/640 per view. This is 412.5 over 480 views, so 412 integer false peaks are permitted, and 550 over 640 views.",
+  "dominance": "Each counted H policy meets all caps and exceeds S, W and the same-round training-selected Simple on both clean and degraded F1. Control budget status is shown separately. Differences within 1e-12 are ties. These are descriptive comparisons, not significance tests.",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "offsets": [
+    "direct",
+    "guard",
+    "precision",
+    "gain",
+    "exchange",
+    "caution"
+  ],
+  "checked_combinations": 240,
+  "max_abs_error": 4.440892098500626e-16,
+  "selection_and_counts_exact": true,
+  "by_panel": [
+    {
+      "panel": 0,
+      "n_H": 18,
+      "n_H_compliant": 0,
+      "n_H_compliant_beats_all_both": 0
+    },
+    {
+      "panel": 1,
+      "n_H": 18,
+      "n_H_compliant": 5,
+      "n_H_compliant_beats_all_both": 0
+    },
+    {
+      "panel": 2,
+      "n_H": 18,
+      "n_H_compliant": 0,
+      "n_H_compliant_beats_all_both": 0
+    },
+    {
+      "panel": 3,
+      "n_H": 18,
+      "n_H_compliant": 0,
+      "n_H_compliant_beats_all_both": 0
+    },
+    {
+      "panel": 4,
+      "n_H": 18,
+      "n_H_compliant": 0,
+      "n_H_compliant_beats_all_both": 0
+    }
+  ],
+  "details": "tables/selection_feasibility.csv"
+}

@@ -1,0 +1,7 @@
+n_ref,reference_misses,n_templates,rerender_failures,safe_templates,any_safe,first_template,reg_template,missed_after_rank,released_safe,released_gain,released_loss,released_d_fp,any_safe_recovered,safe_identities,removed,new_detectors,removed_match,removed_false,condition,action,views,species,missed_at_release,anchor_detected,anchor_matched,anchor_removed,anchor_matched_removed,template_rows,supported_rows,ranking_retention
+794,667,4718,0,395,127,24,25,103,8,8,27,-20,8,358,78,39,27,51,clean,all,160,88,119,325,127,78,27,4718,4686,0.1889763779527559
+3176,2885,19914,0,1809,536,128,125,408,39,42,40,-34,41,1639,204,171,40,164,degraded,all,640,88,494,866,291,204,40,19914,19789,0.23880597014925373
+794,696,4846,0,428,126,27,28,99,4,4,11,-16,4,388,56,32,11,45,mask10,all,160,88,122,261,98,56,11,4846,4814,0.21428571428571427
+794,735,5165,0,455,131,26,25,105,6,7,4,-7,7,417,39,35,4,35,mask25,all,160,88,124,192,59,39,4,5165,5128,0.19847328244274809
+794,699,4869,0,412,135,25,25,110,7,7,18,0,7,378,57,46,18,39,snr20,all,160,88,128,240,95,57,18,4869,4841,0.18518518518518517
+794,755,5034,0,514,144,50,47,94,22,24,7,-11,23,456,52,58,7,45,snr10,all,160,88,120,173,39,52,7,5034,5006,0.34722222222222221

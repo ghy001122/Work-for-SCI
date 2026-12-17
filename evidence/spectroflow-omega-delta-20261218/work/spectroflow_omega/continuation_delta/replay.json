@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-17T15:46:21.615166+00:00",
+  "seconds": 43.99,
+  "verified": [
+    "inside.py",
+    "ranks.py",
+    "gallery_limits.py",
+    "diagnostics.py",
+    "gallery_check/verify.py",
+    "readout.py",
+    "capacity/capacity.py",
+    "transfer/bounds.py",
+    "voi/oracle.py",
+    "transfer/rarity.py",
+    "figure.py",
+    "report.py"
+  ],
+  "unchanged": [
+    "spectroflow_delta\\locks\\GENERATOR.json",
+    "spectroflow_delta\\locks\\SEALED.json",
+    "spectroflow_delta\\scores\\goal_report.csv",
+    "spectroflow_omega\\locks\\GENERATOR.json",
+    "spectroflow_omega\\locks\\SEALED.json",
+    "spectroflow_omega\\scores\\goal_report.csv",
+    "spectroflow_delta\\independent\\UNBLIND_EVENT.json",
+    "spectroflow_delta\\independent\\SEAL.json"
+  ],
+  "supplement_replay": "PASS",
+  "training_runs": 0,
+  "new_unblind_events": 0,
+  "new_sealed_predictions": 0,
+  "performance_check": "Existing adjudication retained. No score or policy changes."
+}

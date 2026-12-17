@@ -1,0 +1,9 @@
+method,fold,views,feature_seconds,head_seconds,total_seconds,ms_per_view,extra_predictor,additional_release_ms,additional_release_views,timing_source
+triage,0,160,0.577890100015793,0.3739021999645047,0.9517922999802977,5.9487018748768605,none,NA,0,"New CPU timings, cached inputs and current spectra"
+triage,1,160,0.5690509999985807,0.25717890000669286,0.8262299000052735,5.1639368750329595,none,NA,0,"New CPU timings, cached inputs and current spectra"
+triage,2,160,0.5449385999818332,0.2752968000131659,0.8202353999949992,5.126471249968745,none,NA,0,"New CPU timings, cached inputs and current spectra"
+triage,3,160,0.5143851999891922,0.2490146000054665,0.7633997999946587,4.771248749966617,none,NA,0,"New CPU timings, cached inputs and current spectra"
+fixed,0,160,2.7950885000173002,0.01868729997659102,2.8137757999938913,17.58609874996182,archived SpectroFlow,63.89055512845516,200,"Historical comparator CPU timings, prior run"
+fixed,1,160,0.8585848000366241,0.010910899960435927,0.86949569999706,5.434348124981625,archived SpectroFlow,63.11949111521244,200,"Historical comparator CPU timings, prior run"
+fixed,2,160,0.8032380000222474,0.020240999991074204,0.8234790000133216,5.14674375008326,archived SpectroFlow,59.783844500780106,200,"Historical comparator CPU timings, prior run"
+fixed,3,160,0.5832047000294551,0.00859039998613298,0.5917951000155881,3.6987193750974257,archived SpectroFlow,61.4339679479599,200,"Historical comparator CPU timings, prior run"

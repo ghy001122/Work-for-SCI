@@ -1,0 +1,13 @@
+fold,repeat,views,upstream_s,prediction_s,total_s,ms_per_view,accounting
+0,0,200,41.17269999999553,32.028971799998544,73.201671799994074,366.00835899997037,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+0,1,200,28.067858399997931,28.663749800005462,56.731608200003393,283.65804100001696,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+0,2,200,49.831928199972026,26.048481500009075,75.880409699981101,379.4020484999055,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+1,0,200,41.218998600030318,32.220801200019196,73.439799800049514,367.19899900024757,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+1,1,200,28.19030690001091,28.955347299983259,57.145654199994169,285.72827099997085,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+1,2,200,47.313928200048395,21.265181900002062,68.579110100050457,342.89555050025228,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+2,0,200,40.940853299980517,32.648990200017579,73.589843499998096,367.94921749999048,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+2,1,200,50.042462799989153,27.717817700002342,77.760280499991495,388.80140249995748,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+2,2,200,47.089971299981698,21.947527300042566,69.037498600024264,345.18749300012132,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+3,0,200,28.204851600050461,28.186067299975548,56.390918900026008,281.95459450013004,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+3,1,200,50.921632700017653,26.431900200026575,77.353532900044229,386.76766450022114,"sum of recorded input preparation and prediction durations, excludes scoring and training"
+3,2,200,48.021431499975733,21.414990600023884,69.436422099999618,347.18211049999809,"sum of recorded input preparation and prediction durations, excludes scoring and training"

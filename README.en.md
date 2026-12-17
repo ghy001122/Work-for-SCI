@@ -1,6 +1,77 @@
-# Predicting relative Raman spectra from infrared measurements of unseen mineral species
+# Predicting relative Raman spectra from IR measurements of unseen mineral species
 
-[中文首页](README.md) · [Latest methods](evidence/spectroflow-repair-20261216/METHODS.md) · [Illustrated report in Chinese](reports/spectroflow-repair.md) · [Tables, figures and CPU replay](evidence/spectroflow-repair-20261216/README.md) · [Study history](docs/progress.md)
+[中文首页](README.md) · [Δ manuscript](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md) · [Mechanism supplement](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/SUPPLEMENT.md) · [Ω manuscript](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/main.md) · [Tables, figures and code](evidence/spectroflow-omega-delta-20261218/README.md) · [Chinese review](reports/spectroflow-omega-delta.md)
+
+**18 December 2026 · Can a better candidate ranking recover more distinct peaks?** A constrained neural editor improved average within-spectrum discrimination over a physical score. It chose a safe first line less often. Across 640 degraded inputs it added 42 matches and lost 40 compared with its physical parent. Repeated matches increased by 17, while the number of distinct reference peaks recovered **fell from 157 to 142**.
+
+The project retains the original [PhysRoute-Former study](reports/physroute-former.md) as the frozen method. The most defensible paper now examines how candidate evidence, physical constraints and final decisions affect peak recovery at a fixed false-peak budget. The [Δ draft](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md) and [post-lock supplement](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/SUPPLEMENT.md) develop this argument. The [Ω draft](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/main.md) and [its supplement](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/supplement.md) document the precursor. The drafts share data and should be read together. Neither editor qualified to replace the earlier method.
+
+## What was measured
+
+This project asks which Raman lines can be recovered from an infrared measurement on the same specimen when its species is absent from the training library. The target is a relative spectrum. The different responses measured by IR and Raman limit what can be inferred. Library co-occurrence, visible IR and nonnegative line profiles constrain plausible predictions without uniquely determining polarizability or crystal selection rules.
+
+Starting from the [SpectroGen supplementary material](https://doi.org/10.1016/j.matt.2025.102434) and [RRUFF](https://www.rruff.net/about/), matching by specimen identifier recovered 224 pairs across 126 species. IDs do not establish a shared sampling spot or orientation. The development study uses 88 species, 160 specimens and 794 measured reference peaks. One clean view and four simulated degradations per specimen stay in the same fold. Low-frequency gaps cover 10% or 25% of the IR range. Gaussian noise is tested at 20 or 10 dB.
+
+Four groups each hold out 22 species. Inner fits rotate 44 training and 22 validation species, followed by fitting on 66 species. Deployment uses training-side cross-fits over all 88 species. Three seeds enter the ensemble. Target Raman, target support, identities and degradation labels are unavailable at inference. The development species have been studied before. Intervals use paired species resampling, stratified by fold internally, conditional on fitted models and without multiplicity correction.
+
+[Scoring](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/review_tools/spectra.py) uses continuous measured support, prominence 0.10 and minimum separation 8 cm⁻¹. One-to-one matching first maximizes the number of pairs within ±8 cm⁻¹, then minimizes distance. Counts are pooled within a species and condition. Species and degraded conditions receive equal weights. Raw TP and FP sum across views. Clean retrieval uses 72 queries from 38 species with another gallery specimen.
+
+## What changed after Repair
+
+[Repair](reports/spectroflow-repair.md) had reduced empty predictions, but most of the benefit came from the smooth parent. The newer studies rebuilt the parent and controls using role-specific libraries and a low-pass background for reduced training scopes. The earlier opposite-half calibration produced a different Smooth baseline. Compare systems **within** each release.
+
+- **Ω** learned separate utilities for parent risk, replacement outcomes and candidate families. Dynamic programming calculated expected species-level peak F1 on a finite menu. The weak-peak replacement was used 63 times. It gained two matches and lost 15. None of the 15 affected views saved a false detection. [Actions](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/tables/t1_tradeoff.csv) · [Model and selection](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/evidence/README.md)
+- **Δ** combined aligned donor families, multiscale retrieval, a three-state library of presence, observed absence and missing support, signed co-occurrence, local IR convolutions and cross-peak attention. It predicted retention, recoverability and bounded displacement. A physical renderer supplied up to five choices per view. The model could keep, attenuate, add, exchange or add two lines. [Computation](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/evidence/README.md) · [Physical rendering](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/src/delta_menu.py)
+- **Controls** isolate different decisions. Rule ranks the same initial pool independently and may form different alternatives. Simple sees the same emitted spectra as Δ and uses an affine readout. NoShift keeps the selected action and removes the displacement. R2 is a strong standalone expert. [Definitions](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/protocol/CONTROL.md) · [Locked choices](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/locks/GENERATOR.json)
+
+| Same upstream protocol | Clean F1 | Clean Top-1 | Degraded F1 | Degraded TP / FP | All FP caps |
+|---|---:|---:|---:|---:|:---:|
+| Smooth parent S | 0.230152 | 0.482456 | 0.154303 | 291 / 569 | No |
+| R2 | 0.202879 | 0.429825 | 0.157903 | 299 / 603 | No |
+| Ω | 0.223947 | 0.469298 | 0.151021 | 280 / 550 | No |
+| Rule | 0.211591 | 0.429825 | 0.153188 | 285 / 484 | Yes |
+| Simple | 0.215799 | 0.456140 | 0.140576 | 234 / 450 | Yes |
+| NoShift | 0.203341 | 0.403509 | 0.159180 | 295 / 533 | Yes |
+| **Δ** | **0.204029** | **0.403509** | **0.157664** | **293 / 535** | **Yes** |
+
+The three caps are 1.171 clean and 0.960 degraded macro false detections per spectrum, and 550 degraded false detections in total. Ω met 7 of 46 main criteria and Δ met 12. Neither met any of the eight stretch criteria. These are related engineering criteria. [All thresholds and decisions](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/comparison.csv) · [15 methods](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/core.csv) · [Paired estimates](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/core_paired.csv)
+
+The degraded F1 difference for Δ versus S was +0.003361 [−0.012136, +0.018164], with 34 fewer false detections. Against Rule it was +0.004476 [−0.008117, +0.018677], with eight more matches and **51 more false detections**. The gain over Simple was +0.017089 [+0.000972, +0.032166] with 85 additional false detections. At 10 dB Δ improved over S in all four folds, averaging +0.042916. Its difference from Rule was only +0.003724. Clean F1 declined by 0.026123 versus S.
+
+## Why the ranking improvement stopped short
+
+![Observed rank differences and outcome-aware bounds for retrieval, policy choice and simulated reacquisition](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/figures/preview.png)
+
+A safe addition gains a match, preserves existing matches and adds no false detection. On the same 536 views with both safe and unsafe candidates, physical, neural and blended scores gave AUCs of 0.6162, 0.6263 and 0.6458. Safe first choices were 26.32%, 17.98% and 23.04%. The explicit physical score recovered some of the neural deficit. Negative candidates at rank 11 or lower accounted for 0.022451 of the 0.029612 AUC increase. Single-line training labels agreed with actual re-detection for all 19,771 fully supported templates. These observations narrow the explanations without identifying a causal effect of the training loss. [Rank decomposition](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/ranking_depth.csv) · [Labels](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/label_agreement.csv) · [Seeds](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/seed_evidence/README.md)
+
+The deletion cost was substantial. Of 78 removed clean detections, 27 had been true matches. Holding the candidate family fixed, displacement increased mean absolute position error by 0.238270 cm⁻¹ on 193 eligible views. Crossing locked proposal and price choices showed that more permissive decisions could mask weaker proposals. The highest degraded F1 in the cross, 0.175531, required 677 false detections and violated all three caps. [Identities](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/g3_coverage_vs_repeat.csv) · [Crossed results](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/exchange.csv) · [Component estimates](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/exchange_effects.csv)
+
+In the figure, panel A reports paired observations. Open symbols in B and C and the curves in D require knowledge of outcomes. Even picking the best of five actions per query could only reach 50.88% species-macro Top-1 in this gallery, below the 51.5% target. Allowing one more single-line alternative changed that conclusion by one query. At a simulated 25% reacquisition quota, the actual ranking trailed random selection by 0.002989 F1. [Gallery](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/gallery_check/check.csv) · [Reacquisition](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/voi.csv) · [Timing](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/native/README.md)
+
+## How far did it transfer?
+
+The [first external study](reports/table4-external.md) had already examined the 532/780/785 nm targets. The later [303-species and 305-species analyses](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/tables/external.csv) are overlapping retrospective comparisons. Δ reached 0.114309 and 0.117002 versus 0.115610 and 0.118295 for S. Each analysis lost 19 net matches.
+
+A [separately locked test](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/PROTOCOL.md) used 9 specimens of 8 additional species from the same archive. IR inventory metadata had been examined previously. The Raman targets were scored once after predictions were sealed. Δ reached 0.140584 versus 0.160029 for S, a difference of −0.019444 [−0.083333, +0.025000]. Only two species had nonzero differences. Neither equivalence nor cross-site generalization follows. [Original event](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/UNBLIND_EVENT.json) · [Specimen-level cases](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/cases.pdf) · [Primary endpoint](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/RESULT.json)
+
+## Reproduce and review
+
+[Review guide with sparse download instructions](evidence/spectroflow-omega-delta-20261218/README.md) · [All ten main tables](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/panels.csv) · [925 indexed values](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/numbers.csv) · [Ω graphics](evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/figures/) · [Δ graphics](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/figures/) · [Publication scope](evidence/spectroflow-omega-delta-20261218/PUBLICATION_SCOPE.json)
+
+From the repository root, the first command needs only the Python 3.12 standard library. Full replay uses CPU and archived inputs. A successful driver exits 0 while reproducing both original performance failures. Training from raw measurements and reopening the isolated targets are outside the scope of this release.
+
+~~~sh
+python -B -I -X utf8 evidence/spectroflow-omega-delta-20261218/check.py
+python -m pip install -r evidence/spectroflow-omega-delta-20261218/requirements-extra.txt
+python -B -I -X utf8 evidence/spectroflow-omega-delta-20261218/review.py --all
+~~~
+
+## Earlier experiments
+
+[Original baseline](reports/spectrogen-v32.md) · [S4 and external Table 4](reports/table4-external.md) · [Registration and neural ranking](reports/logphymoe-sprint.md) · [Physical routing](reports/physroute-former.md) · [Seven actions](reports/physroute-dapom.md) · [Peak generation](reports/physroute-psg.md) · [PhyEx](reports/phyex-former-v2.md) · [SpectroFlow](reports/spectroflow.md) · [Repair](reports/spectroflow-repair.md) · [Chronology](docs/progress.md)
+
+<details>
+<summary>Expand the 16 December 2026 snapshot for earlier comparisons, graphics and replay commands</summary>
 
 ## 16 December 2026 · SpectroFlow-Repair
 
@@ -132,3 +203,5 @@ python -B evidence/phyex-former-v2-20261216/replay.py spectra
 ```
 
 [Optional CPU inference and figures](evidence/phyex-former-v2-20261216/README.md) · [Scope](evidence/phyex-former-v2-20261216/PUBLICATION_SCOPE.json) · [Earlier PSG replay](evidence/physroute-psg-20261214/README.md) · [Seven actions](evidence/physroute-dapom-20261214/README.md) · [Original model](reports/physroute-former.md). The snapshot supports verification using archived candidates, not an end-to-end refit from raw measurements.
+
+</details>

@@ -1,0 +1,8 @@
+fold,row,species,specimen,condition,ref_cm,detected_cm,event,action,candidate,source,mu,width,score,rule_score,donors,historical,current,no_shift_hit,rule_hit,simple_hit,same_track_novel,scope
+0,190,Braunite,pair-R050385,snr10,952,960,gain,3,16,cluster,962.0,28.546625,0.24659386,0.23145801,1,True,True,0,0,0,1,degraded
+1,74,Beryl,pair-R050347,mask10,684,678,gain,2,2,cluster,680.0,13.229681,0.32186294,0.32619753,3,True,True,1,0,0,1,degraded
+1,104,Beryl,pair-R050065,mask25,398,398,gain,2,18,cluster,403.0,35.41904,0.30086553,0.4747101,2,True,True,1,1,0,1,degraded
+1,109,Fluorite,pair-R050115,mask25,874,876,gain,2,19,cluster,876.0,13.328459,0.2945259,0.5126036,3,True,True,1,1,0,1,degraded
+1,120,Beryl,pair-R040002,snr20,684,676,gain,3,3,cluster,677.0,10.782588,0.30089068,0.3655033,4,True,True,1,1,0,1,degraded
+3,107,Epidote,pair-R050303,mask25,228,222,gain,2,5,cluster,220.0,8.64842,0.36436692,0.61031663,3,True,True,1,0,0,1,degraded
+3,141,Thomsonite-Ca,pair-R050091,snr20,442,442,gain,2,2,cluster,439.0,10.833497,0.4005008,0.32351524,4,True,True,1,0,0,1,degraded

@@ -1,0 +1,76 @@
+{
+  "arms": {
+    "Omega": {
+      "status": "reproduced",
+      "count": 46,
+      "source_table_errors": 0,
+      "max_abs_error": 9.947598300641403e-14,
+      "checker_exit": 1,
+      "main_met": 7,
+      "stretch_met": 0,
+      "stretch_count": 8,
+      "printed_references": 1674,
+      "coverage_rows": 50
+    },
+    "Delta": {
+      "status": "reproduced",
+      "count": 46,
+      "source_table_errors": 0,
+      "max_abs_error": 1.5631940186722204e-13,
+      "checker_exit": 1,
+      "main_met": 12,
+      "stretch_met": 0,
+      "stretch_count": 8,
+      "printed_references": 1123,
+      "coverage_rows": 50
+    }
+  },
+  "diagnostics": [
+    {
+      "model": "Omega",
+      "queries": 72,
+      "n_species": 38,
+      "correct": 33,
+      "localization_n": 167,
+      "voi_views": 640
+    },
+    {
+      "model": "Delta",
+      "queries": 72,
+      "n_species": 38,
+      "correct": 28,
+      "localization_n": 193,
+      "voi_views": 640
+    }
+  ],
+  "paired_wave_rows": 144,
+  "additional_species": {
+    "species": 8,
+    "specimens": 9,
+    "events": 1,
+    "scope": "from the existing assignment and observation ledgers only",
+    "delta": -0.019444444444444438,
+    "exact_p": 1.0,
+    "lower95": -0.08333333333333333,
+    "upper95": 0.025000000000000015
+  },
+  "supplement_printed_references": 136,
+  "after_lock": {
+    "timing_batches": 36,
+    "timing_groups": 6,
+    "seed_score_rows": 9,
+    "seed_species": 88,
+    "informative_views": 536,
+    "comparison_rows": 46
+  },
+  "paper_tables": {
+    "tables": 10,
+    "panels": 13,
+    "indexed_values": 925
+  },
+  "new_unblind_events": 0,
+  "new_training": 0,
+  "locks_unchanged": true,
+  "verified": true,
+  "performance_targets_met": false
+}
