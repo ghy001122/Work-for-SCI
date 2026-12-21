@@ -6,6 +6,13 @@
 
 历史 19 个测试种已有揭盲记录。2026-12-09 的 V2 预筛中，19 件／18 个归档种的严格独立准入为 0。后续 PhySpec-Bridge 开发快照登记 274 件外部候选，当时两层合格新种也均为 0。以下 Table 4 来自新一轮本地档案登记及揭盲前修订。[V2 回执](../evidence/specbridge-v2-20261209/execution/auxiliary/seed-2026/cohort/DONE.json) · [12 月 9 日盲态记录](../evidence/physpec-bridge-20261209/result/deployment/external_state.json)
 
+## 2026-12-21 · ID+ 的公开证据
+
+- [轻量版复核入口](../evidence/spectroflow-id-20261221/README.md)列明六张评分账本、从上轮固定提交提取的五份对照和复算命令。各文件的保留字段、行数、原始来源和摘要见[来源表](../evidence/spectroflow-id-20261221/ledger_sources.csv)。只使用训练和评估完成后的记录，历史难峰标签限于事后分析。
+- [公开结果表](../evidence/spectroflow-id-20261221/tables/README.md)包括 5 张主表、53 张补表。表内数字用于阅读，门槛由[未舍入主评分](../evidence/spectroflow-id-20261221/scores/primary.json)和[独立计数](../evidence/spectroflow-id-20261221/replay/independent.json)共同核对。58 张表共 722 条数据记录，表号仅在本轮内有效。
+- 本次公开文件支持从逐视图和逐参考峰计数重算 55 个数值及 65 项判定，并核对保存的选择结果、独立身份与动作净损益。权重回放、完整谱重检和逐图重绘有各自的资产要求。随附的[重检回执](../evidence/spectroflow-id-20261221/replay/redetection.json)与[重载记录](../evidence/spectroflow-id-20261221/replay/reload.json)是原实验记录，轻量版不包含全部模型和谱阵列。
+- 303 种主队列与 305 种扩展队列重叠。532/780 nm 和 532/785 nm 的同标本比较各有 238 件及 104 件。不要将它们求和当作独立样本，或将此前已揭盲的队列再次称为新盲测。[波长分析](../evidence/spectroflow-id-20261221/tables/TS27.csv) · [外部队列](../evidence/spectroflow-id-20261221/tables/T4.csv)
+
 ## 2026-12-18 · Ω 与 Δ 的公开复算范围
 
 [评审导航](../evidence/spectroflow-omega-delta-20261218/README.md) · [发布范围](../evidence/spectroflow-omega-delta-20261218/PUBLICATION_SCOPE.json) · [逐文件清单](../evidence/spectroflow-omega-delta-20261218/manifest.csv) · [完整报告](../reports/spectroflow-omega-delta.md)

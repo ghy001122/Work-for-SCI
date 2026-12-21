@@ -1,0 +1,39 @@
+Input,Stage,Candidates,Views,Specimens,Species,Folds
+Clean,identity admitted,10,10,10,7,2
+Clean,identity nominated,10,10,10,7,2
+Clean,identity options,2584,141,141,82,4
+Clean,identity released,0,0,0,0,0
+Clean,rescue admitted,1,1,1,1,1
+Clean,rescue nominated,1,1,1,1,1
+Clean,rescue options,28,12,12,8,4
+Clean,rescue released,0,0,0,0,0
+Clean,sup admitted,—,58,58,37,4
+Clean,sup candidates,100,62,62,39,4
+Clean,sup gated out,—,4,4,2,1
+Clean,sup mixed,—,13,13,9,4
+Clean,sup not selected,—,0,0,0,0
+Clean,sup offered,—,62,62,39,4
+Clean,sup released,—,58,58,37,4
+Clean,sup safe admitted,—,40,40,28,4
+Clean,sup safe candidates,68,51,51,36,4
+Clean,sup safe offered,—,43,43,30,4
+Clean,sup unnominated,—,0,0,0,0
+Clean,third changed,—,78,78,44,2
+Clean,third released,—,0,0,0,0
+Four degradations,identity admitted,39,39,25,17,2
+Four degradations,identity nominated,39,39,25,17,2
+Four degradations,identity options,12225,572,152,85,4
+Four degradations,identity released,0,0,0,0,0
+Four degradations,sup admitted,—,187,106,61,4
+Four degradations,sup candidates,312,191,106,61,4
+Four degradations,sup gated out,—,4,3,3,1
+Four degradations,sup mixed,—,24,19,16,4
+Four degradations,sup not selected,—,3,3,3,2
+Four degradations,sup offered,—,191,106,61,4
+Four degradations,sup released,—,184,104,60,4
+Four degradations,sup safe admitted,—,131,93,54,4
+Four degradations,sup safe candidates,230,146,95,56,4
+Four degradations,sup safe offered,—,134,93,54,4
+Four degradations,sup unnominated,—,0,0,0,0
+Four degradations,third changed,—,302,80,44,2
+Four degradations,third released,—,0,0,0,0

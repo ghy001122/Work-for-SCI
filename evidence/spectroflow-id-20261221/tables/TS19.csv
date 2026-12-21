@@ -1,0 +1,10 @@
+Input,Fold,Views,Legal proposals,Maximum,Lower gate,Pass,Moved,Adds issued,Moved and issued
+Clean,0,40,11219,0.03420,0.50,0,0,0,0
+Clean,1,40,11819,0.01919,0.50,0,0,0,0
+Clean,2,40,11457,0.03900,0.55,0,0,0,0
+Clean,3,40,10637,0.02748,0.55,0,0,0,0
+Four degradations,all,640,187960,0.10542,0.50,0,0,4,0
+Four degradations,0,160,46685,0.04632,0.50,0,0,1,0
+Four degradations,1,160,48032,0.03541,0.50,0,0,0,0
+Four degradations,2,160,48228,0.10542,0.55,0,0,3,0
+Four degradations,3,160,45015,0.03073,0.55,0,0,0,0

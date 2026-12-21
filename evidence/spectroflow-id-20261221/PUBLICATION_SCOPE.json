@@ -1,0 +1,31 @@
+{
+  "study": "SpectroFlow-ID+",
+  "version": 4,
+  "as_of": "2026-12-21",
+  "previous_commit": "abdaf1400abf6fcad22f5a0b6ee2b8534e559a3f",
+  "ledger_sources": "ledger_sources.csv",
+  "inventory_excludes_itself": "manifest.csv",
+  "context": {
+    "development": "88 species, 160 specimens. Repeatedly studied benchmark with nested outer-group evaluation.",
+    "external": "Retrospective only. The original 303 species are included in the expanded set of 305.",
+    "other_species": "Eight-species historical summary for Delta and S only. No new independent ID+ test.",
+    "acquisition": "Simulated full-IR replacement on fixed predictions."
+  },
+  "public_verification": [
+    "Aggregate the six score ledgers against controls projected independently from the previous public Delta study.",
+    "Recompute the 55 values and compare directions for 46 primary, 7 additional, 8 stretch and 4 challenge criteria.",
+    "Use saved trial metrics to check four recipe choices, deployment ballot and locked configurations.",
+    "Recalculate distinct and repeat counts, species-resampled identity contrasts and net effects by issued action."
+  ],
+  "additional_public_records": [
+    "5 main and 53 supporting tables and their interpretation",
+    "Figures 1, 2, 3 and 5 with their source data",
+    "Selected modeling and scoring source, references and experimental receipts"
+  ],
+  "not_in_this_update": [
+    "Raw and full processed spectra, figure 4 and associated individual intensity traces",
+    "Trained weights, complete prediction arrays, full candidate caches and end-to-end training environment",
+    "Private run logs, machine details, conversations and the full unsubmitted study manuscript"
+  ],
+  "scientific_verdict": "Neither tier passed. A successful numerical replay confirms agreement with the archived results."
+}

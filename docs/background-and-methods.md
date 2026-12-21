@@ -6,6 +6,18 @@ IR 和 Raman 都观察晶格或分子的振动响应，峰的可见性和强度�
 
 研究参照为 Zhu 与 Tadesse 的 SpectroGen。原工作提供 IR–Raman 数据和生成模型。本项目先重建同标本配对与物种隔离协议，完成本机对照，再从真实共同漏峰出发检验检索、逐峰编辑与新生。原论文的图像指标与本项目的数值谱指标各有评估条件。[SpectroGen 论文](https://doi.org/10.1016/j.matt.2025.102434) · [基线复核](../reports/spectrogen-v32.md)
 
+## ID+ 如何检验“有候选，却没有恢复”的原因
+
+[完整流程图](../evidence/spectroflow-id-20261221/figures/F1.svg) · [终局实测](../reports/spectroflow-id.md) · [代码和数据入口](../evidence/spectroflow-id-20261221/README.md)
+
+一次预测先从训练库选择供体，形成平滑起始谱 S。网络把可见 IR 区间编码成局部表征，根据完整 IR 为供体赋权，并允许候选线找不到对应。候选包含起始峰、弱专家峰和训练库实测线。候选间的共现仅来自训练物种。局部匹配与精排在缩减候选前执行。[供体权重](../evidence/spectroflow-id-20261221/src/donor_condition.py) · [候选池](../evidence/spectroflow-id-20261221/src/wide_pool.py) · [匹配](../evidence/spectroflow-id-20261221/src/lightglue_spec.py)
+
+对一个拟加入的峰，模型预测有符号位移和空状态的分布。非负伪 Voigt 轮廓与训练侧观测残差对齐，门控再检验方向、概率和几何条件。实际退化输出中没有位移通过。核验梯度只能说明训练时损失与参数相连，最终峰位和命中仍需独立检验。[位移](../evidence/spectroflow-id-20261221/src/dfine_shift.py) · [训练信号](../evidence/spectroflow-id-20261221/tables/TS33.csv) · [实际位移](../evidence/spectroflow-id-20261221/tables/TS20.csv)
+
+每个动作都生成一条完整谱。最终可保留 S、用 T 整谱替换、以 SUP 衰减单个弱分量，或从三个 ADD 方案中选择一个。第三槽可以根据前两槽的遗漏再提名。模型在离散动作上训练，计算整种期望 F1，并计入首位错误、跨工况并集和末次命中损失。独立的补测模块在生成器封存后学习完整 IR 替换的预期后果。[决策层](../evidence/spectroflow-id-20261221/src/toppush_union_dp.py) · [第三槽](../evidence/spectroflow-id-20261221/src/marginal.py) · [补测](../evidence/spectroflow-id-20261221/src/voi_poisson.py)
+
+术语对照见[主表](../evidence/spectroflow-id-20261221/tables/T1.csv)。IDPlus 对应 ID+，Simple 对应 ID+ linear，DeltaSimple 是 Δ 的线性对照。Rule 使用 Δ 的初始候选。NoShift 锁定 ID+ 的实际动作和提案，只把位移退回零。NoSUP、Legacy24、NoFirstUnion 分别是去衰减、窄池和去首位及并集项的重拟干预。不同代的同名简单模型使用各自的菜单。
+
 ## SpectroFlow Ω 与 Δ 如何检验真实峰恢复
 
 **S 的含义按轮次限定。** 在 Ω 与 Δ 中，平滑父谱根据 IR 覆盖、粗糙度及供体距离，混合硬规则 G7、专家一致性修复 P 与稳健专家 R2。小训练库使用按支持归一、物种平衡的低通背景，66 种使用对应折先验，88 种部署使用既有背景和路由。旧 Repair 的内部标定和同名 Smooth 结果单列。[上游计算](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/src/omega_upstream.py) · [Ω 方法](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/manuscript/main.md)

@@ -1,0 +1,18 @@
+{
+  "assignments_different": 0,
+  "counts": {
+    "core_matches": 10093,
+    "core_spectra": 22400,
+    "degraded_primary": 640,
+    "external_matches": 8670,
+    "external_spectra": 18400,
+    "gallery_queries": 2016,
+    "same_family_spectra": 1280,
+    "stress_matches": 21170,
+    "stress_spectra": 47520
+  },
+  "discrete_differences": 0,
+  "independent_detector": "scipy prominence, ordered exclusion and section-wise Hungarian recheck",
+  "max_abs_rmse": 0.0,
+  "passed": true
+}

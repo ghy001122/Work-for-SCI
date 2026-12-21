@@ -1,6 +1,10 @@
 # 研究进程与主张状态
 
-更新于 2026-12-18。**Ω、Δ 和锁定后的诊断均已结束。保留原版 PhysRoute-Former。** 两轮各有 46 个主判，Ω 通过 7 个，Δ 通过 12 个。Δ 四退化对父谱 S 净增 2 次真匹配，按标本与参考波数去重后少覆盖 15 个峰。排序、首选和实收的差距是目前论文证据最完整的部分。新种试验已完成一次，所有已评分队列之后只能用于回顾。
+**2026-12-21 · SpectroFlow-ID+ 已完成。** 20 轮训练侧选择、四折重拟、三组消融、冻结评分和英文研究稿已完成，尚未投稿。主判 13/46，严格附加 6/7，冲刺 0/8，新增挑战 0/4。Tier-1 和 Tier-2 均未通过。保留此前冻结的 PhysRoute-Former。当前研究重点是测定神经编辑在何时增加新的真实峰、何时只提高重复检出、何时损害已有命中。
+
+[本轮报告与归因](../reports/spectroflow-id.md) · [五张主表和全部补表](../evidence/spectroflow-id-20261221/tables/README.md) · [复算本轮结果](../evidence/spectroflow-id-20261221/README.md) · [历代方法](background-and-methods.md)
+
+**截至 2026-12-18 的记录。** **Ω、Δ 和锁定后的诊断均已结束。保留原版 PhysRoute-Former。** 两轮各有 46 个主判，Ω 通过 7 个，Δ 通过 12 个。Δ 四退化对父谱 S 净增 2 次真匹配，按标本与参考波数去重后少覆盖 15 个峰。排序、首选和实收的差距是目前论文证据最完整的部分。新种试验已完成一次，所有已评分队列之后只能用于回顾。
 
 [综合评审与写作边界](../reports/spectroflow-omega-delta.md) · [逐项判断](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/comparison.csv) · [英文主稿](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md) · [英文补充](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/SUPPLEMENT.md) · [表图和复算](../evidence/spectroflow-omega-delta-20261218/README.md) · [上一次 Repair](../reports/spectroflow-repair.md) · [首次外部 Table 4](../reports/table4-external.md)
 
@@ -47,6 +51,10 @@
 | 2026-12-17 · 同档案新种 | 与旧的 303/305 种嵌套回顾分开。8 种 9 件、45 个峰按原协议评分一次。Δ 对 S 的 F1 差 −0.019444，1 种提高、6 种持平、1 种下降。 | [登记](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/PROTOCOL.md) · [事件](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/UNBLIND_EVENT.json) · [实测](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/independent/RESULTS.md) |
 | 2026-12-17 · 锁后机制分解 | 536 条可判别视图上，混合相对物理分 AUC +0.029612，首选安全率 −0.032813。固定五动作检索宏上限 50.8772%，低于预定 51.5%。 | [解释](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/README.md) · [分段](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/ranking_depth.csv) · [检索](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/gallery_check/check.csv) |
 | 2026-12-18 · 冻结交付 | 复算两轮 92 个主判值，最大绝对差不超过 1.57×10⁻¹³。两个算法未过验收，停止扩网。 | [交付](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/DELIVERY.md) · [复算回执](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/receipts/20261217T160623775988Z/verification.json) · [表内数值](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/paper_tables/numbers.csv) |
+| 2026-12-21 · ID+ 内选与重拟 | 四折各跑 A1、A2、A3 和两条定向追加，按本折留块指标锁定 A4_NOISE、A3、A1、A2。四票均分，88 种部署取 A1。神经组件采用 2026、2027、2028 三种子。 | [20 轮记录](../evidence/spectroflow-id-20261221/scores/inner_trials.csv) · [锁定配方](../evidence/spectroflow-id-20261221/locks/) · [选择代码](../evidence/spectroflow-id-20261221/src/study.py) |
+| 2026-12-21 · ID+ 主评估 | 正常 F1 0.22055，四退化 0.14433，四类压力 0.16646。四退化对 S 少 49 次命中、136 个假峰，丢失 27 个独立身份、新增 3 个。 | [同轨比较](../evidence/spectroflow-id-20261221/tables/T1.csv) · [逐项验收](../evidence/spectroflow-id-20261221/replay/all_gates.csv) · [配对区间](../evidence/spectroflow-id-20261221/scores/paired_f1.csv) |
+| 2026-12-21 · 失败分析 | 弱峰衰减净损失 52 次匹配，整谱替换净增 3 次，加峰 0 次。移除衰减并重拟后退化 F1 提高到 0.16211，正常误报超线。 | [动作](../evidence/spectroflow-id-20261221/tables/TS17.csv) · [消融](../evidence/spectroflow-id-20261221/tables/TS13.csv) · [峰身份](../evidence/spectroflow-id-20261221/tables/T3.csv) |
+| 2026-12-21 · 外部与补测 | 两个嵌套回顾队列均少 61 次匹配。25% 补测相对随机提高 0.00381，区间跨零。没有新盲测。 | [跨波长](../evidence/spectroflow-id-20261221/tables/TS27.csv) · [补测](../evidence/spectroflow-id-20261221/tables/T5.csv) · [复算](../evidence/spectroflow-id-20261221/README.md) |
 
 ## 后续扩展如何影响论文结论
 

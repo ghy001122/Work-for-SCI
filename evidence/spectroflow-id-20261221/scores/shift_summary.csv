@@ -1,0 +1,2 @@
+fixed_examples,localized,mae_template,mae_shift,discrete_template,discrete_shift,parameters,detections,identities,assignments,gained,lost,delta_tp,delta_fp,published_add,gain_events,loss_events,gain_ids,loss_ids,outside_union,reverse_union
+640,170,7.6941176470588237,7.6941176470588237,7.7529411764705882,7.7529411764705882,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0

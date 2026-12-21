@@ -1,0 +1,4 @@
+Panel,Species,Specimens,Observations,Outputs,Changed,Keep,Route,Suppress,First,Second,Third
+core,88,160,800,800,266,534,20,242,4,0,0
+Stress,88,160,1760,1760,572,1188,39,532,0,0,1
+external,305,394,736,394,148,246,0,148,0,0,0

@@ -1,0 +1,11 @@
+Event,Score,Events,Views,Cells,Mean AUC,Median AUC,Above chance,Brier
+Gain,distance,196,640,16,0.4384,0.4217,6,—
+Gain,few,196,640,16,0.4425,0.4242,5,—
+Gain,p gain,196,640,16,0.4826,0.5041,8,0.2586
+Gain,supervised only,196,640,16,0.4875,0.5234,9,—
+Gain,triage,196,640,16,0.4779,0.5027,8,—
+Loss,distance,48,640,16,0.4280,0.4759,6,—
+Loss,few,48,640,16,0.3449,0.3591,1,—
+Loss,p loss,48,640,16,0.6126,0.6615,10,0.1160
+Loss,supervised only,48,640,16,0.5250,0.5511,10,—
+Loss,triage,48,640,16,0.4749,0.4913,6,—

@@ -1,0 +1,9 @@
+System,Distinct,With S,With Δ,With ID+,Outside S and Δ,Exclusive
+B,20,1,1,1,19,4
+B_G,27,0,0,0,27,12
+S,9,9,6,8,0,0
+Δ,13,6,13,5,0,7
+ID+,8,8,5,8,0,0
+ID+ linear,8,8,5,8,0,0
+W,11,9,6,8,2,2
+R2,11,8,5,7,3,3

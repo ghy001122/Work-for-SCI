@@ -52,3 +52,7 @@ evidence/spectroflow-omega-delta-20261218/**/*.pt binary
 evidence/spectroflow-omega-delta-20261218/**/*.gz binary
 evidence/spectroflow-omega-delta-20261218/**/*.svg whitespace=cr-at-eol,-blank-at-eol
 evidence/spectroflow-omega-delta-20261218/**/*.py whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve the ID+ replay inputs across checkouts.
+evidence/spectroflow-id-20261221/** -text whitespace=cr-at-eol,-blank-at-eof
+evidence/spectroflow-id-20261221/**/*.gz binary

@@ -1,0 +1,17 @@
+System,Subset,Peaks,Hits,Distinct,Repeats,Shared,Gained,Lost
+Δ,Historical,537,14,13,1,6,7,3
+Δ,Remaining,257,279,129,150,124,5,24
+ID+,Historical,537,9,8,1,8,0,1
+ID+,Remaining,257,233,125,108,122,3,26
+ID+ linear,Historical,537,10,8,2,8,0,1
+ID+ linear,Remaining,257,234,121,113,118,3,30
+B,Historical,537,30,20,10,1,19,8
+B,Remaining,257,30,17,13,13,4,135
+B_G,Historical,537,39,27,12,0,27,9
+B_G,Remaining,257,40,26,14,21,5,127
+R2,Historical,537,14,11,3,8,3,1
+R2,Remaining,257,285,134,151,107,27,41
+W,Historical,537,12,11,1,9,2,0
+W,Remaining,257,292,154,138,145,9,3
+Rule,Historical,537,13,11,2,5,6,4
+Rule,Remaining,257,272,123,149,118,5,30

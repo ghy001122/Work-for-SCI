@@ -1,0 +1,21 @@
+Fold,Recipe,S clean,S deg,W clean,W deg,R2 clean,R2 deg,Linear clean,Linear deg,FP caps,Raw,Admitted
+q0,A1,−0.0583,−0.0610,−0.0592,−0.0642,−0.0183,−0.0572,−0.0566,−0.0560,Pass,infeasible,infeasible
+q0,A2,−0.0647,−0.0574,−0.0656,−0.0606,−0.0247,−0.0536,−0.0553,−0.0525,Pass,infeasible,infeasible
+q0,A3,−0.0647,−0.0559,−0.0656,−0.0591,−0.0247,−0.0520,−0.0507,−0.0537,Pass,infeasible,infeasible
+q0,A4_NOISE,−0.0634,−0.0546,−0.0643,−0.0578,−0.0234,−0.0508,−0.0510,−0.0534,Pass,infeasible,infeasible
+q0,A5_UNION,−0.0632,−0.0579,−0.0641,−0.0611,−0.0232,−0.0541,−0.0560,−0.0572,Pass,infeasible,infeasible
+q1,A1,−0.0461,−0.0444,−0.0534,−0.0523,−0.0159,−0.0557,−0.0399,−0.0474,Pass,infeasible,infeasible
+q1,A2,−0.0532,−0.0488,−0.0605,−0.0567,−0.0230,−0.0600,−0.0440,−0.0502,Pass,infeasible,infeasible
+q1,A3,−0.0413,−0.0485,−0.0485,−0.0564,−0.0111,−0.0598,−0.0539,−0.0520,Pass,infeasible,infeasible
+q1,A4_NOISE,−0.0454,−0.0476,−0.0526,−0.0555,−0.0152,−0.0588,−0.0557,−0.0528,Fail,infeasible,infeasible
+q1,A5_SHIFT,−0.0480,−0.0493,−0.0552,−0.0572,−0.0178,−0.0606,−0.0534,−0.0506,Pass,infeasible,infeasible
+q2,A1,−0.0462,−0.0538,−0.0459,−0.0751,+0.0210,−0.0647,−0.0466,−0.0690,Pass,infeasible,infeasible
+q2,A2,−0.0488,−0.0513,−0.0485,−0.0725,+0.0184,−0.0621,−0.0402,−0.0483,Pass,infeasible,infeasible
+q2,A3,−0.0459,−0.0592,−0.0457,−0.0804,+0.0213,−0.0700,−0.0542,−0.0662,Fail,infeasible,infeasible
+q2,A4_NOISE,−0.0487,−0.0526,−0.0484,−0.0739,+0.0185,−0.0634,−0.0569,−0.0603,Fail,infeasible,infeasible
+q2,A5_SHIFT,−0.0513,−0.0430,−0.0510,−0.0642,+0.0159,−0.0538,−0.0547,−0.0563,Fail,infeasible,infeasible
+q3,A1,−0.0456,−0.0473,−0.0454,−0.0484,−0.0476,−0.0610,−0.0387,−0.0374,Fail,infeasible,infeasible
+q3,A2,−0.0433,−0.0408,−0.0431,−0.0419,−0.0453,−0.0545,−0.0343,−0.0352,Pass,infeasible,infeasible
+q3,A3,−0.0445,−0.0422,−0.0443,−0.0433,−0.0465,−0.0560,−0.0389,−0.0403,Fail,infeasible,infeasible
+q3,A4_NOISE,−0.0399,−0.0389,−0.0397,−0.0400,−0.0419,−0.0526,−0.0343,−0.0354,Fail,infeasible,infeasible
+q3,A5_UNION,−0.0247,−0.0279,−0.0245,−0.0289,−0.0267,−0.0416,−0.0285,−0.0305,Fail,infeasible,infeasible

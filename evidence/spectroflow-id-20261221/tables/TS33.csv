@@ -1,0 +1,5 @@
+Fold,Recipe,Epochs,Profile weight,Local targets,Nonzero,Probes,Median norm,Donors,Noise allowed,Noise issued,Linear differs
+q0,A4_NOISE,10,0.15,17999,30,30,0.003560,3.62,44,5,37
+q1,A3,10,0.15,19586,30,30,0.004317,4.22,31,3,34
+q2,A1,8,0.10,22802,24,24,0.004671,2.89,38,12,91
+q3,A2,8,0.10,19525,24,24,0.004154,3.83,37,0,56

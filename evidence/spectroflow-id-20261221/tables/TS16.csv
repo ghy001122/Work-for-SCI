@@ -1,0 +1,9 @@
+Refit,Input,Offers,Useful,Harmful,Issued,Useful issued,Harmful issued,FPR,Recall,At 5%
+Full,Clean,699,105,437,58,40,17,0.039,0.381,0.381
+Full,Four degradations,2714,440,1801,208,135,58,0.032,0.307,0.352
+Narrow pool,Clean,699,98,445,61,43,17,0.038,0.439,0.439
+Narrow pool,Four degradations,2714,420,1833,208,137,57,0.031,0.326,0.386
+No suppression,Clean,637,62,419,31,0,0,0.000,0.000,0.032
+No suppression,Four degradations,2523,309,1745,153,22,18,0.010,0.071,0.107
+No first / union,Clean,699,106,438,96,39,17,0.039,0.368,0.377
+No first / union,Four degradations,2714,361,1887,333,135,58,0.031,0.374,0.432

@@ -1,0 +1,4 @@
+track,observations,issued,specimens,species,all_input_bins,observed_input_bins,valid_reference_bins,nonidentity,slot0,slot1,slot2,slot3,slot4,slot5
+core,800,800,160,88,1451200,1343299,492515,266,534,20,242,4,0,0
+stress,1760,1760,160,88,3192640,2920286,1083533,572,1188,39,532,0,0,1
+external,736,394,394,305,714716,708687,406006,148,246,0,148,0,0,0

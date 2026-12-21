@@ -1,0 +1,9 @@
+Refit,Input,Views,Additions,Pool,Three slots,Admitted,Issued,FP floor,Actual FP
+Full,Clean,160,45132,584,61,61,0,1.0193,1.0307
+Full,Four degradations,640,187960,762,171,171,0,0.6656,0.7078
+Narrow pool,Clean,160,3104,250,53,53,0,1.0080,1.0136
+Narrow pool,Four degradations,640,13172,565,168,168,0,0.6656,0.7126
+No suppression,Clean,160,45132,584,61,61,0,1.3063,1.3063
+No suppression,Four degradations,640,187960,762,172,172,0,0.8499,0.8809
+No first / union,Clean,160,45132,584,62,62,0,1.0193,1.0420
+No first / union,Four degradations,640,187960,762,148,148,0,0.6656,0.7047

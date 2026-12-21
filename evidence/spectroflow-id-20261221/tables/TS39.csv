@@ -1,0 +1,17 @@
+Comparator,Input,Spectrum,Calls,Assignment,Counts,Net TP,Net FP
+ID+ linear,Clean,31,0,0,0,0,0
+ID+ linear,Four degradations,218,19,9,18,−2,+7
+Block suppression,Clean,58,57,17,57,−17,−40
+Block suppression,Four degradations,184,181,59,175,−55,−99
+Retention nomination,Clean,6,6,1,2,−1,+2
+Retention nomination,Four degradations,27,26,7,9,+3,0
+Block noise route,Clean,0,0,0,0,0,0
+Block noise route,Four degradations,20,20,7,10,+3,−8
+Uniform local SUP,Clean,1,1,0,1,0,+1
+Uniform local SUP,Four degradations,10,9,1,9,−1,−4
+Uniform donors,Clean,4,4,1,4,+1,+3
+Uniform donors,Four degradations,7,6,1,6,−1,+1
+Ordinary third,Clean,0,0,0,0,0,0
+Ordinary third,Four degradations,0,0,0,0,0,0
+ID+ fixed centres,Clean,0,0,0,0,0,0
+ID+ fixed centres,Four degradations,0,0,0,0,0,0

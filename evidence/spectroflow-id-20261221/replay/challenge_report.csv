@@ -1,0 +1,5 @@
+﻿challenge,metric,op,target,value,status
+top1_53,top1,>=,0.53,0.45614035087719296,MISS
+top1_55,top1,>=,0.55,0.45614035087719296,MISS
+mask25_155,mask25,>=,0.155,0.1292071669976752,MISS
+snr10_140,snr10,>=,0.14,0.08340583155000549,MISS

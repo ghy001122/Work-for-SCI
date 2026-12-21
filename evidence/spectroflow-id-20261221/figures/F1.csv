@@ -1,0 +1,17 @@
+panel,name,subtitle,kind,row,col,count
+A,Fit,Donors and matching weights,fit,0,0,22
+A,Fit,Within training species,fit,0,1,22
+A,Validation,Select on held-out species,val,0,2,22
+A,Outer test,Locked release only,test,0,3,22
+B,Observed IR,Signal and validity mask,obs,0,0,NA
+B,Training library,Measured donor lines,obs,0,1,NA
+B,Shared spectrum S,Frozen expert combination,obs,0,2,NA
+B,Δ candidate families,Local IR and signed edges,old,1,0,NA
+B,Up to five actions,"Keep, suppress, add, swap, pair",old,1,1,NA
+B,Issue one spectrum,Fixed action prices,old,1,2,NA
+B,ID+ wide pool,Donor matching and reranking,new,2,0,NA
+B,Six candidate slots,"Keep, route, attenuate, three adds",new,2,1,NA
+B,Select one spectrum,Risk gates and line-shape constraints,new,2,2,NA
+C,Freeze generators,Replay spectra and actions,obs,0,0,NA
+C,Learn restoration value,Training-side outcomes only,obs,0,1,NA
+C,Recheck predictions,Assign peaks and audit identities,obs,0,2,NA

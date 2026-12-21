@@ -2,6 +2,18 @@
 
 2026-12-11 完成单档案未见矿物种外部验证。开发期沿用冻结 B/B_G、11/11 标定与双代表选择。Table 4 使用在历史 IR 审计之前登记的队列和主次比较，按下文所列修订执行。[Table 4 规则摘录](../evidence/physpec-table4-20261211/protocol.json) · [PhySpec-Bridge 开发规格](physpec-bridge/README.md) · [V2 历史规格](specbridge-v2/README.md)
 
+## 2026-12-21 · SpectroFlow-ID+ 第四版
+
+这一阶段使用[固定的上轮对照](https://github.com/ghy001122/Work-for-SCI/tree/abdaf1400abf6fcad22f5a0b6ee2b8534e559a3f)和物种隔离四折。此前 11/11 标定与首次外部 Table 4 只适用于相应历史阶段。
+
+1. 每折 22 个留出种、40 件。训练侧 66 种内做三次 44→22，生成决策层的训练后果时采用留块预测。禁止使用查询 Raman、真实工况、矿物名、测试图库、历史漏峰标签和其他输入视图的真值指导出谱。配对检索只在锁定后的评估阶段访问测试图库。
+2. 每折 A1、A2、A3 必跑。根据本折训练侧问题，第四轮只跑 A4_SUP 或 A4_NOISE，第五轮只跑 A5_SHIFT 或 A5_UNION。不得跨折借用选择结果。此次四折各完成五轮。各轮候选的相对优势同时下界用于选策，不能替代外折描述性配对区间。[分配规则](../evidence/spectroflow-id-20261221/src/funding.py) · [实际轮次](../evidence/spectroflow-id-20261221/tables/TS32.csv) · [同时下界](../evidence/spectroflow-id-20261221/tables/TS43.csv)
+3. 四折分别选定一个完整配方，部署按完整 ID 票数决定，同票取字典序首项。全部策略锁定后再重拟和评估。神经路径使用三个固定种子均值。固定生成器后，补测策略仅从训练侧留块后果拟合。各工况按全局队列选择 16、40 或 80 件，比较同预算的无放回随机期望、检索风险、少峰优先。补测模拟使用该标本完整 IR 的冻结输出替换退化预测。
+4. 物种和工况内合并峰计数后算 F1。重新检峰的突出度 0.10，最小间距 8 cm⁻¹，单次一对一匹配容差 ±8 cm⁻¹。四条退化共 640 个视图，794 个标本与位置身份共提供 3,176 个参考事件。七个压力单元先平均重复、再平均类内单元、最后四类等权。总假峰保留全部重复计数。正常检索只在有独立同种图库标本的 38 种、72 件上计算。
+5. 两个外部队列均为同档案回顾。每个标本输出一次，物种内各波长等权。此前 8 种 9 件的记录属于 Δ。区间采用种子 2026 的 10,000 次物种配对重抽，内部按折分层，不对重复检验作整体推断。经验位置区间以 24 cm⁻¹ 关联，严格分裂轨使用固定 A1 的 44/22/22 分割。其校准人群与全训练主模型各自报告。
+
+正常宏假峰 ≤1.171，退化宏假峰 ≤0.960，退化总假峰 ≤550。主要验收包含 46 项，另列 7 项严格正差、8 项冲刺及 4 项新增挑战。严格大于时同分未过。判定器按未舍入值检查，无缺项。参见[协议](../evidence/spectroflow-id-20261221/src/criteria.json)、[完整结果](../evidence/spectroflow-id-20261221/replay/all_gates.csv)与[结论边界](../reports/spectroflow-id.md)。
+
 ## 2026-12-17 至 18 日 · Ω、Δ 与新种检验
 
 [两轮主判](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/comparison.csv) · [Ω 角色](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/protocol/scope.csv) · [Δ 方案](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/protocol/PLAN.md) · [选择规则](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/protocol/READOUT.md) · [Δ 内选锁](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/locks/GENERATOR.json) · [正式预测锁](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/locks/SEALED.json)

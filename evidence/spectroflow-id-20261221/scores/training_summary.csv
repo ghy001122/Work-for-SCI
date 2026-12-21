@@ -1,0 +1,2 @@
+n_outer,mandatory,inner_trials,selected,deployment,n_proposal_fits,training_profile_tokens,train_shift_targets,gradient_probes,positive_probes,seed_epochs,views_processed,n_panels,verified_a,verified_b,max_abs_selection_diff,max_abs_reduction_diff
+4,12,20,"['A4_NOISE', 'A3', 'A1', 'A2']",A1,357,769998,8250547,3396,3396,3396,1236000,57,15434,640,4.4408920985006262e-16,0

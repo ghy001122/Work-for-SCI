@@ -1,0 +1,47 @@
+{
+  "primary_met": 13,
+  "primary_total": 46,
+  "all46": false,
+  "stretch_met": 0,
+  "stretch_total": 8,
+  "group_met": {
+    "G1": 3,
+    "G2": 2,
+    "G3": 0,
+    "G4": 2,
+    "G5": 6
+  },
+  "tier1_original_26": false,
+  "tier1_extra": {
+    "clean_vs_R2": "MET",
+    "deg_vs_R2": "MISS",
+    "stress_vs_Simple": "MET",
+    "clean_vs_B": "MET",
+    "deg_vs_B": "MET",
+    "clean_vs_B_G": "MET",
+    "deg_vs_B_G": "MET"
+  },
+  "tier1_numeric": false,
+  "tier2_numeric": false,
+  "lower_progress_only": {
+    "deg_f1": false,
+    "snr10": false,
+    "ext303_f1": false,
+    "ext305_f1": false,
+    "voi25_vs_random": false
+  },
+  "missing": [],
+  "added_challenges": {
+    "top1_53": "MISS",
+    "top1_55": "MISS",
+    "mask25_155": "MISS",
+    "snr10_140": "MISS"
+  },
+  "added_met": 0,
+  "numeric_main_and_extras": false,
+  "all_numerical_challenges": false,
+  "baseline_checked": true,
+  "independent_counts_checked": true,
+  "use": "numerical-replay",
+  "requires_separate_evidence_review": true
+}

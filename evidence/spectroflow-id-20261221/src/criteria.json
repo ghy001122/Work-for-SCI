@@ -1,0 +1,487 @@
+{
+  "schema": 1,
+  "model": "IDPlus",
+  "fixed_commit": "abdaf1400abf6fcad22f5a0b6ee2b8534e559a3f",
+  "groups": {
+    "G1": 14,
+    "G2": 7,
+    "G3": 5,
+    "G4": 8,
+    "G5": 12
+  },
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "max_inner_rounds": 5,
+  "tier1_groups": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "tier2_groups": [
+    "G4",
+    "G5"
+  ],
+  "tier1_extra_strict_positive": [
+    "clean_vs_R2",
+    "deg_vs_R2",
+    "stress_vs_Simple",
+    "clean_vs_B",
+    "deg_vs_B",
+    "clean_vs_B_G",
+    "deg_vs_B_G"
+  ],
+  "archive_context_only": [
+    "clean_vs_W_archive",
+    "deg_vs_W_archive"
+  ],
+  "additional_retrieval_targets": [
+    0.53,
+    0.55
+  ],
+  "progress_only": {
+    "deg_f1": 0.172,
+    "snr10": 0.13,
+    "ext303_f1": 0.118,
+    "ext305_f1": 0.12,
+    "voi25_vs_random": 0.012
+  },
+  "numerical_contract": "46 numerical gates unchanged. Tier1 is a separate publication decision, not a waiver.",
+  "metrics": [
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "clean_f1",
+      "description": "正常宏 F1",
+      "op": ">=",
+      "target": 0.232,
+      "stretch": 0.236
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "top1",
+      "description": "正常 Top-1，比例",
+      "op": ">=",
+      "target": 0.515,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "clean_mfp",
+      "description": "正常宏 FP",
+      "op": "<=",
+      "target": 1.171,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "deg_f1",
+      "description": "四退化宏 F1",
+      "op": ">=",
+      "target": 0.176,
+      "stretch": 0.18
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "deg_mfp",
+      "description": "四退化宏 FP",
+      "op": "<=",
+      "target": 0.96,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "deg_fp",
+      "description": "四退化总 FP",
+      "op": "<=",
+      "target": 550.0,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "mask25",
+      "description": "Mask25 宏 F1",
+      "op": ">=",
+      "target": 0.15,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "snr10",
+      "description": "SNR10 宏 F1",
+      "op": ">=",
+      "target": 0.136,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "clean_vs_S",
+      "description": "clean 相对同轨 S 的宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "clean_vs_W",
+      "description": "clean 相对同轨 W 的宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "clean_vs_Simple",
+      "description": "clean 相对同轨 Simple 的宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "deg_vs_S",
+      "description": "deg 相对同轨 S 的宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "deg_vs_W",
+      "description": "deg 相对同轨 W 的宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G1",
+      "tier": 1,
+      "metric": "deg_vs_Simple",
+      "description": "deg 相对同轨 Simple 的宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G2",
+      "tier": 1,
+      "metric": "stress_f1",
+      "description": "七单元四类等权宏 F1",
+      "op": ">=",
+      "target": 0.183,
+      "stretch": 0.186
+    },
+    {
+      "group": "G2",
+      "tier": 1,
+      "metric": "stress_fp",
+      "description": "未舍入的总 FP",
+      "op": "<",
+      "target": 1764.0,
+      "stretch": null
+    },
+    {
+      "group": "G2",
+      "tier": 1,
+      "metric": "stress_empty",
+      "description": "四类等权宏空谱率",
+      "op": "<=",
+      "target": 0.108728,
+      "stretch": null
+    },
+    {
+      "group": "G2",
+      "tier": 1,
+      "metric": "stress_mislead_vs_R2",
+      "description": "有峰零命中宏比例差 ID+−R2",
+      "op": "<",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G2",
+      "tier": 1,
+      "metric": "stress_vs_S",
+      "description": "压力相对 S 宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G2",
+      "tier": 1,
+      "metric": "stress_vs_W",
+      "description": "压力相对 W 宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G2",
+      "tier": 1,
+      "metric": "stress_vs_R2",
+      "description": "压力相对 R2 宏 F1 差",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G3",
+      "tier": 1,
+      "metric": "net_tp",
+      "description": "四退化净 TP 相对 S",
+      "op": ">=",
+      "target": 20.0,
+      "stretch": 28.0
+    },
+    {
+      "group": "G3",
+      "tier": 1,
+      "metric": "hard537",
+      "description": "实际发布命中的历史全漏身份去重数",
+      "op": ">=",
+      "target": 15.0,
+      "stretch": 22.0
+    },
+    {
+      "group": "G3",
+      "tier": 1,
+      "metric": "shift_mae_diff",
+      "description": "相同预选族定位 MAE 差，位移−模板",
+      "op": "<",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G3",
+      "tier": 1,
+      "metric": "shift_net_tp",
+      "description": "相同预选族机械替换的净 TP，位移−模板",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G3",
+      "tier": 1,
+      "metric": "shift_release_unique",
+      "description": "正式发布 ADD 中相对模板新增的参考身份数",
+      "op": ">=",
+      "target": 1.0,
+      "stretch": null
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext303_f1",
+      "description": "303 外部宏 F1",
+      "op": ">=",
+      "target": 0.12,
+      "stretch": 0.123
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext303_vs_S",
+      "description": "303 外部宏 F1 差 ID+−S",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext303_net_tp",
+      "description": "303 相对 S 净命中",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext303_edits",
+      "description": "303 非恒等神经改谱标本",
+      "op": ">=",
+      "target": 1.0,
+      "stretch": null
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext305_f1",
+      "description": "305 外部宏 F1",
+      "op": ">=",
+      "target": 0.122,
+      "stretch": 0.125
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext305_vs_S",
+      "description": "305 外部宏 F1 差 ID+−S",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext305_net_tp",
+      "description": "305 相对 S 净命中",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G4",
+      "tier": 2,
+      "metric": "ext305_edits",
+      "description": "305 非恒等神经改谱标本",
+      "op": ">=",
+      "target": 1.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi25",
+      "description": "25% 全队列补后宏 F1",
+      "op": ">=",
+      "target": 0.198,
+      "stretch": 0.203
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi25_vs_random",
+      "description": "25% 宏 F1 相对自身随机",
+      "op": ">=",
+      "target": 0.016,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi25_fp_delta",
+      "description": "25% 相对自身随机，四退化总 FP 差 delta",
+      "op": "<",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi25_fp_upper95",
+      "description": "25% 相对自身随机，四退化总 FP 差 upper95",
+      "op": "<",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi10_vs_random",
+      "description": "10% 全队列宏 F1 差 ID+−random",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi10_vs_risk",
+      "description": "10% 全队列宏 F1 差 ID+−risk",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi10_vs_few",
+      "description": "10% 全队列宏 F1 差 ID+−few",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi25_vs_risk",
+      "description": "25% 全队列宏 F1 差 ID+−risk",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi25_vs_few",
+      "description": "25% 全队列宏 F1 差 ID+−few",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi50_vs_random",
+      "description": "50% 全队列宏 F1 差 ID+−random",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi50_vs_risk",
+      "description": "50% 全队列宏 F1 差 ID+−risk",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    },
+    {
+      "group": "G5",
+      "tier": 2,
+      "metric": "voi50_vs_few",
+      "description": "50% 全队列宏 F1 差 ID+−few",
+      "op": ">",
+      "target": 0.0,
+      "stretch": null
+    }
+  ],
+  "mandatory_inner_rounds": 3,
+  "added_challenges": {
+    "top1_53": [
+      "top1",
+      0.53
+    ],
+    "top1_55": [
+      "top1",
+      0.55
+    ],
+    "mask25_155": [
+      "mask25",
+      0.155
+    ],
+    "snr10_140": [
+      "snr10",
+      0.14
+    ]
+  }
+}

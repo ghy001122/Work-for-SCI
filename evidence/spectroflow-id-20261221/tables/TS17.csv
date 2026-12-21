@@ -1,0 +1,7 @@
+Input,Action,Offered,Admitted,Issued,Useful,Harmful,Neutral,Net TP,Net FP,Last hit lost
+Clean,T,157,157,0,0,0,0,0,0,0
+Clean,SUP,62,58,58,40,17,1,−17,−40,2
+Clean,ADD,480,480,0,0,0,0,0,0,0
+Four degradations,T,603,603,20,7,3,10,+3,−11,2
+Four degradations,SUP,191,187,184,128,52,4,−52,−128,20
+Four degradations,ADD,1920,1920,4,0,3,1,0,+3,0

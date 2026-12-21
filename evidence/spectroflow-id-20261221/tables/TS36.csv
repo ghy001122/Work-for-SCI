@@ -1,0 +1,8 @@
+Action,Step,Views,Species,Gains,Losses,Net TP,Net FP,Reassigned
+0,keep,359,86,0,0,0,0,0
+1,suppress,122,46,0,25,−25,−96,0
+2,first line,65,33,20,0,+20,+45,0
+3,first line,82,41,20,0,+20,+62,0
+3,suppress after first,82,41,0,15,−15,−67,0
+4,first line,12,6,1,0,+1,+11,0
+4,second line,12,6,1,0,+1,+11,0

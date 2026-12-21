@@ -1,0 +1,24 @@
+{
+  "deployment": "A1",
+  "gradient_probes": 3396,
+  "inner_trials": 20,
+  "mandatory": 12,
+  "max_abs_reduction_diff": 0.0,
+  "max_abs_selection_diff": 4.440892098500626e-16,
+  "n_outer": 4,
+  "n_panels": 57,
+  "n_proposal_fits": 357,
+  "positive_probes": 3396,
+  "seed_epochs": 3396,
+  "selected": [
+    "A4_NOISE",
+    "A3",
+    "A1",
+    "A2"
+  ],
+  "train_shift_targets": 8250547,
+  "training_profile_tokens": 769998,
+  "verified_a": 15434,
+  "verified_b": 640,
+  "views_processed": 1236000
+}

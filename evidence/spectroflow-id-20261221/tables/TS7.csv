@@ -1,0 +1,13 @@
+Editor,Reference,Initial state,Empty,FP only,Hit,Total
+Δ,S,empty,36,9,7,52
+Δ,S,false only,0,60,15,75
+Δ,S,hit,0,5,28,33
+Δ,R2,empty,15,11,3,29
+Δ,R2,false only,17,54,16,87
+Δ,R2,hit,4,9,31,44
+ID+,S,empty,49,3,0,52
+ID+,S,false only,0,70,5,75
+ID+,S,hit,0,5,28,33
+ID+,R2,empty,16,10,3,29
+ID+,R2,false only,27,59,1,87
+ID+,R2,hit,6,9,29,44

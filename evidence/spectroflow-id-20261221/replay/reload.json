@@ -1,0 +1,16 @@
+{
+  "classic_models": 15,
+  "external_rows": 394,
+  "generators": 37,
+  "independent_B_max_delta": 1.7763568394002505e-15,
+  "joint_epoch_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "panels": 57,
+  "priority_rows": 640,
+  "queues_checked": 48,
+  "rank_changes": 0,
+  "rows": 15434
+}

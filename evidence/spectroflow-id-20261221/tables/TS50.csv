@@ -1,0 +1,7 @@
+Input,Action,Useful,Harmful,Useful issued,Harmful issued,FPR,Recall,Useful at 5%,Recall at 5%
+Clean,T,1,6,0,0,0.0000,0.0000,0,0.0000
+Four degradations,T,37,125,7,3,0.0240,0.1892,15,0.4054
+Clean,SUP,43,18,40,17,0.9444,0.9302,2,0.0465
+Four degradations,SUP,134,52,128,52,1.0000,0.9552,2,0.0149
+Clean,ADD,61,413,0,0,0.0000,0.0000,1,0.0164
+Four degradations,ADD,269,1624,0,3,0.0018,0.0000,14,0.0520
