@@ -1,53 +1,53 @@
 # 从一条红外谱预测未见矿物种的 Raman 谱
 
-[English](README.en.md) · [V5 研究报告](reports/spectroflow-v5.md) · [方法与对照](docs/background-and-methods.md) · [研究沿革](docs/progress.md) · [74 张结果表](evidence/spectroflow-v5-20261223/tables/README.md) · [CPU 复算](evidence/spectroflow-v5-20261223/README.md)
+[English](README.en.md) · [本轮研究报告](reports/spectroflow-dho.md) · [历次研究进程](docs/progress.md) · [方法与对照](docs/background-and-methods.md) · [20 张汇总表](evidence/spectroflow-dho-20261223/README.md) · [汇总核验](evidence/spectroflow-dho-20261223/verify.py)
 
-**给定一件矿物的实测红外谱，模型能找回同一标本的哪些 Raman 峰？** 我们把整个物种留出，要求模型只凭可见的 IR 信息和训练库预测一条相对强度谱。最终交到使用者手里的谱决定成绩。模型提过多少真峰、在不同噪声下重复检出多少次、最终覆盖了多少个不同的峰，是三个不同的问题。
+**仅给一件矿物的实测红外谱，能找回同一标本的哪些 Raman 峰，又会凭空多报多少峰？** 我们将整个矿物种留出，用训练库和可见的 IR 预测相对强度谱。评估时重新检测输出谱上的峰，同时追踪同一条实测峰在多次扰动下的去向。读者可以沿着 [数据配对](docs/data-and-evidence.md) → [物种隔离与评分](docs/study-protocol.md) → [方法与对照](docs/background-and-methods.md) → [汇总证据](evidence/spectroflow-dho-20261223/README.md) 核对结论。
 
-## 最新结论 · 2026 年 12 月 23 日
+## 最新结果 · SpectroFlow-DHO · 2026 年 12 月 23 日
 
-**SpectroFlow-V5 打开了全频候选空间，但没有提升相同误报成本下的峰恢复。** SpectroField-Former 在 625 个波数位置预测峰事件，再从五条完整候选谱中选一条。在四种退化下，V5 相对强线性对照 L 少命中 64 次、多报 20 个假峰，物种宏 F1 低 0.03471，配对 95% 区间为 [−0.05980, −0.00970]。四个外折的方向一致。
+**在四种退化输入上，DHO 的物种宏 F1 为 0.17096，低于预设强对照 L 的 0.18461。** DHO 少命中 14 次，多报 39 个假峰。差值为 −0.01365，整种配对 95% 区间为 [−0.02529, −0.00275]，四个外折方向一致。DHO 高于 V5 和两种本地 SpectroGen 基线，但超过了历史误报上限。现有证据不支持用 DHO 替换 L。
 
-| 同一评估面板 | 正常 F1 | 四退化 F1 | 压力 F1 | 命中 / 误报 | 独立峰 / 重复命中 | 三项误报均合规 |
+| 同一开发面板 | 正常 F1 | 四退化 F1 | 压力 F1 | 命中 / 误报 | 独立峰 / 重复命中 | 历史三项误报均合规 |
 |---|---:|---:|---:|---:|---:|:---:|
+| B | 0.04549 | 0.03358 | 0.03107 | 60 / 464 | 37 / 23 | 是 |
 | B_G | 0.04685 | 0.03967 | 0.03324 | 79 / 474 | 53 / 26 | 是 |
 | S | 0.23015 | 0.15430 | 0.17461 | 291 / 569 | 157 / 134 | 否 |
-| R2 | 0.20288 | 0.15790 | 0.18165 | 299 / 603 | 145 / 154 | 否 |
 | Δ | 0.20403 | 0.15766 | 0.17214 | 293 / 535 | 142 / 151 | 是 |
 | ID+ | 0.22055 | 0.14433 | 0.16646 | 242 / 433 | 133 / 109 | 是 |
+| V5 | 0.20018 | 0.14990 | 0.17194 | 282 / 560 | 148 / 134 | 否 |
 | L | 0.23712 | 0.18461 | 0.18162 | 346 / 540 | 180 / 166 | 否 |
-| **V5** | 0.20018 | 0.14990 | 0.17194 | 282 / 560 | 148 / 134 | 否 |
+| L+ | 0.23712 | 0.17756 | 0.18382 | 337 / 569 | 176 / 161 | 否 |
+| **DHO** | 0.20771 | 0.17096 | 0.17407 | 332 / 579 | 175 / 157 | 否 |
 
-计数仅指四退化。F1 先在物种和工况内汇总计数，再等权平均。S 是从训练供体得到的起始谱，L 是带输入质量规则的线性基准。L 自身也超过正常误报上限。Δ 和 ID+ 是前两轮神经编辑方法，均满足三项上限。B_G 为本地统一协议重建结果。各方法使用的信息不同，网络本身的贡献另看[同折重训消融](evidence/spectroflow-v5-20261223/tables/T4.csv)。[完整对照表](evidence/spectroflow-v5-20261223/tables/T1.csv) · [配对区间](evidence/spectroflow-v5-20261223/tables/contrast.csv) · [实际误报曲线](evidence/spectroflow-v5-20261223/tables/equal_fp.csv)
+计数只覆盖四退化。每种工况先在物种内汇总 TP、FP 和参考峰数，再等权平均 F1。计数总和与物种宏 F1 可能给出不同排序。历史上限为正常宏 FP ≤ 1.171、退化宏 FP ≤ 0.960、退化总 FP ≤ 550。L 自身超过第一项。DHO 本轮另有更严格的退化要求。[系统全表](evidence/spectroflow-dho-20261223/tables/systems.csv) · [配对区间](evidence/spectroflow-dho-20261223/tables/contrasts.csv)
 
-### 真峰在哪里丢失了？
+![四退化物种宏 F1、命中与误报、独立峰及 DHO 差值](evidence/spectroflow-dho-20261223/comparison.svg)
 
-- **候选生成。** 上一轮 ID+ 的六个候选位置合计触及 299 个不同的参考峰。V5 所有可选谱合计触及 255 个，其中 65 个在旧菜单之外。最终输出只找回了这 65 个中的 2 个。[峰集合对照](evidence/spectroflow-v5-20261223/tables/beyond_menu.csv)
-- **候选选择。** 640 次退化输入中，87 次有候选能完整保留 S 的真命中、不增误报且多找回至少一个真峰。仅 1 次这种候选得分超过 S，最终选中 0 次。这个判断用到了实测 Raman，只能在事后作诊断。[机会与实际选择](evidence/spectroflow-v5-20261223/tables/oracle_summary.csv)
-- **最终交付谱。** 相对 S，V5 新找回 2 个独立峰、丢失 11 个，重复命中数仍为 134。低信噪比白噪是另一处瓶颈。10 dB 工况贡献了 V5 相对 L 四退化 F1 差距的 83.97%。[身份增损](evidence/spectroflow-v5-20261223/tables/T3.csv) · [工况分解](evidence/spectroflow-v5-20261223/tables/T2.csv)
+[图表与统计口径](evidence/spectroflow-dho-20261223/README.md) · [分折差值](evidence/spectroflow-dho-20261223/tables/folds.csv) · [分工况结果](evidence/spectroflow-dho-20261223/tables/conditions.csv)
 
-![V5 四模块、训练物种与留出物种的关系，以及 12 种方法在正常和退化输入下的峰 F1](evidence/spectroflow-v5-20261223/figures/F1.svg)
+## 从候选峰到最终谱，损失发生在哪里？
 
-图中横线为各方法自身的 95% 区间，虚线标出 L。判断方法间差异使用同一物种上的配对区间。[图源](evidence/spectroflow-v5-20261223/figures/F1.csv) · [全部图与重绘](evidence/spectroflow-v5-20261223/figures/README.md)
+1. **起始谱的选择。** S 来自训练库供体。L 用 IR 质量判据在投票微移和重构之间切换。新的 L+ 加入缺带与多滞后信息，四退化 F1 降到 0.17756。10 dB 白噪是 DHO 相对 L 差距最大的工况，其中一折 40 次全部走投票分支，编辑器没有改动。[路由分解](evidence/spectroflow-dho-20261223/tables/folds.csv)
+2. **单峰编辑。** 上一轮 [V5](reports/spectroflow-v5.md) 在五条整谱间选择。DHO 汇集旧六槽和 V5 五路提名，让 BiMode-TransportFormer 选择保留、等面积换一峰，或仅在空谱上加一峰。640 条退化输入中有 168 条存在能保住原命中并增加真峰的合格动作，30 条把这类动作排在首位，最终选中 13 条。相对 L+，115 次实际编辑净少 5 次命中、多 10 个误报。机会数来自评分后的真值分析。[动作得失](evidence/spectroflow-dho-20261223/tables/actions.csv) · [机会统计](evidence/spectroflow-dho-20261223/tables/opportunities.csv)
+3. **神经网络的增量。** 同动作线性头在内部全部保留 L+。DHO 相对它的退化 F1 差为 −0.00660，95% 区间 [−0.01520, 0.00116]。配对高斯重绘只比 DHO 少 1 次命中。没有证据表明网络或阻尼线形带来稳定优势。[归因表](evidence/spectroflow-dho-20261223/tables/contrasts.csv) · [决策汇总](evidence/spectroflow-dho-20261223/tables/decisions.csv)
+4. **外部部署。** 已揭盲、相互嵌套的 303 / 305 种队列上，F1 为 0.12552 / 0.12814。两项绝对目标均达到，两组均比 L 少 3 次命中。394 件的最佳编辑分数全部低于部署阈值，DHO 与 L+ 逐点相同。340 件双波长复核和等报峰数换谱支持一定物种相关性，同种不同标本之间尚无明确优势。独立新种入组为零。[外部结果](evidence/spectroflow-dho-20261223/tables/external.csv) · [部署评分](evidence/spectroflow-dho-20261223/study.json)
 
-## 如何读这项研究
+## 研究进度和证据边界
 
-1. **配对与分组。** 按 RRUFF 标本号对齐 [SpectroGen 补充数据](https://doi.org/10.1016/j.matt.2025.102434)。开发面板 88 种、160 件，四折每折留出 22 种。每折其余 66 种内部轮换训练与选型。每个标本有正常、两种缺带和两种噪声输入。[样本来源](docs/data-and-evidence.md) · [评估协议](docs/study-protocol.md)
-2. **生成与重检。** 模型估计可见 IR 的可靠性，检索训练供体，预测峰位置与形状，比较保留、微移、柔抑、新生和融合。锁定后在输出谱重检，以 ±8 cm⁻¹ 做一对一匹配。按标本及参考波数跨工况去重。[算法和物理边界](docs/background-and-methods.md)
-3. **迁移与补测。** 外部 303 种和 305 种来自同一档案，已揭盲且相互嵌套。两组 V5 相对 S 均少命中。25% 预算模拟恢复完整 IR 的结果也低于等额随机。尚无 V5 的独立新盲验或现场补测证据。[研究报告](reports/spectroflow-v5.md) · [补测](evidence/spectroflow-v5-20261223/tables/T5.csv)
+- **已完成**　四外折、三种子、四配方及消融共 423 次拟合。完成 88 种部署重拟、1,760 条压力输入、7,200 条噪声输入、外部回顾和英文初稿数字核对。科学结果已冻结，尚未投稿。
+- **科学结论**　[五组主项](evidence/spectroflow-dho-20261223/tables/groups.csv)均有未达项。本文可量化误报代价、独立峰覆盖及编辑损失。历史面板曾多次用于开发，区间未包含从头重训的不确定性。实际应用仍需 Raman 实测确认。[全部 76 条判据](evidence/spectroflow-dho-20261223/tables/goals.csv)
+- **数据来源**　从 [SpectroGen 补充材料](https://doi.org/10.1016/j.matt.2025.102434) 按 [RRUFF](https://www.rruff.net/about/) 标本号重建配对。内部 88 种、160 件、794 个独立参考峰。正常与四种扰动共用同一标本的 Raman 参考。外部数据来自同一档案，不能把两个队列相加。[样本与分母](evidence/spectroflow-dho-20261223/tables/cohorts.csv)
 
-**进度。** 四折各五轮、三个种子、三组重训消融、全训练集部署重拟、冻结后补测、分析及英文研究稿已完成。本轮必达 14/58，全部目标 14/70，额外冲顶 1/3。两个晋级等级均未通过，未替换此前冻结的 [PhysRoute-Former](reports/physroute-former.md)。尚未投稿。可支持的结论集中在峰恢复的代价、噪声依赖和候选选择失效。[逐项判定](evidence/spectroflow-v5-20261223/tables/scientific_targets.csv) · [证据及限制](evidence/spectroflow-v5-20261223/README.md)
+## 核对汇总数字
 
-## 复核最新结果
-
-已有本仓库副本时，在根目录运行以下命令。只需 CPU。仓库保留历代快照，新访客可按[轻量下载说明](evidence/spectroflow-v5-20261223/README.md)仅获取 V5。
+只需 Python 3.10 或更高版本。按[轻量下载说明](evidence/spectroflow-dho-20261223/README.md)获取本轮目录，在仓库根目录执行。
 
 ```bash
-python -m pip install -r evidence/spectroflow-v5-20261223/requirements.txt
-python -B evidence/spectroflow-v5-20261223/verify.py
+python -B evidence/spectroflow-dho-20261223/verify.py
 ```
 
-程序从评分记录重算 95 个指标，校验 70 个目标和 3 项额外目标、内层选择、92 行物种配对比较、342 行同件跨波长比较以及两代候选的真峰去向。`REPLAY PASSED` 表示记录一致，`NOT_MET` 表示科学目标未达。公开版不支持从头训练或从实测连续谱重新检峰。[范围清单](evidence/spectroflow-v5-20261223/PUBLICATION_SCOPE.json)
+程序核对 20 张汇总表的文件摘要，检查各方法的四工况均值、峰身份分解、误报预算、配对点差和 76 项门槛判定。公开材料只给出组级结果，无法从中重建个体记录、重抽配对区间或重新训练模型。`SUMMARY CHECKS PASSED` 表示汇总数字一致，科学目标仍为 `NOT_MET`，独立新种为 `UNTESTED`。
 
 ## 项目是怎样走到这一步的
 
@@ -59,5 +59,6 @@ python -B evidence/spectroflow-v5-20261223/verify.py
 | 只改少量峰能否保护已有命中？ | [PSG](reports/physroute-psg.md) · [PhyEx v2](reports/phyex-former-v2.md) · [SpectroFlow](reports/spectroflow.md) · [Repair](reports/spectroflow-repair.md) |
 | 候选排序、首选和实际峰恢复之间发生了什么？ | [Ω 与 Δ](reports/spectroflow-omega-delta.md) · [ID+](reports/spectroflow-id.md) · [历次证据索引](docs/progress.md) |
 | 放开候选峰位后，模型能否选到更好的谱？ | [SpectroFlow-V5](reports/spectroflow-v5.md) · [代码与证据](evidence/spectroflow-v5-20261223/README.md) |
+| 单峰换位能否保住已有真峰并控制误报？ | [SpectroFlow-DHO](reports/spectroflow-dho.md) · [本轮复核材料](evidence/spectroflow-dho-20261223/README.md) |
 
-[上一版 ID+ 快照](https://github.com/ghy001122/Work-for-SCI/tree/eacd9ebf596b3dc328fb0137c634b9b89ab591a4)保留了当时的报告、表格和复算入口。各轮上游标定、样本接触史及工作点可能不同，比较时请优先使用同一评估表。
+[上一版 V5 快照](https://github.com/ghy001122/Work-for-SCI/tree/27a44a30f2bea53f6f93ea7a7f98d1dbb5cfefd2)保留了当时的主张与复算入口。各轮的可用输入、标定与样本接触史有差异。跨轮比较请优先使用同一评估面板。

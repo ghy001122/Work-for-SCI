@@ -1,58 +1,67 @@
 # Predicting Raman spectra of unseen mineral species from a single infrared measurement
 
-[中文首页](README.md) · [Detailed report in Chinese](reports/spectroflow-v5.md) · [Methods](docs/background-and-methods.md) · [History](docs/progress.md) · [Results and definitions](evidence/spectroflow-v5-20261223/tables/README.md) · [CPU replay](evidence/spectroflow-v5-20261223/README.md)
+[中文首页](README.md) · [Full report in Chinese](reports/spectroflow-dho.md) · [Methods](docs/background-and-methods.md) · [Table index](evidence/spectroflow-dho-20261223/README.md) · [Aggregate checks](evidence/spectroflow-dho-20261223/verify.py) · [Project history](docs/progress.md)
 
-**Which measured Raman peaks survive the trip from a model’s candidate spectra to its final prediction?** We hold out entire mineral species and predict the relative Raman spectrum of the specimen that supplied the infrared observation. We count false detections alongside true ones and track each reference line across repeated input perturbations.
+**Which Raman lines can a model recover from the same specimen's measured infrared spectrum, and how many false peaks does it introduce?** We hold out entire mineral species. The output is a relative-intensity spectrum. We detect peaks again on the issued spectrum and track which measured lines survive repeated perturbations. A candidate containing the right peak can still lose to a worse alternative.
 
-## SpectroFlow-V5 · 23 December 2026
+## SpectroFlow-DHO · 23 December 2026
 
-**The full-grid model proposed new lines but lost distinct peaks overall.** SpectroField-Former (V5) predicted events at 625 positions and selected one of five complete spectra. Under four degradations, it made 64 fewer true detections and 20 more false detections than the routed linear comparator L. The paired species-macro F1 difference was −0.03471 [95% interval −0.05980, −0.00970]. All four outer folds favored L.
+**The constrained neural editor fell short of the prespecified comparator L on all four folds.** Across four input corruptions, species-macro peak F1 was 0.17096 for DHO and 0.18461 for L. The paired difference was −0.01365 (95% interval −0.02529 to −0.00275). DHO produced 14 fewer matches and 39 more false detections. It outscored V5 by 0.02106, with a paired interval spanning zero, and exceeded two historical false-positive limits.
 
-| Matched evaluation | Clean F1 | Degraded F1 | Stress F1 | TP / FP | Distinct / repeat | All FP limits met |
+| System | Clean F1 | Degraded F1 | Stress F1 | TP / FP | Distinct / repeat hits | All historical FP limits met |
 |---|---:|---:|---:|---:|---:|:---:|
+| B | 0.04549 | 0.03358 | 0.03107 | 60 / 464 | 37 / 23 | Yes |
 | B_G | 0.04685 | 0.03967 | 0.03324 | 79 / 474 | 53 / 26 | Yes |
 | S | 0.23015 | 0.15430 | 0.17461 | 291 / 569 | 157 / 134 | No |
-| R2 | 0.20288 | 0.15790 | 0.18165 | 299 / 603 | 145 / 154 | No |
 | Δ | 0.20403 | 0.15766 | 0.17214 | 293 / 535 | 142 / 151 | Yes |
 | ID+ | 0.22055 | 0.14433 | 0.16646 | 242 / 433 | 133 / 109 | Yes |
+| V5 | 0.20018 | 0.14990 | 0.17194 | 282 / 560 | 148 / 134 | No |
 | L | 0.23712 | 0.18461 | 0.18162 | 346 / 540 | 180 / 166 | No |
-| **V5** | 0.20018 | 0.14990 | 0.17194 | 282 / 560 | 148 / 134 | No |
+| L+ | 0.23712 | 0.17756 | 0.18382 | 337 / 569 | 176 / 161 | No |
+| **DHO** | 0.20771 | 0.17096 | 0.17407 | 332 / 579 | 175 / 157 | No |
 
-Counts refer to the degraded panel. S is the training-library parent. L uses a linear event predictor and a fixed input-quality rule. L also exceeded the clean false-positive limit. Earlier neural editors Δ and ID+ met all three limits. The local SpectroGen comparison B_G uses a different information set. [Full ladder](evidence/spectroflow-v5-20261223/tables/T1.csv) · [Paired intervals](evidence/spectroflow-v5-20261223/tables/contrast.csv) · [Operating costs](evidence/spectroflow-v5-20261223/tables/equal_fp.csv)
+Counts cover the 640 degraded inputs. Historical limits were 1.171 and 0.960 species-weighted false calls per spectrum on clean and degraded inputs, and 550 total false calls on degraded inputs. L exceeded the clean limit. The current targets also imposed stricter degraded limits. B and B_G are local implementations under this protocol. Use the [same-panel comparison](evidence/spectroflow-dho-20261223/tables/systems.csv), [budget checks](evidence/spectroflow-dho-20261223/tables/systems.csv) and [paired differences](evidence/spectroflow-dho-20261223/tables/contrasts.csv) together.
 
-### Where did the missing lines go?
+![Degraded F1, matches, false detections and distinct peaks on held-out species](evidence/spectroflow-dho-20261223/comparison.svg)
 
-- **Candidate space.** Across all eligible alternatives the previous six-slot menu covered 299 distinct reference lines. V5 covered 255, including 65 outside that menu. Only two of these additional lines reached the final output. [Identity sets](evidence/spectroflow-v5-20261223/tables/beyond_menu.csv)
-- **Selection.** In 87 of 640 degraded views a candidate could add a correct line while retaining every S hit and incurring no extra false calls. Such a candidate outranked S in one view and won the final comparison in none. Determining this opportunity requires the measured answer. [Reference-assisted analysis](evidence/spectroflow-v5-20261223/tables/oracle_summary.csv)
-- **Actual predictions.** V5 gained two distinct lines and lost eleven relative to S. Repeat detections stayed at 134. White noise at 10 dB accounted for 83.97% of the mean degraded F1 gap to L. [Peak accounting](evidence/spectroflow-v5-20261223/tables/T3.csv) · [Noise and masking](evidence/spectroflow-v5-20261223/tables/T2.csv)
+## What changed and where the losses arose
 
-![SpectroField-Former, nested species splits and F1 estimates for twelve methods](evidence/spectroflow-v5-20261223/figures/F1.svg)
+**Identifiability.** A reduced A–B–A harmonic family has identical infrared frequency and weight for eight different Raman frequencies. This counterexample illustrates why a prior matters. Its bound applies only to that family. The line renderer uses a tapered damped harmonic oscillator response as a shape prior. Its fitted width does not estimate a vibrational lifetime. [Study parameters](evidence/spectroflow-dho-20261223/study.json)
 
-The whiskers are marginal 95% intervals. The dashed line marks L. Use the paired differences for comparisons. [Aggregate figures and redraw instructions](evidence/spectroflow-v5-20261223/figures/README.md)
+**Prediction.** The training library supplies a parent S. L switches between a donor-voted shift and logistic reconstruction using an IR quality rule. L+ also considers missing low-frequency coverage and lagged differences. The new editor draws centers from the earlier six slots and five V5 paths. It can keep L+, exchange one peak at fixed discrete area, or add a line only on a grid with no detections. BiMode-TransportFormer scores rendered alternatives using source risk, full-band IR context and competition among actions. Some recipes also use retained-peak co-occurrence, donor anchors and unbalanced transport. [Results guide](evidence/spectroflow-dho-20261223/README.md)
 
-## Study design
+**Choice.** Of 640 degraded inputs, 168 had a legal action that could add a true hit while retaining earlier hits under the diagnostic count rule. Such an action ranked first 30 times and was selected 13 times. These opportunities require measured Raman after scoring. The editor made 115 changes, with five fewer hits and ten more false detections than L+. Eight of twelve edited cases that initially matched the strongest measured peak lost it. [Opportunities](evidence/spectroflow-dho-20261223/tables/opportunities.csv) · [Edits](evidence/spectroflow-dho-20261223/tables/actions.csv)
 
-1. **Align measured records.** We linked IR and Raman records from the [SpectroGen supplementary archive](https://doi.org/10.1016/j.matt.2025.102434) by RRUFF specimen ID. This establishes specimen identity, with no guarantee that the two probes sampled the same microscopic region.
-2. **Hold out species.** Each outer fold holds 22 of 88 species apart. The other 66 supply three rotations of 44 species for fitting and 22 for selection. Five rounds per fold led to E, D (mask and stress), C and C. A vote fixed C for the all-species deployment fit. Each run used three seeds. No outer or external outcome selected the recipe.
-3. **Generate one spectrum.** A reliability network processes missing support and lagged correlations. A donor-conditioned Conformer predicts an event field and line shapes. A constrained decoder proposes a parent, a shifted trace, a softened trace, a new synthesis and a blend. The arbiter compares candidates without the query Raman, its species label or the test gallery. [Implementation](evidence/spectroflow-v5-20261223/src/README.md)
-4. **Score the released trace.** We redetect peaks on contiguous support using prominence 0.10, spacing 8 cm⁻¹ and one-to-one matching within ±8 cm⁻¹. We pool counts within species and condition and average F1 across species and conditions. One identity is one specimen and reference wavenumber. The 160 specimens give 794 reference identities and 3,176 degraded reference events.
-5. **Check the scope.** The 88 species have been used for development across studies. The 303- and 305-species panels are nested, previously examined records from the same archive. Transfer yielded F1 of 0.11227 and 0.11454. The effect relative to S was negative in each panel, with intervals crossing zero. At 25% simulated restoration the global policy scored 0.15924 against 0.16295 for random allocation. [Transfer, retrieval and refits](evidence/spectroflow-v5-20261223/tables/T4.csv) · [Acquisition](evidence/spectroflow-v5-20261223/tables/T5.csv)
+**Attribution.** A linear head with the same actions kept every L+ spectrum in the internal panel. DHO minus that head was −0.00660 (−0.01520 to 0.00116). DHO gained one hit over a paired Gaussian redraw with five rejected redraws retained as fallbacks. These comparisons do not establish a reliable neural or line-shape gain. [Attribution](evidence/spectroflow-dho-20261223/tables/contrasts.csv) · [Control decisions](evidence/spectroflow-dho-20261223/tables/decisions.csv)
 
-**Status.** The study, three retraining ablations, locked evaluation, post-lock analyses and research manuscript are complete. Both scientific tiers failed. V5 met 14/58 required criteria, 14/70 across all groups and 1/3 additional targets. The project retains its earlier frozen [PhysRoute-Former](reports/physroute-former.md). No operating point tested established a gain at equal or lower cost. The sequence-context contrast against the retrained pointwise control was −0.00218 [−0.00721, 0.00206] under degradation. The manuscript has not been submitted. [All decisions](evidence/spectroflow-v5-20261223/tables/scientific_targets.csv)
+## Study design and interpretation
 
-## Verify the results
+We reconstructed same-specimen pairs by [RRUFF](https://www.rruff.net/about/) identifier from the [SpectroGen supplement](https://doi.org/10.1016/j.matt.2025.102434). The internal panel contains 160 specimens of 88 species, with 794 distinct reference peaks. The 514 nm, zero-degree setting does not ensure a common crystal orientation. Each input is either clean, masked over the lowest 10% or 25% of the grid, or perturbed by white noise at 20 or 10 dB. The model cannot use target identity, target support, excitation or corruption labels. [Cohort counts](evidence/spectroflow-dho-20261223/tables/cohorts.csv)
 
-From the repository root, use an isolated Python environment and a CPU. For a small checkout see the [standalone instructions](evidence/spectroflow-v5-20261223/README.md).
+- Each outer fold held out 22 species. The other 66 underwent three 44-to-22 rotations. Upstream fits for training queries used disjoint blocks of 22. We averaged scores from three seeds and selected recipes and thresholds internally. There were 423 seed-level fits, including controls and deployment. [Locks](evidence/spectroflow-dho-20261223/tables/folds.csv) · [Fits](evidence/spectroflow-dho-20261223/study.json)
+- Within each contiguous reference segment, prominence was 0.10 and minimum spacing 8 cm⁻¹. Matching was one-to-one within ±8 cm⁻¹. With H reference lines, pooled F1 within species and condition was 2TP/(H + TP + FP), or 1 for two empty sets. Species and conditions received equal weight. We used 10,000 paired species resamples, stratified by internal fold. Intervals condition on the fits, data and perturbations. The other comparisons are descriptive.
+- Clean F1 was 0.20771 and species-macro retrieval accuracy was 39.04% across 38 query species. Stress F1 was 0.17407 for 1,760 views. DHO beat L in one of nine noise cells over 7,200 inputs, with an interval spanning zero. Repeated corruptions do not increase the number of independent specimens. [Stress](evidence/spectroflow-dho-20261223/tables/systems.csv) · [Noise](evidence/spectroflow-dho-20261223/tables/noise.csv)
+
+## External evidence and current status
+
+The previously opened, nested cohorts had 303 and 305 species. DHO scored 0.12552 and 0.12814, respectively, reaching both absolute F1 thresholds. Each cohort had three fewer matches than L. The highest eligible edit score was 1.37384 against a deployment threshold of 2.30130. **All 394 predictions were identical to L+.** Neither external score can be attributed to neural editing. [Deployment audit](evidence/spectroflow-dho-20261223/study.json) · [External results](evidence/spectroflow-dho-20261223/tables/external.csv)
+
+Across 342 excitation pairs from 340 specimens, DHO matched 133 of 1,526 shared lines at the same predicted center. At equal predicted peak counts, own minus cross-species recall was +0.07228 across 336 common pairs. The improvement in this gap over L was +0.00085 with an interval spanning zero. Same-species substitution did not establish specimen specificity. [Wavelength results](evidence/spectroflow-dho-20261223/tables/wavelengths.csv) · [Swap statistics](evidence/spectroflow-dho-20261223/tables/swaps.csv)
+
+The study is frozen and a draft has been checked. No submission has been made. All five groups missed one or more primary requirements. No independently eligible new species were available. Prior use of these data limits generalization claims. The results do not justify replacing measured Raman spectra. [All 76 criteria](evidence/spectroflow-dho-20261223/tables/goals.csv) · [Eligibility](evidence/spectroflow-dho-20261223/study.json)
+
+## Check the reported aggregates
+
+Use Python 3.10 or later. No external packages are required. See the [sparse checkout and table guide](evidence/spectroflow-dho-20261223/README.md).
 
 ```bash
-python -m pip install -r evidence/spectroflow-v5-20261223/requirements.txt
-python -B evidence/spectroflow-v5-20261223/verify.py
+python -B evidence/spectroflow-dho-20261223/verify.py
 ```
 
-The replay checks 95 estimates, 70 decisions and three extra targets, the selection locks, 92 paired contrast rows, 342 paired wavelength rows and candidate outcomes. `REPLAY PASSED` checks consistency with stored records. Both scientific verdicts remain `NOT_MET`. This public subset supports scoring and inspection. Training, inference and peak detection from the continuous traces require additional assets.
+The public check verifies the summary files, four-condition means, identity and false-positive accounting, point differences and all 76 decisions. The public DHO release contains only group summaries. It cannot recover individual records, resample the paired intervals or reproduce the original training. `SUMMARY CHECKS PASSED` verifies arithmetic. The scientific groups remain `NOT_MET` and independent new species remain `UNTESTED`.
 
 ## Earlier research
 
-[Local SpectroGen comparison](reports/spectrogen-v32.md) → [species separation](reports/specbridge-v2.md) → [donor alignment](reports/physpec-bridge.md) and the [first external test](reports/table4-external.md) → [whole-spectrum routing](reports/physroute-former.md) → [local peak repair](reports/spectroflow-repair.md) → [Ω and Δ](reports/spectroflow-omega-delta.md) → [ID+](reports/spectroflow-id.md) → [V5 evidence](evidence/spectroflow-v5-20261223/README.md).
+[Local SpectroGen evaluation](reports/spectrogen-v32.md) → [species separation](reports/specbridge-v2.md) → [donor alignment](reports/physpec-bridge.md) and the [first external test](reports/table4-external.md) → [whole-spectrum routing](reports/physroute-former.md) → [local peak repair](reports/spectroflow-repair.md) → [Ω and Δ](reports/spectroflow-omega-delta.md) → [ID+](reports/spectroflow-id.md) → [V5](reports/spectroflow-v5.md) → [DHO](reports/spectroflow-dho.md).
 
-The [previous ID+ release](https://github.com/ghy001122/Work-for-SCI/tree/eacd9ebf596b3dc328fb0137c634b9b89ab591a4) and the [earlier Δ draft](evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/manuscript/main.md) retain their original scope. For comparisons across generations, prefer the outcomes re-evaluated on a common panel.
+The [previous V5 snapshot](https://github.com/ghy001122/Work-for-SCI/tree/27a44a30f2bea53f6f93ea7a7f98d1dbb5cfefd2) preserves the earlier endpoint definitions and interpretation. Prefer comparisons on the same evaluation panel.

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="524" viewBox="0 0 1110 524" role="img" aria-labelledby="title desc">
+<title id="title">Four-corruption peak recovery on 88 held-out mineral species</title>
+<desc id="desc">DHO scored 0.17096 with 332 matches and 579 false positives. L scored 0.18461 with 346 matches and 540 false positives. All four folds favored L.</desc>
+<rect width="1110" height="524" rx="16" fill="#f8fafc"/><g font-family="Arial, Helvetica, sans-serif" fill="#172e43">
+<text x="30" y="39" font-size="26" font-weight="700" text-anchor="start" fill="#172e43">How many measured Raman peaks did the model recover?</text>
+<text x="30" y="69" font-size="17" font-weight="400" text-anchor="start" fill="#4b6476">88 species  /  160 specimens  /  640 degraded inputs  /  3,176 reference peak events</text>
+<text x="30" y="111" font-size="15" font-weight="700" text-anchor="start" fill="#172e43">System</text>
+<text x="161" y="111" font-size="15" font-weight="700" text-anchor="start" fill="#172e43">Species-macro F1</text>
+<text x="605" y="111" font-size="15" font-weight="700" text-anchor="end" fill="#172e43">Matches</text>
+<text x="735" y="111" font-size="15" font-weight="700" text-anchor="end" fill="#172e43">False peaks</text>
+<text x="863" y="111" font-size="15" font-weight="700" text-anchor="end" fill="#172e43">Distinct hits</text>
+<text x="1067" y="111" font-size="15" font-weight="700" text-anchor="end" fill="#172e43">DHO minus system</text>
+<line x1="160" y1="129" x2="160" y2="448" stroke="#d7e0e7" stroke-width="1"/>
+<text x="160" y="470" font-size="13" font-weight="400" text-anchor="middle" fill="#172e43">0.00</text>
+<line x1="237" y1="129" x2="237" y2="448" stroke="#d7e0e7" stroke-width="1"/>
+<text x="237" y="470" font-size="13" font-weight="400" text-anchor="middle" fill="#172e43">0.05</text>
+<line x1="314" y1="129" x2="314" y2="448" stroke="#d7e0e7" stroke-width="1"/>
+<text x="314" y="470" font-size="13" font-weight="400" text-anchor="middle" fill="#172e43">0.10</text>
+<line x1="391" y1="129" x2="391" y2="448" stroke="#d7e0e7" stroke-width="1"/>
+<text x="391" y="470" font-size="13" font-weight="400" text-anchor="middle" fill="#172e43">0.15</text>
+<line x1="468" y1="129" x2="468" y2="448" stroke="#d7e0e7" stroke-width="1"/>
+<text x="468" y="470" font-size="13" font-weight="400" text-anchor="middle" fill="#172e43">0.20</text>
+<text x="30" y="158" font-size="18" font-weight="400" text-anchor="start" fill="#466581">B_G</text>
+<line x1="160" y1="152" x2="221.09376807716276" y2="152" stroke="#466581" stroke-width="13"/>
+<text x="231.09376807716276" y="157" font-size="15" font-weight="400" text-anchor="start" fill="#466581">0.03967</text>
+<text x="605" y="158" font-size="17" font-weight="400" text-anchor="end" fill="#466581">79</text>
+<text x="735" y="158" font-size="17" font-weight="400" text-anchor="end" fill="#466581">474</text>
+<text x="863" y="158" font-size="17" font-weight="400" text-anchor="end" fill="#466581">53</text>
+<text x="1067" y="158" font-size="17" font-weight="400" text-anchor="end" fill="#466581">+0.13129</text>
+<text x="30" y="198" font-size="18" font-weight="400" text-anchor="start" fill="#466581">Δ</text>
+<line x1="160" y1="192" x2="402.8026217557985" y2="192" stroke="#466581" stroke-width="13"/>
+<text x="412.8026217557985" y="197" font-size="15" font-weight="400" text-anchor="start" fill="#466581">0.15766</text>
+<text x="605" y="198" font-size="17" font-weight="400" text-anchor="end" fill="#466581">293</text>
+<text x="735" y="198" font-size="17" font-weight="400" text-anchor="end" fill="#466581">535</text>
+<text x="863" y="198" font-size="17" font-weight="400" text-anchor="end" fill="#466581">142</text>
+<text x="1067" y="198" font-size="17" font-weight="400" text-anchor="end" fill="#466581">+0.01330</text>
+<text x="30" y="238" font-size="18" font-weight="400" text-anchor="start" fill="#466581">ID+</text>
+<line x1="160" y1="232" x2="382.27285595931335" y2="232" stroke="#466581" stroke-width="13"/>
+<text x="392.27285595931335" y="237" font-size="15" font-weight="400" text-anchor="start" fill="#466581">0.14433</text>
+<text x="605" y="238" font-size="17" font-weight="400" text-anchor="end" fill="#466581">242</text>
+<text x="735" y="238" font-size="17" font-weight="400" text-anchor="end" fill="#466581">433</text>
+<text x="863" y="238" font-size="17" font-weight="400" text-anchor="end" fill="#466581">133</text>
+<text x="1067" y="238" font-size="17" font-weight="400" text-anchor="end" fill="#466581">+0.02663</text>
+<text x="30" y="278" font-size="18" font-weight="400" text-anchor="start" fill="#466581">V5</text>
+<line x1="160" y1="272" x2="390.85212487166336" y2="272" stroke="#466581" stroke-width="13"/>
+<text x="400.85212487166336" y="277" font-size="15" font-weight="400" text-anchor="start" fill="#466581">0.14990</text>
+<text x="605" y="278" font-size="17" font-weight="400" text-anchor="end" fill="#466581">282</text>
+<text x="735" y="278" font-size="17" font-weight="400" text-anchor="end" fill="#466581">560</text>
+<text x="863" y="278" font-size="17" font-weight="400" text-anchor="end" fill="#466581">148</text>
+<text x="1067" y="278" font-size="17" font-weight="400" text-anchor="end" fill="#466581">+0.02106</text>
+<text x="30" y="318" font-size="18" font-weight="400" text-anchor="start" fill="#466581">S</text>
+<line x1="160" y1="312" x2="397.62660622578437" y2="312" stroke="#466581" stroke-width="13"/>
+<text x="407.62660622578437" y="317" font-size="15" font-weight="400" text-anchor="start" fill="#466581">0.15430</text>
+<text x="605" y="318" font-size="17" font-weight="400" text-anchor="end" fill="#466581">291</text>
+<text x="735" y="318" font-size="17" font-weight="400" text-anchor="end" fill="#466581">569</text>
+<text x="863" y="318" font-size="17" font-weight="400" text-anchor="end" fill="#466581">157</text>
+<text x="1067" y="318" font-size="17" font-weight="400" text-anchor="end" fill="#466581">+0.01666</text>
+<text x="30" y="358" font-size="18" font-weight="700" text-anchor="start" fill="#00766f">L</text>
+<line x1="160" y1="352" x2="444.3055652015624" y2="352" stroke="#00766f" stroke-width="13"/>
+<text x="454.3055652015624" y="357" font-size="15" font-weight="700" text-anchor="start" fill="#00766f">0.18461</text>
+<text x="605" y="358" font-size="17" font-weight="700" text-anchor="end" fill="#00766f">346</text>
+<text x="735" y="358" font-size="17" font-weight="700" text-anchor="end" fill="#00766f">540</text>
+<text x="863" y="358" font-size="17" font-weight="700" text-anchor="end" fill="#00766f">180</text>
+<text x="1067" y="358" font-size="17" font-weight="700" text-anchor="end" fill="#00766f">-0.01365</text>
+<text x="30" y="398" font-size="18" font-weight="400" text-anchor="start" fill="#466581">L+</text>
+<line x1="160" y1="392" x2="433.4393882549547" y2="392" stroke="#466581" stroke-width="13"/>
+<text x="443.4393882549547" y="397" font-size="15" font-weight="400" text-anchor="start" fill="#466581">0.17756</text>
+<text x="605" y="398" font-size="17" font-weight="400" text-anchor="end" fill="#466581">337</text>
+<text x="735" y="398" font-size="17" font-weight="400" text-anchor="end" fill="#466581">569</text>
+<text x="863" y="398" font-size="17" font-weight="400" text-anchor="end" fill="#466581">176</text>
+<text x="1067" y="398" font-size="17" font-weight="400" text-anchor="end" fill="#466581">-0.00660</text>
+<text x="30" y="438" font-size="18" font-weight="700" text-anchor="start" fill="#b84a15">DHO</text>
+<line x1="160" y1="432" x2="423.28299812547976" y2="432" stroke="#b84a15" stroke-width="13"/>
+<text x="433.28299812547976" y="437" font-size="15" font-weight="700" text-anchor="start" fill="#b84a15">0.17096</text>
+<text x="605" y="438" font-size="17" font-weight="700" text-anchor="end" fill="#b84a15">332</text>
+<text x="735" y="438" font-size="17" font-weight="700" text-anchor="end" fill="#b84a15">579</text>
+<text x="863" y="438" font-size="17" font-weight="700" text-anchor="end" fill="#b84a15">175</text>
+<text x="1067" y="438" font-size="17" font-weight="700" text-anchor="end" fill="#b84a15">—</text>
+<text x="30" y="505" font-size="17" font-weight="700" text-anchor="start" fill="#172e43">DHO − L = −0.01365    ·    Paired 95% interval [−0.02529, −0.00275]    ·    All four folds favored L.</text>
+</g></svg>

@@ -1,0 +1,15 @@
+panel,species,specimens,views,reference_events,fit_species
+outer_0,22,40,200,1025.0,66
+outer_1,22,40,200,980.0,66
+outer_2,22,40,200,855.0,66
+outer_3,22,40,200,1110.0,66
+clean,88,160,160,794.0,66
+degraded,88,160,640,3176.0,66
+retrieval,38,72,72,379.0,66
+stress,88,160,1760,8734.0,66
+noise,88,160,7200,35730.0,66
+external_303,303,392,734,5202.0,88
+external_305,305,394,736,5213.0,88
+dual,264,340,342,1526.0,88
+registry,40,44,178,,0
+eligible_new,0,0,0,,0

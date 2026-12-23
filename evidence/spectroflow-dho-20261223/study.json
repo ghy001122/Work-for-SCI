@@ -1,0 +1,52 @@
+{
+  "study": "SpectroFlow-DHO",
+  "date": "2026-12-23",
+  "previous_public_snapshot": "27a44a30f2bea53f6f93ea7a7f98d1dbb5cfefd2",
+  "stage": "Frozen development results and retrospective transfer",
+  "scientific_groups": {
+    "G1": false,
+    "G2": false,
+    "G3": false,
+    "G4": false,
+    "G5": false
+  },
+  "internal_species": 88,
+  "outer_folds": 4,
+  "inner_training_species": 44,
+  "inner_validation_species": 22,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "seed_level_fits": 423,
+  "optimizer_steps": 179316,
+  "threshold_rows": 8366,
+  "main_threshold_rows": 3816,
+  "deployment": {
+    "recipe": "R1_BASE",
+    "tau": 2.3013019363085427,
+    "maximum_edit_score": 1.3738429546356201,
+    "specimens": 394,
+    "eligible": 328,
+    "edits": 0
+  },
+  "eligibility": {
+    "candidate_specimens": 44,
+    "candidate_species": 40,
+    "metadata_records": 178,
+    "contact": {
+      "already_used_or_disputed": 24,
+      "unverified_archive_exposure": 20
+    },
+    "eligible_species": 0,
+    "new_target_access": 0,
+    "status": "UNTESTED"
+  },
+  "timeline": {
+    "outputs_locked": "2026-12-23T16:24:32+0800",
+    "formal_scoring": "2026-12-23T16:25:03+08:00",
+    "research_frozen": "2026-12-23T16:27:54+08:00"
+  },
+  "scope": "Group results only. No per-specimen, per-species or per-observation records. Intervals are reported estimates. The checker verifies aggregate arithmetic only."
+}

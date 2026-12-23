@@ -1,0 +1,11 @@
+arm,base,new,lost,U_delta,R_delta,added_events,removed_events
+DHO,Delta,48,15,33,6,92,53
+DHO,Gaussian,0,0,0,1,1,0
+DHO,IDPlus,54,12,42,48,126,36
+DHO,L,16,21,-5,-9,31,45
+DHO,Lfit,16,17,-1,-8,31,40
+DHO,Lplus,10,11,-1,-4,13,18
+DHO,S,33,15,18,23,80,39
+DHO,V5,43,16,27,23,92,42
+DHO,linear,10,11,-1,-4,13,18
+DHO,mlp,10,12,-2,1,17,18

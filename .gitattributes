@@ -61,3 +61,6 @@ evidence/spectroflow-id-20261221/**/*.gz binary
 evidence/spectroflow-v5-20261223/** -text whitespace=cr-at-eol,-blank-at-eof
 evidence/spectroflow-v5-20261223/**/*.gz binary
 evidence/spectroflow-v5-20261223/figures/*.svg whitespace=cr-at-eol,-blank-at-eol
+
+# Stable LF bytes for the DHO aggregate report and checksums.
+evidence/spectroflow-dho-20261223/** text eol=lf

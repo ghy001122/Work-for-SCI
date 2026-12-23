@@ -1,0 +1,7 @@
+panel,action,views,main_at_risk,main_lost,tp_delta,fp_delta,gains,losses,down,up,full_before,full_after,valid_before,valid_after,gaussian_failures
+clean,KEEP,117,53,0,0,0,0,0,0,0,252,252,250,250,0
+clean,EXCHANGE,43,10,8,-6,7,7,13,12,6,73,73,72,73,7
+clean,NUCLEATE,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+degraded,KEEP,525,133,0,0,0,0,0,0,0,750,750,745,745,0
+degraded,EXCHANGE,111,12,8,-7,8,13,20,18,11,162,162,161,162,5
+degraded,NUCLEATE,4,0,0,2,2,2,0,0,2,0,4,0,4,0

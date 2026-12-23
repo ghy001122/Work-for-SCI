@@ -1,5 +1,9 @@
 # 研究进程与主张状态
 
+**2026-12-23 · SpectroFlow-DHO 已冻结。** 先看[研究报告](../reports/spectroflow-dho.md)和[本轮汇总证据](../evidence/spectroflow-dho-20261223/README.md)。四退化峰 F1 为 0.170963，较 V5 提高 0.021059，较预设强对照 L 低 0.013651，四折均为负。相对 L 少 14 次命中、多 39 个误报。L+ 底谱与后续神经编辑均有损失。两个已揭盲外部队列达到绝对 F1 线，全部 394 件均未执行编辑。G1 至 G5 都有未达主项，独立新种未测。英文初稿完成数字核查，尚未投稿。
+
+[32 个核心方法与对照](../evidence/spectroflow-dho-20261223/tables/systems.csv) · [动作与独立峰](../evidence/spectroflow-dho-20261223/tables/identities.csv) · [外部](../evidence/spectroflow-dho-20261223/tables/external.csv) · [换谱](../evidence/spectroflow-dho-20261223/tables/swaps.csv) · [全部判据](../evidence/spectroflow-dho-20261223/tables/goals.csv)
+
 **2026-12-23 · SpectroFlow-V5 已完成。** 四折各五轮内选、三种子集成、三组重训消融、88 种部署重拟、冻结评估和英文研究稿均已完成，尚未投稿。正常和四退化 F1 分别为 0.20018 和 0.14990。相对起始谱 S，退化面板少报 9 个假峰，也少命中 9 次、少覆盖 9 个独立峰。三项误报约束仅通过一项。必达 14/58，合计 14/70，另列目标 1/3。Tier-1 和 Tier-2 都未通过，继续保留原版 PhysRoute-Former。
 
 [研究问题与归因](../reports/spectroflow-v5.md) · [候选为何落选](../evidence/spectroflow-v5-20261223/tables/oracle_summary.csv) · [70 项及额外目标](../evidence/spectroflow-v5-20261223/tables/scientific_targets.csv) · [公开复算](../evidence/spectroflow-v5-20261223/README.md)
@@ -62,8 +66,13 @@
 | 2026-12-23 · V5 全频生成 | 四折依次选择 E_SCALE_UP、D_MASK_STRESS、C、C。部署票决为 C。退化 F1 较 L 低 0.03471，10 dB 白噪贡献差距的 83.97%。 | [选择记录](../evidence/spectroflow-v5-20261223/tables/inner_screen.csv) · [同面板对照](../evidence/spectroflow-v5-20261223/tables/T1.csv) · [噪声](../evidence/spectroflow-v5-20261223/tables/T2.csv) |
 | 2026-12-23 · 从候选到最终发布 | 候选覆盖 65 个旧菜单以外的独立峰，最终仅保留 2 个。640 个视图中有 87 次机会可在不丢 S 命中、不增误报下多找回真峰，实际选中 0 次。 | [候选增量](../evidence/spectroflow-v5-20261223/tables/beyond_menu.csv) · [最终身份](../evidence/spectroflow-v5-20261223/tables/T3.csv) |
 | 2026-12-23 · 外推与补测 | 303/305 种回顾队列相对 S 分别少命中 49/51 次。全局 25% 模拟补测低于随机，同时增加 23.3 个预期误报。 | [外推](../evidence/spectroflow-v5-20261223/tables/external_summary.csv) · [补测](../evidence/spectroflow-v5-20261223/tables/T5.csv) |
+| 2026-12-23 · DHO 内选与单峰编辑 | 将旧六槽与 V5 五路提议交给 BiMode-TransportFormer。四折选择 R1、R3、R1、R2，部署 R1_BASE。三种子含对照共 423 次拟合。 | [训练统计](../evidence/spectroflow-dho-20261223/study.json) · [内选](../evidence/spectroflow-dho-20261223/tables/folds.csv) |
+| 2026-12-23 · DHO 归因 | 168 条退化输入有增益机会，30 条排首位，最终选中 13 条。对 L+，115 次编辑净少 5 TP、多 10 FP。线性头逐条保留 L+。 | [机会](../evidence/spectroflow-dho-20261223/tables/opportunities.csv) · [配对比较](../evidence/spectroflow-dho-20261223/tables/contrasts.csv) |
+| 2026-12-23 · DHO 压力与迁移 | 7,200 次噪声输入中九格仅一格点差优于 L。外部两队列均少 3 TP。340 件双波长复核和等数换谱完成，新增合格物种为零。 | [噪声](../evidence/spectroflow-dho-20261223/tables/noise.csv) · [双波长](../evidence/spectroflow-dho-20261223/tables/wavelengths.csv) · [登记](../evidence/spectroflow-dho-20261223/study.json) |
 
 ## 后续扩展如何影响论文结论
+
+- DHO 区分底谱选择、候选可达性和真实编辑收益。非唯一性构造给出引入先验的理由。对照没有证实神经网络或阻尼线形的稳定增量。外部指标归于 L+ 的路由，不能作神经编辑跨域成功的证据。[结论与边界](../reports/spectroflow-dho.md)
 
 - V5 把“候选是否包含真峰”和“最终是否选中”落实到逐输入的匹配集合。候选并集、借助答案的最优选择和正式模型在三个层面给出不同数字。由此可以分析候选供给和选择损失。现有对照无法支持同误报成本的全面优势，也未证实序列上下文在退化条件下的独立收益。[V5 结果与限制](../reports/spectroflow-v5.md) · [配对差](../evidence/spectroflow-v5-20261223/tables/contrast.csv)
 

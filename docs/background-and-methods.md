@@ -6,6 +6,22 @@ IR 和 Raman 都观察晶格或分子的振动响应，峰的可见性和强度�
 
 研究参照为 Zhu 与 Tadesse 的 SpectroGen。原工作提供 IR–Raman 数据和生成模型。本项目先重建同标本配对与物种隔离协议，完成本机对照，再从真实共同漏峰出发检验检索、逐峰编辑与新生。原论文的图像指标与本项目的数值谱指标各有评估条件。[SpectroGen 论文](https://doi.org/10.1016/j.matt.2025.102434) · [基线复核](../reports/spectrogen-v32.md)
 
+## SpectroFlow-DHO 如何检验一次编辑的价值
+
+[研究报告](../reports/spectroflow-dho.md) · [结果表说明](../evidence/spectroflow-dho-20261223/README.md) · [系统对照图](../evidence/spectroflow-dho-20261223/comparison.svg)
+
+单条 IR 对 Raman 的约束可能不足。约化 A–B–A 系统只改变外原子间弹簧，就能得到相同 IR 和八种 Raman 响应。该构造只说明非唯一性。实矿实验通过训练侧供体和带宽先验约束候选，再用真实留出物种检验选择是否可靠。
+
+| 记号 | 在这次比较中回答的问题 |
+|---|---|
+| L、L fit、L gap | 冻结的投票微移与重构对照、新嵌套扰动下的同类重拟、受既往数据启发的低端缺带诊断。主对照固定为 L。 |
+| L+ | 可见缺带和多滞后证据能否帮助在 S、投票微移和重构间选路？它也是神经编辑的起点。 |
+| DHO | 用全带 IR、源峰风险、保留峰和供体信息比较候选，最多一次换峰或空谱成核。只有符合重检约束的编辑才能与保留竞争。 |
+| linear、mlp、no_graph、no_set | 让线性头和 MLP 面对相同可行动作，另行去除图或集合层以分离网络增量。 |
+| Gaussian | 在已选位置用相同质量和标称宽度改为高斯，重绘失败就回退。另列两种核各自可行的动作。 |
+
+DHO 配方 R1_BASE 到 R4_HIGH_PRECISION 与历史检索方法 R1、R2 使用不同命名空间。图、输运和成核依赖配方，部署投票选出 R1_BASE。[部署配方](../evidence/spectroflow-dho-20261223/study.json) · [同动作与重训对照](../evidence/spectroflow-dho-20261223/tables/contrasts.csv)
+
 ## SpectroFlow-V5 如何检验全频生成与整谱选择
 
 [问题、方法与结果](../reports/spectroflow-v5.md) · [源码导读](../evidence/spectroflow-v5-20261223/src/README.md) · [同面板指标](../evidence/spectroflow-v5-20261223/tables/T1.csv)

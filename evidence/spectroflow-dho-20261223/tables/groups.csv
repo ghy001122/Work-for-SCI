@@ -1,0 +1,13 @@
+group,tier,MET,NOT_MET,UNTESTED,all_met
+G1,primary,0,9,0,False
+G1,stretch,0,2,0,False
+G2,primary,1,6,0,False
+G2,stretch,0,2,0,False
+G3,primary,0,7,0,False
+G3,secondary,0,1,0,False
+G3,stretch,1,9,0,False
+G4,primary,8,6,0,False
+G4,stretch,0,2,0,False
+G5,context,8,2,0,False
+G5,descriptive,1,4,0,False
+G5,primary,1,6,0,False

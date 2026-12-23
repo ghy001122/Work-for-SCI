@@ -1,0 +1,5 @@
+panel,arm,views,actions,editable,positive_unique,edits,changed,max_waveform_difference
+core,linear,800,7218,713,3,0,0,0.0
+core,DHO,800,7218,713,362,158,158,0.9495418907917019
+core,mlp,800,7218,713,265,46,46,0.9652680629494984
+external,DHO,394,2565,328,100,0,0,0.0
