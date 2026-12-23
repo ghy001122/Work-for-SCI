@@ -1,0 +1,9 @@
+file,source,rows,bytes,sha256,role
+scores/core_views.csv.gz,scores/core_views.csv,12800,1264251,0d26f32846dea399ef6defbe385a1abdd271639f9b6e6fbb6a6c0d9322a80e68,frozen scoring
+scores/stress_views.csv.gz,scores/stress_views.csv,28160,3024830,ef55790d1d0f7532e3bd5b8918a6043e73c29e331e931169346c5588244511ca,frozen scoring
+scores/g3_reference_views.csv.gz,scores/g3_reference_views.csv,3176,447257,32e508ef3f9fa85ac153cd7a3d320f8811fca40b96c96c563e9a4cafcd837b6a,frozen scoring
+scores/g3_shift_views.csv.gz,scores/g3_shift_views.csv,640,34872,55f1c4ebce7b5a8dfbd496279d8c8d0ab1f450bfbdcb92dcf41e60a39b3a9d96,frozen scoring
+scores/external_observations.csv.gz,scores/external_observations.csv,1472,157533,4f6dbdaac3902e38d7233bd1fda648ddb8eb5454c4ba14295b966c7ce6a5c4ef,frozen scoring
+scores/voi_views.csv.gz,scores/voi_views.csv,640,61775,9c4d5fc733823ca3ae432c7cc197a15914c1a9fafe9f7434d0c06346956e0b3f,frozen scoring
+scores/path_views.csv.gz,tables/path_views.csv,4000,446375,527a9070641e92af3788fd6c38d6c464d04736f412cae542d0cbed7d3ee160a4,post-lock diagnostic
+scores/old_menu.csv.gz,tables/old_menu.csv,4213,248117,3c53681b341cfb074d303ec0247c272e2c40bb0e29501298a88a8319f88d1294,post-lock diagnostic

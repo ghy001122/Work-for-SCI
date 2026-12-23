@@ -1,0 +1,71 @@
+﻿family,group,metric,op,target,description,legacy_target,legacy_metric,value,status,passed,gap_to_boundary,strict
+primary,G1,clean_f1,>=,0.236,正常宏 F1,0.232,clean_f1,0.20017699291268676,MISS,False,-0.03582300708731323,False
+primary,G1,top1,>=,0.515,正常 Top-1，比例,0.515,top1,0.45614035087719296,MISS,False,-0.058859649122807056,False
+primary,G1,clean_mfp,<=,1.171,正常宏 FP,1.171,clean_mfp,1.1875,MISS,False,-0.01649999999999996,False
+primary,G1,deg_f1,>=,0.186,四退化宏 F1,0.176,deg_f1,0.1499039771893918,MISS,False,-0.0360960228106082,False
+primary,G1,deg_mfp,<=,0.96,四退化宏 FP,0.96,deg_mfp,0.8878314393939394,MET,True,0.07216856060606058,False
+primary,G1,deg_fp,<=,550.0,四退化总 FP,550.0,deg_fp,560.0,MISS,False,-10.0,False
+primary,G1,mask25,>=,0.15,Mask25 宏 F1,0.15,mask25,0.13063034877123017,MISS,False,-0.019369651228769824,False
+primary,G1,snr10,>=,0.18,SNR10 宏 F1,0.136,snr10,0.0658429016562529,MISS,False,-0.1141570983437471,False
+primary,G1,clean_vs_S,>,0.0,clean 相对同轨 S 的宏 F1 差,0.0,clean_vs_S,-0.029975035330827238,MISS,False,-0.029975035330827238,True
+primary,G1,clean_vs_W,>,0.0,clean 相对同轨 W 的宏 F1 差,0.0,clean_vs_W,-0.030662226328482062,MISS,False,-0.030662226328482062,True
+primary,G1,clean_vs_L,>,0.0,clean 相对同轨 L 的宏 F1 差,0.0,clean_vs_Simple,-0.03694490977041598,MISS,False,-0.03694490977041598,True
+primary,G1,deg_vs_S,>,0.0,deg 相对同轨 S 的宏 F1 差,0.0,deg_vs_S,-0.004399013866312362,MISS,False,-0.004399013866312362,True
+primary,G1,deg_vs_W,>,0.0,deg 相对同轨 W 的宏 F1 差,0.0,deg_vs_W,-0.005290325286558872,MISS,False,-0.005290325286558872,True
+primary,G1,deg_vs_L,>,0.0,deg 相对同轨 L 的宏 F1 差,0.0,deg_vs_Simple,-0.034710026188246146,MISS,False,-0.034710026188246146,True
+primary,G2,stress_f1,>=,0.186,七单元四类等权宏 F1,0.183,stress_f1,0.17193836922230174,MISS,False,-0.014061630777698259,False
+primary,G2,stress_fp,<,1680.0,未舍入的总 FP,1764.0,stress_fp,1611.0,MET,True,69.0,True
+primary,G2,stress_empty,<=,0.1087,四类等权宏空谱率,0.108728,stress_empty,0.14281092171717172,MISS,False,-0.03411092171717171,False
+primary,G2,stress_mislead_vs_R2,<,0.0,有峰零命中宏比例差 V5−R2,0.0,stress_mislead_vs_R2,-0.013178661616161602,MET,True,0.013178661616161602,True
+primary,G2,stress_vs_S,>,0.0,压力相对 S 宏 F1 差,0.0,stress_vs_S,-0.0026719886528210612,MISS,False,-0.0026719886528210612,True
+primary,G2,stress_vs_W,>,0.0,压力相对 W 宏 F1 差,0.0,stress_vs_W,-0.0073313402585672705,MISS,False,-0.0073313402585672705,True
+primary,G2,stress_vs_R2,>,0.0,压力相对 R2 宏 F1 差,0.0,stress_vs_R2,-0.00971088497903791,MISS,False,-0.00971088497903791,True
+primary,G3,net_tp,>=,55.0,四退化净 TP 相对 S,20.0,net_tp,-9.0,MISS,False,-64.0,False
+primary,G3,hard537,>=,30.0,实际发布命中的历史全漏身份去重数,15.0,hard537,10.0,MISS,False,-20.0,False
+primary,G3,shift_mae_diff,<,0.0,同一路径共同命中波数 MAE 差 (发布减固定路径零移),0.0,shift_mae_diff,0.028469750889679714,MISS,False,-0.028469750889679714,True
+primary,G3,shift_net_tp,>,0.0,同一路径微移净命中,0.0,shift_net_tp,-2.0,MISS,False,-2.0,True
+primary,G3,shift_release_unique,>=,1.0,相对同路径零移跨四退化并集新增身份,1.0,shift_release_unique,0.0,MISS,False,-1.0,False
+primary,G4,ext303_f1,>=,0.12,303 外部宏 F1,0.12,ext303_f1,0.11227289425215158,MISS,False,-0.00772710574784842,False
+primary,G4,ext303_vs_S,>,0.0,303 外部宏 F1 差 V5−S,0.0,ext303_vs_S,-0.0033375002002446197,MISS,False,-0.0033375002002446197,True
+primary,G4,ext303_net_tp,>,0.0,303 相对 S 净命中,0.0,ext303_net_tp,-49.0,MISS,False,-49.0,True
+primary,G4,ext303_edits,>=,1.0,303 非恒等神经改谱标本,1.0,ext303_edits,137.0,MET,True,136.0,False
+primary,G4,ext305_f1,>=,0.122,305 外部宏 F1,0.122,ext305_f1,0.11454214303301179,MISS,False,-0.0074578569669882105,False
+primary,G4,ext305_vs_S,>,0.0,305 外部宏 F1 差 V5−S,0.0,ext305_vs_S,-0.003752773422975267,MISS,False,-0.003752773422975267,True
+primary,G4,ext305_net_tp,>,0.0,305 相对 S 净命中,0.0,ext305_net_tp,-51.0,MISS,False,-51.0,True
+primary,G4,ext305_edits,>=,1.0,305 非恒等神经改谱标本,1.0,ext305_edits,138.0,MET,True,137.0,False
+primary,G5,voi25,>=,0.205,25% 全队列补后宏 F1,0.198,voi25,0.15924424913680557,MISS,False,-0.04575575086319442,False
+primary,G5,voi25_vs_random,>=,0.012,25% 宏 F1 相对自身随机,0.016,voi25_vs_random,-0.003704005924699133,MISS,False,-0.015704005924699133,False
+primary,G5,voi25_fp_delta,<,0.0,25% 相对自身随机，四退化总 FP 差 delta,0.0,voi25_fp_delta,23.299999999999955,MISS,False,-23.299999999999955,True
+primary,G5,voi25_fp_upper95,<,0.0,25% 相对自身随机，四退化总 FP 差 upper95,0.0,voi25_fp_upper95,54.77892045454539,MISS,False,-54.77892045454539,True
+primary,G5,voi10_vs_random,>,0.0,10% 全队列宏 F1 差 V5−random,0.0,voi10_vs_random,-0.0015257371343808668,MISS,False,-0.0015257371343808668,True
+primary,G5,voi10_vs_risk,>,0.0,10% 全队列宏 F1 差 V5−risk,0.0,voi10_vs_risk,0.0008720021073193307,MET,True,0.0008720021073193307,True
+primary,G5,voi10_vs_few,>,0.0,10% 全队列宏 F1 差 V5−few,0.0,voi10_vs_few,-0.003127496542740693,MISS,False,-0.003127496542740693,True
+primary,G5,voi25_vs_risk,>,0.0,25% 全队列宏 F1 差 V5−risk,0.0,voi25_vs_risk,0.00016644006622004714,MET,True,0.00016644006622004714,True
+primary,G5,voi25_vs_few,>,0.0,25% 全队列宏 F1 差 V5−few,0.0,voi25_vs_few,-0.005470281346145328,MISS,False,-0.005470281346145328,True
+primary,G5,voi50_vs_random,>,0.0,50% 全队列宏 F1 差 V5−random,0.0,voi50_vs_random,0.0004785288157460321,MET,True,0.0004785288157460321,True
+primary,G5,voi50_vs_risk,>,0.0,50% 全队列宏 F1 差 V5−risk,0.0,voi50_vs_risk,0.0009591435748098898,MET,True,0.0009591435748098898,True
+primary,G5,voi50_vs_few,>,0.0,50% 全队列宏 F1 差 V5−few,0.0,voi50_vs_few,-0.0024651200812822738,MISS,False,-0.0024651200812822738,True
+extra,G1,clean_vs_R2,>,0.0,clean_vs_R2,0.0,clean_vs_R2,-0.002702414142546905,MISS,False,-0.002702414142546905,True
+extra,G1,deg_vs_R2,>,0.0,deg_vs_R2,0.0,deg_vs_R2,-0.00799902736467814,MISS,False,-0.00799902736467814,True
+extra,G2,stress_vs_L,>,0.0,stress_vs_L,0.0,stress_vs_Simple,-0.009684114778462843,MISS,False,-0.009684114778462843,True
+extra,G1,clean_vs_B,>,0.0,clean_vs_B,0.0,clean_vs_B,0.15468645997332547,MET,True,0.15468645997332547,True
+extra,G1,deg_vs_B,>,0.0,deg_vs_B,0.0,deg_vs_B,0.11632430815343847,MET,True,0.11632430815343847,True
+extra,G1,clean_vs_B_G,>,0.0,clean_vs_B_G,0.0,clean_vs_B_G,0.15332546812937908,MET,True,0.15332546812937908,True
+extra,G1,deg_vs_B_G,>,0.0,deg_vs_B_G,0.0,deg_vs_B_G,0.1102326992172082,MET,True,0.1102326992172082,True
+stretch,G1,clean_f1,>=,0.242,正常宏 F1,0.236,clean_f1,0.20017699291268676,MISS,False,-0.041823007087313235,False
+stretch,G1,deg_f1,>=,0.192,四退化宏 F1,0.18,deg_f1,0.1499039771893918,MISS,False,-0.0420960228106082,False
+stretch,G2,stress_f1,>=,0.19,七单元四类等权宏 F1,0.186,stress_f1,0.17193836922230174,MISS,False,-0.018061630777698262,False
+stretch,G3,net_tp,>=,65.0,四退化净 TP 相对 S,28.0,net_tp,-9.0,MISS,False,-74.0,False
+stretch,G3,hard537,>=,35.0,实际发布命中的历史全漏身份去重数,22.0,hard537,10.0,MISS,False,-25.0,False
+stretch,G4,ext303_f1,>=,0.124,303 外部宏 F1,0.123,ext303_f1,0.11227289425215158,MISS,False,-0.011727105747848424,False
+stretch,G4,ext305_f1,>=,0.126,305 外部宏 F1,0.125,ext305_f1,0.11454214303301179,MISS,False,-0.011457856966988214,False
+stretch,G5,voi25,>=,0.21,25% 全队列补后宏 F1,0.203,voi25,0.15924424913680557,MISS,False,-0.05075575086319442,False
+challenge,G1,top1,>=,0.53,top1_53,0.53,top1,0.45614035087719296,MISS,False,-0.07385964912280707,False
+challenge,G1,top1,>=,0.55,top1_55,0.55,top1,0.45614035087719296,MISS,False,-0.09385964912280709,False
+challenge,G1,mask25,>=,0.155,mask25_155,0.155,mask25,0.13063034877123017,MISS,False,-0.02436965122876983,False
+challenge,G1,snr10,>=,0.19,SNR10 宏 F1,0.14,snr10,0.0658429016562529,MISS,False,-0.12415709834374711,False
+v5,G3,unique_U,>=,185.0,unique_U,,,148.0,MISS,False,-37.0,False
+v5,G1,clean_vs_Delta,>,0.0,clean_vs_Delta,,,-0.003852253386790988,MISS,False,-0.003852253386790988,True
+v5,G1,deg_vs_Delta,>,0.0,deg_vs_Delta,,,-0.0077600629117760556,MISS,False,-0.0077600629117760556,True
+v5,G1,clean_vs_IDPlus,>,0.0,clean_vs_IDPlus,,,-0.02037556877225241,MISS,False,-0.02037556877225241,True
+v5,G1,deg_vs_IDPlus,>,0.0,deg_vs_IDPlus,,,0.005570953839188347,MET,True,0.005570953839188347,True

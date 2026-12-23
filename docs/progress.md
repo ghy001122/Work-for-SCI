@@ -1,8 +1,12 @@
 # 研究进程与主张状态
 
-**2026-12-21 · SpectroFlow-ID+ 已完成。** 20 轮训练侧选择、四折重拟、三组消融、冻结评分和英文研究稿已完成，尚未投稿。主判 13/46，严格附加 6/7，冲刺 0/8，新增挑战 0/4。Tier-1 和 Tier-2 均未通过。保留此前冻结的 PhysRoute-Former。当前研究重点是测定神经编辑在何时增加新的真实峰、何时只提高重复检出、何时损害已有命中。
+**2026-12-23 · SpectroFlow-V5 已完成。** 四折各五轮内选、三种子集成、三组重训消融、88 种部署重拟、冻结评估和英文研究稿均已完成，尚未投稿。正常和四退化 F1 分别为 0.20018 和 0.14990。相对起始谱 S，退化面板少报 9 个假峰，也少命中 9 次、少覆盖 9 个独立峰。三项误报约束仅通过一项。必达 14/58，合计 14/70，另列目标 1/3。Tier-1 和 Tier-2 都未通过，继续保留原版 PhysRoute-Former。
 
-[本轮报告与归因](../reports/spectroflow-id.md) · [五张主表和全部补表](../evidence/spectroflow-id-20261221/tables/README.md) · [复算本轮结果](../evidence/spectroflow-id-20261221/README.md) · [历代方法](background-and-methods.md)
+[研究问题与归因](../reports/spectroflow-v5.md) · [候选为何落选](../evidence/spectroflow-v5-20261223/tables/oracle_summary.csv) · [70 项及额外目标](../evidence/spectroflow-v5-20261223/tables/scientific_targets.csv) · [公开复算](../evidence/spectroflow-v5-20261223/README.md)
+
+**2026-12-21 · SpectroFlow-ID+ 已完成。** 20 轮训练侧选择、四折重拟、三组消融、冻结评分和英文研究稿已完成，尚未投稿。主判 13/46，严格附加 6/7，冲刺 0/8，新增挑战 0/4。Tier-1 和 Tier-2 均未通过。保留此前冻结的 PhysRoute-Former。当时的研究重点是测定神经编辑在何时增加新的真实峰、何时只提高重复检出、何时损害已有命中。
+
+[ID+ 报告与归因](../reports/spectroflow-id.md) · [五张主表和全部补表](../evidence/spectroflow-id-20261221/tables/README.md) · [复算 ID+ 结果](../evidence/spectroflow-id-20261221/README.md) · [历代方法](background-and-methods.md)
 
 **截至 2026-12-18 的记录。** **Ω、Δ 和锁定后的诊断均已结束。保留原版 PhysRoute-Former。** 两轮各有 46 个主判，Ω 通过 7 个，Δ 通过 12 个。Δ 四退化对父谱 S 净增 2 次真匹配，按标本与参考波数去重后少覆盖 15 个峰。排序、首选和实收的差距是目前论文证据最完整的部分。新种试验已完成一次，所有已评分队列之后只能用于回顾。
 
@@ -55,8 +59,13 @@
 | 2026-12-21 · ID+ 主评估 | 正常 F1 0.22055，四退化 0.14433，四类压力 0.16646。四退化对 S 少 49 次命中、136 个假峰，丢失 27 个独立身份、新增 3 个。 | [同轨比较](../evidence/spectroflow-id-20261221/tables/T1.csv) · [逐项验收](../evidence/spectroflow-id-20261221/replay/all_gates.csv) · [配对区间](../evidence/spectroflow-id-20261221/scores/paired_f1.csv) |
 | 2026-12-21 · 失败分析 | 弱峰衰减净损失 52 次匹配，整谱替换净增 3 次，加峰 0 次。移除衰减并重拟后退化 F1 提高到 0.16211，正常误报超线。 | [动作](../evidence/spectroflow-id-20261221/tables/TS17.csv) · [消融](../evidence/spectroflow-id-20261221/tables/TS13.csv) · [峰身份](../evidence/spectroflow-id-20261221/tables/T3.csv) |
 | 2026-12-21 · 外部与补测 | 两个嵌套回顾队列均少 61 次匹配。25% 补测相对随机提高 0.00381，区间跨零。没有新盲测。 | [跨波长](../evidence/spectroflow-id-20261221/tables/TS27.csv) · [补测](../evidence/spectroflow-id-20261221/tables/T5.csv) · [复算](../evidence/spectroflow-id-20261221/README.md) |
+| 2026-12-23 · V5 全频生成 | 四折依次选择 E_SCALE_UP、D_MASK_STRESS、C、C。部署票决为 C。退化 F1 较 L 低 0.03471，10 dB 白噪贡献差距的 83.97%。 | [选择记录](../evidence/spectroflow-v5-20261223/tables/inner_screen.csv) · [同面板对照](../evidence/spectroflow-v5-20261223/tables/T1.csv) · [噪声](../evidence/spectroflow-v5-20261223/tables/T2.csv) |
+| 2026-12-23 · 从候选到最终发布 | 候选覆盖 65 个旧菜单以外的独立峰，最终仅保留 2 个。640 个视图中有 87 次机会可在不丢 S 命中、不增误报下多找回真峰，实际选中 0 次。 | [候选增量](../evidence/spectroflow-v5-20261223/tables/beyond_menu.csv) · [最终身份](../evidence/spectroflow-v5-20261223/tables/T3.csv) |
+| 2026-12-23 · 外推与补测 | 303/305 种回顾队列相对 S 分别少命中 49/51 次。全局 25% 模拟补测低于随机，同时增加 23.3 个预期误报。 | [外推](../evidence/spectroflow-v5-20261223/tables/external_summary.csv) · [补测](../evidence/spectroflow-v5-20261223/tables/T5.csv) |
 
 ## 后续扩展如何影响论文结论
+
+- V5 把“候选是否包含真峰”和“最终是否选中”落实到逐输入的匹配集合。候选并集、借助答案的最优选择和正式模型在三个层面给出不同数字。由此可以分析候选供给和选择损失。现有对照无法支持同误报成本的全面优势，也未证实序列上下文在退化条件下的独立收益。[V5 结果与限制](../reports/spectroflow-v5.md) · [配对差](../evidence/spectroflow-v5-20261223/tables/contrast.csv)
 
 - 研究版本与文章重点分开。保留原三专家系统，Δ 稿可直接承载误报预算下的峰恢复分析。Δ 相对 S 在 SNR10 提高 0.042916，相对 Rule 提高 0.003724，后者区间跨零。不能把指定条件的系统改善全归给神经排序。历史 537 个全漏身份与本轮同轨 541 个身份分列。[逐峰证据](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_delta/evidence/MECHANISM.md) · [各条件与种子](../evidence/spectroflow-omega-delta-20261218/work/spectroflow_omega/continuation_delta/seed_evidence/README.md)
 - SpectroFlow-Repair 相对旧系统的退化 F1 差为 +0.009681，删去折 3 后为 −0.010485。相对 Smooth 为 −0.001939，去掉折 2 后为 +0.000173。保留全部折和内选后的真实回退，不以固定探针、种子或已披露外部成绩换主方法。[29 项判定](../evidence/spectroflow-repair-20261216/tables/targets.csv) · [完整数字](../evidence/spectroflow-repair-20261216/RESULTS.md)

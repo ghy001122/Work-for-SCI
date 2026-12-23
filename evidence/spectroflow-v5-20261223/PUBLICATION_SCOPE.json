@@ -1,0 +1,39 @@
+{
+  "study": "SpectroFlow-V5 / SpectroField-Former",
+  "run": "campaign_R2",
+  "as_of": "2026-12-23",
+  "previous_public_commit": "eacd9ebf596b3dc328fb0137c634b9b89ab591a4",
+  "original_local_checks": {
+    "delivery": "CHECKS_PASSED",
+    "original_tables": 118,
+    "original_table_rows": 170781,
+    "manuscript_validation": "MATCHED",
+    "metric_occurrences": 2403,
+    "design_facts": 84,
+    "reference_entries": 26,
+    "phase_a_assets": 1511,
+    "phase_b_assets": 12
+  },
+  "public_counts": {
+    "result_tables": 74,
+    "compressed_scoring_ledgers": 6,
+    "compressed_postlock_tables": 2,
+    "summarized_inner_runs": 20,
+    "figures": 5
+  },
+  "included": [
+    "Selected outcome tables",
+    "Six scoring CSVs and two candidate CSVs with original bytes preserved inside gzip",
+    "Frozen evaluation and selection source, recipes, inner summaries and locks",
+    "Selected model and fit source for inspection",
+    "Aggregate graphics and plot code",
+    "Numerical decisions and local delivery status"
+  ],
+  "excluded": [
+    "Raw measurements and dense spectral arrays",
+    "Training banks, role caches, original training archive and model weights",
+    "Private logs, operational setup and full unpublished manuscripts",
+    "Historical reviewer packages and prompts"
+  ],
+  "limit": "The CPU entry point checks the recorded decisions and specified metrics. The local delivery record refers to the original full study and cannot be reproduced in full here."
+}

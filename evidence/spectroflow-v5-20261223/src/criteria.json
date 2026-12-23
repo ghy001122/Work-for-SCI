@@ -1,0 +1,736 @@
+{
+  "schema": 5,
+  "model": "V5",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "rounds": 5,
+  "groups": {
+    "G1": 14,
+    "G2": 7,
+    "G3": 5,
+    "G4": 8,
+    "G5": 12
+  },
+  "gates": [
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "clean_f1",
+      "op": ">=",
+      "target": 0.236,
+      "description": "正常宏 F1",
+      "legacy_target": 0.232,
+      "legacy_metric": "clean_f1"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "top1",
+      "op": ">=",
+      "target": 0.515,
+      "description": "正常 Top-1，比例",
+      "legacy_target": 0.515,
+      "legacy_metric": "top1"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "clean_mfp",
+      "op": "<=",
+      "target": 1.171,
+      "description": "正常宏 FP",
+      "legacy_target": 1.171,
+      "legacy_metric": "clean_mfp"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "deg_f1",
+      "op": ">=",
+      "target": 0.186,
+      "description": "四退化宏 F1",
+      "legacy_target": 0.176,
+      "legacy_metric": "deg_f1"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "deg_mfp",
+      "op": "<=",
+      "target": 0.96,
+      "description": "四退化宏 FP",
+      "legacy_target": 0.96,
+      "legacy_metric": "deg_mfp"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "deg_fp",
+      "op": "<=",
+      "target": 550.0,
+      "description": "四退化总 FP",
+      "legacy_target": 550.0,
+      "legacy_metric": "deg_fp"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "mask25",
+      "op": ">=",
+      "target": 0.15,
+      "description": "Mask25 宏 F1",
+      "legacy_target": 0.15,
+      "legacy_metric": "mask25"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "snr10",
+      "op": ">=",
+      "target": 0.18,
+      "description": "SNR10 宏 F1",
+      "legacy_target": 0.136,
+      "legacy_metric": "snr10"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "clean_vs_S",
+      "op": ">",
+      "target": 0.0,
+      "description": "clean 相对同轨 S 的宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "clean_vs_S"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "clean_vs_W",
+      "op": ">",
+      "target": 0.0,
+      "description": "clean 相对同轨 W 的宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "clean_vs_W"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "clean_vs_L",
+      "op": ">",
+      "target": 0.0,
+      "description": "clean 相对同轨 L 的宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "clean_vs_Simple"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "deg_vs_S",
+      "op": ">",
+      "target": 0.0,
+      "description": "deg 相对同轨 S 的宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "deg_vs_S"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "deg_vs_W",
+      "op": ">",
+      "target": 0.0,
+      "description": "deg 相对同轨 W 的宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "deg_vs_W"
+    },
+    {
+      "family": "primary",
+      "group": "G1",
+      "metric": "deg_vs_L",
+      "op": ">",
+      "target": 0.0,
+      "description": "deg 相对同轨 L 的宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "deg_vs_Simple"
+    },
+    {
+      "family": "primary",
+      "group": "G2",
+      "metric": "stress_f1",
+      "op": ">=",
+      "target": 0.186,
+      "description": "七单元四类等权宏 F1",
+      "legacy_target": 0.183,
+      "legacy_metric": "stress_f1"
+    },
+    {
+      "family": "primary",
+      "group": "G2",
+      "metric": "stress_fp",
+      "op": "<",
+      "target": 1680,
+      "description": "未舍入的总 FP",
+      "legacy_target": 1764.0,
+      "legacy_metric": "stress_fp"
+    },
+    {
+      "family": "primary",
+      "group": "G2",
+      "metric": "stress_empty",
+      "op": "<=",
+      "target": 0.1087,
+      "description": "四类等权宏空谱率",
+      "legacy_target": 0.108728,
+      "legacy_metric": "stress_empty"
+    },
+    {
+      "family": "primary",
+      "group": "G2",
+      "metric": "stress_mislead_vs_R2",
+      "op": "<",
+      "target": 0.0,
+      "description": "有峰零命中宏比例差 V5−R2",
+      "legacy_target": 0.0,
+      "legacy_metric": "stress_mislead_vs_R2"
+    },
+    {
+      "family": "primary",
+      "group": "G2",
+      "metric": "stress_vs_S",
+      "op": ">",
+      "target": 0.0,
+      "description": "压力相对 S 宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "stress_vs_S"
+    },
+    {
+      "family": "primary",
+      "group": "G2",
+      "metric": "stress_vs_W",
+      "op": ">",
+      "target": 0.0,
+      "description": "压力相对 W 宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "stress_vs_W"
+    },
+    {
+      "family": "primary",
+      "group": "G2",
+      "metric": "stress_vs_R2",
+      "op": ">",
+      "target": 0.0,
+      "description": "压力相对 R2 宏 F1 差",
+      "legacy_target": 0.0,
+      "legacy_metric": "stress_vs_R2"
+    },
+    {
+      "family": "primary",
+      "group": "G3",
+      "metric": "net_tp",
+      "op": ">=",
+      "target": 55,
+      "description": "四退化净 TP 相对 S",
+      "legacy_target": 20.0,
+      "legacy_metric": "net_tp"
+    },
+    {
+      "family": "primary",
+      "group": "G3",
+      "metric": "hard537",
+      "op": ">=",
+      "target": 30,
+      "description": "实际发布命中的历史全漏身份去重数",
+      "legacy_target": 15.0,
+      "legacy_metric": "hard537"
+    },
+    {
+      "family": "primary",
+      "group": "G3",
+      "metric": "shift_mae_diff",
+      "op": "<",
+      "target": 0.0,
+      "description": "同一路径共同命中波数 MAE 差 (发布减固定路径零移)",
+      "legacy_target": 0.0,
+      "legacy_metric": "shift_mae_diff"
+    },
+    {
+      "family": "primary",
+      "group": "G3",
+      "metric": "shift_net_tp",
+      "op": ">",
+      "target": 0.0,
+      "description": "同一路径微移净命中",
+      "legacy_target": 0.0,
+      "legacy_metric": "shift_net_tp"
+    },
+    {
+      "family": "primary",
+      "group": "G3",
+      "metric": "shift_release_unique",
+      "op": ">=",
+      "target": 1.0,
+      "description": "相对同路径零移跨四退化并集新增身份",
+      "legacy_target": 1.0,
+      "legacy_metric": "shift_release_unique"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext303_f1",
+      "op": ">=",
+      "target": 0.12,
+      "description": "303 外部宏 F1",
+      "legacy_target": 0.12,
+      "legacy_metric": "ext303_f1"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext303_vs_S",
+      "op": ">",
+      "target": 0.0,
+      "description": "303 外部宏 F1 差 V5−S",
+      "legacy_target": 0.0,
+      "legacy_metric": "ext303_vs_S"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext303_net_tp",
+      "op": ">",
+      "target": 0.0,
+      "description": "303 相对 S 净命中",
+      "legacy_target": 0.0,
+      "legacy_metric": "ext303_net_tp"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext303_edits",
+      "op": ">=",
+      "target": 1.0,
+      "description": "303 非恒等神经改谱标本",
+      "legacy_target": 1.0,
+      "legacy_metric": "ext303_edits"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext305_f1",
+      "op": ">=",
+      "target": 0.122,
+      "description": "305 外部宏 F1",
+      "legacy_target": 0.122,
+      "legacy_metric": "ext305_f1"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext305_vs_S",
+      "op": ">",
+      "target": 0.0,
+      "description": "305 外部宏 F1 差 V5−S",
+      "legacy_target": 0.0,
+      "legacy_metric": "ext305_vs_S"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext305_net_tp",
+      "op": ">",
+      "target": 0.0,
+      "description": "305 相对 S 净命中",
+      "legacy_target": 0.0,
+      "legacy_metric": "ext305_net_tp"
+    },
+    {
+      "family": "primary",
+      "group": "G4",
+      "metric": "ext305_edits",
+      "op": ">=",
+      "target": 1.0,
+      "description": "305 非恒等神经改谱标本",
+      "legacy_target": 1.0,
+      "legacy_metric": "ext305_edits"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi25",
+      "op": ">=",
+      "target": 0.205,
+      "description": "25% 全队列补后宏 F1",
+      "legacy_target": 0.198,
+      "legacy_metric": "voi25"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi25_vs_random",
+      "op": ">=",
+      "target": 0.012,
+      "description": "25% 宏 F1 相对自身随机",
+      "legacy_target": 0.016,
+      "legacy_metric": "voi25_vs_random"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi25_fp_delta",
+      "op": "<",
+      "target": 0.0,
+      "description": "25% 相对自身随机，四退化总 FP 差 delta",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi25_fp_delta"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi25_fp_upper95",
+      "op": "<",
+      "target": 0.0,
+      "description": "25% 相对自身随机，四退化总 FP 差 upper95",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi25_fp_upper95"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi10_vs_random",
+      "op": ">",
+      "target": 0.0,
+      "description": "10% 全队列宏 F1 差 V5−random",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi10_vs_random"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi10_vs_risk",
+      "op": ">",
+      "target": 0.0,
+      "description": "10% 全队列宏 F1 差 V5−risk",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi10_vs_risk"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi10_vs_few",
+      "op": ">",
+      "target": 0.0,
+      "description": "10% 全队列宏 F1 差 V5−few",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi10_vs_few"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi25_vs_risk",
+      "op": ">",
+      "target": 0.0,
+      "description": "25% 全队列宏 F1 差 V5−risk",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi25_vs_risk"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi25_vs_few",
+      "op": ">",
+      "target": 0.0,
+      "description": "25% 全队列宏 F1 差 V5−few",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi25_vs_few"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi50_vs_random",
+      "op": ">",
+      "target": 0.0,
+      "description": "50% 全队列宏 F1 差 V5−random",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi50_vs_random"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi50_vs_risk",
+      "op": ">",
+      "target": 0.0,
+      "description": "50% 全队列宏 F1 差 V5−risk",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi50_vs_risk"
+    },
+    {
+      "family": "primary",
+      "group": "G5",
+      "metric": "voi50_vs_few",
+      "op": ">",
+      "target": 0.0,
+      "description": "50% 全队列宏 F1 差 V5−few",
+      "legacy_target": 0.0,
+      "legacy_metric": "voi50_vs_few"
+    },
+    {
+      "family": "extra",
+      "group": "G1",
+      "metric": "clean_vs_R2",
+      "op": ">",
+      "target": 0.0,
+      "description": "clean_vs_R2",
+      "legacy_target": 0.0,
+      "legacy_metric": "clean_vs_R2"
+    },
+    {
+      "family": "extra",
+      "group": "G1",
+      "metric": "deg_vs_R2",
+      "op": ">",
+      "target": 0.0,
+      "description": "deg_vs_R2",
+      "legacy_target": 0.0,
+      "legacy_metric": "deg_vs_R2"
+    },
+    {
+      "family": "extra",
+      "group": "G2",
+      "metric": "stress_vs_L",
+      "op": ">",
+      "target": 0.0,
+      "description": "stress_vs_L",
+      "legacy_target": 0.0,
+      "legacy_metric": "stress_vs_Simple"
+    },
+    {
+      "family": "extra",
+      "group": "G1",
+      "metric": "clean_vs_B",
+      "op": ">",
+      "target": 0.0,
+      "description": "clean_vs_B",
+      "legacy_target": 0.0,
+      "legacy_metric": "clean_vs_B"
+    },
+    {
+      "family": "extra",
+      "group": "G1",
+      "metric": "deg_vs_B",
+      "op": ">",
+      "target": 0.0,
+      "description": "deg_vs_B",
+      "legacy_target": 0.0,
+      "legacy_metric": "deg_vs_B"
+    },
+    {
+      "family": "extra",
+      "group": "G1",
+      "metric": "clean_vs_B_G",
+      "op": ">",
+      "target": 0.0,
+      "description": "clean_vs_B_G",
+      "legacy_target": 0.0,
+      "legacy_metric": "clean_vs_B_G"
+    },
+    {
+      "family": "extra",
+      "group": "G1",
+      "metric": "deg_vs_B_G",
+      "op": ">",
+      "target": 0.0,
+      "description": "deg_vs_B_G",
+      "legacy_target": 0.0,
+      "legacy_metric": "deg_vs_B_G"
+    },
+    {
+      "family": "stretch",
+      "group": "G1",
+      "metric": "clean_f1",
+      "op": ">=",
+      "target": 0.242,
+      "description": "正常宏 F1",
+      "legacy_target": 0.236,
+      "legacy_metric": "clean_f1"
+    },
+    {
+      "family": "stretch",
+      "group": "G1",
+      "metric": "deg_f1",
+      "op": ">=",
+      "target": 0.192,
+      "description": "四退化宏 F1",
+      "legacy_target": 0.18,
+      "legacy_metric": "deg_f1"
+    },
+    {
+      "family": "stretch",
+      "group": "G2",
+      "metric": "stress_f1",
+      "op": ">=",
+      "target": 0.19,
+      "description": "七单元四类等权宏 F1",
+      "legacy_target": 0.186,
+      "legacy_metric": "stress_f1"
+    },
+    {
+      "family": "stretch",
+      "group": "G3",
+      "metric": "net_tp",
+      "op": ">=",
+      "target": 65,
+      "description": "四退化净 TP 相对 S",
+      "legacy_target": 28.0,
+      "legacy_metric": "net_tp"
+    },
+    {
+      "family": "stretch",
+      "group": "G3",
+      "metric": "hard537",
+      "op": ">=",
+      "target": 35,
+      "description": "实际发布命中的历史全漏身份去重数",
+      "legacy_target": 22.0,
+      "legacy_metric": "hard537"
+    },
+    {
+      "family": "stretch",
+      "group": "G4",
+      "metric": "ext303_f1",
+      "op": ">=",
+      "target": 0.124,
+      "description": "303 外部宏 F1",
+      "legacy_target": 0.123,
+      "legacy_metric": "ext303_f1"
+    },
+    {
+      "family": "stretch",
+      "group": "G4",
+      "metric": "ext305_f1",
+      "op": ">=",
+      "target": 0.126,
+      "description": "305 外部宏 F1",
+      "legacy_target": 0.125,
+      "legacy_metric": "ext305_f1"
+    },
+    {
+      "family": "stretch",
+      "group": "G5",
+      "metric": "voi25",
+      "op": ">=",
+      "target": 0.21,
+      "description": "25% 全队列补后宏 F1",
+      "legacy_target": 0.203,
+      "legacy_metric": "voi25"
+    },
+    {
+      "family": "challenge",
+      "group": "G1",
+      "metric": "top1",
+      "op": ">=",
+      "target": 0.53,
+      "description": "top1_53",
+      "legacy_target": 0.53,
+      "legacy_metric": "top1"
+    },
+    {
+      "family": "challenge",
+      "group": "G1",
+      "metric": "top1",
+      "op": ">=",
+      "target": 0.55,
+      "description": "top1_55",
+      "legacy_target": 0.55,
+      "legacy_metric": "top1"
+    },
+    {
+      "family": "challenge",
+      "group": "G1",
+      "metric": "mask25",
+      "op": ">=",
+      "target": 0.155,
+      "description": "mask25_155",
+      "legacy_target": 0.155,
+      "legacy_metric": "mask25"
+    },
+    {
+      "family": "challenge",
+      "group": "G1",
+      "metric": "snr10",
+      "op": ">=",
+      "target": 0.19,
+      "description": "SNR10 宏 F1",
+      "legacy_target": 0.14,
+      "legacy_metric": "snr10"
+    },
+    {
+      "family": "v5",
+      "group": "G3",
+      "metric": "unique_U",
+      "op": ">=",
+      "target": 185,
+      "description": "unique_U"
+    },
+    {
+      "family": "v5",
+      "group": "G1",
+      "metric": "clean_vs_Delta",
+      "op": ">",
+      "target": 0,
+      "description": "clean_vs_Delta"
+    },
+    {
+      "family": "v5",
+      "group": "G1",
+      "metric": "deg_vs_Delta",
+      "op": ">",
+      "target": 0,
+      "description": "deg_vs_Delta"
+    },
+    {
+      "family": "v5",
+      "group": "G1",
+      "metric": "clean_vs_IDPlus",
+      "op": ">",
+      "target": 0,
+      "description": "clean_vs_IDPlus"
+    },
+    {
+      "family": "v5",
+      "group": "G1",
+      "metric": "deg_vs_IDPlus",
+      "op": ">",
+      "target": 0,
+      "description": "deg_vs_IDPlus"
+    }
+  ],
+  "report_only": {
+    "U_stretch": 195,
+    "voi25_gain_stretch": 0.016,
+    "L_budget_parity": "mFP clean & deg and total deg FP <= L on same array",
+    "generalization": "paired intervals and delta without snr10"
+  },
+  "tier1": "G1+G2+G3 primary,extra,v5",
+  "tier2": "Tier1+G4+G5 primary",
+  "mandatory_rounds": 3,
+  "supplementary_targets": [
+    {
+      "metric": "deg_vs_CNN1D",
+      "op": ">",
+      "target": 0
+    },
+    {
+      "metric": "unique_U",
+      "op": ">=",
+      "target": 195
+    },
+    {
+      "metric": "voi25_vs_random",
+      "op": ">=",
+      "target": 0.016
+    }
+  ],
+  "manuscript_required": true
+}

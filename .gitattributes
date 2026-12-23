@@ -56,3 +56,8 @@ evidence/spectroflow-omega-delta-20261218/**/*.py whitespace=cr-at-eol,-blank-at
 # Preserve the ID+ replay inputs across checkouts.
 evidence/spectroflow-id-20261221/** -text whitespace=cr-at-eol,-blank-at-eof
 evidence/spectroflow-id-20261221/**/*.gz binary
+
+# Preserve exact bytes for the V5 replay and numerical sources.
+evidence/spectroflow-v5-20261223/** -text whitespace=cr-at-eol,-blank-at-eof
+evidence/spectroflow-v5-20261223/**/*.gz binary
+evidence/spectroflow-v5-20261223/figures/*.svg whitespace=cr-at-eol,-blank-at-eol

@@ -1,0 +1,37 @@
+{
+  "schema": 5,
+  "seeds": [2026,2027,2028],
+  "base": {
+    "width": 48, "layers": 2, "heads": 4, "k": 6, "dropout": 0.15,
+    "lr": 0.0007, "wd": 0.01, "batch": 12, "epochs": 24,
+    "rank_lr": 0.002, "rank_epochs": 36, "dual_step": 0.15,
+    "dp_cost": 0.025, "shift_margin": 0.010, "shift_weight": 0.25,
+    "soften": 0.40, "min_conf": 0.25, "rank_weight": 0.15,
+    "clean_weight": 0.40, "low_band_weight": 1.0,
+    "retrieval_weight": 0.16, "dominant_price": 0.5, "fp_price": 0.12,
+    "loss_weights":{"event":1,"localize":0.2,"count":0.06,"shape":0.15,"anchor":0.012,"blind":0.05,"reliability":0.08,"route":0.10},
+    "augment_seeds":[312,947]
+  },
+  "rounds": [
+    {"id":"A","round":1,"purpose":"完整主干与保守残差锚","overrides":{}},
+    {"id":"B","round":2,"purpose":"加强跨频连贯性、远端供体覆盖及可变峰数","overrides":{"width":64,"layers":3,"k":8,"dropout":0.20,"epochs":30,"lr":0.00045,"dp_cost":0.018,"shift_margin":0.018,"soften":0.45,"loss_weights":{"anchor":0.009,"localize":0.28,"shape":0.20,"reliability":0.13,"route":0.14}}},
+    {"id":"C","round":3,"purpose":"优先保住正常强峰与检索，同时收紧误报","overrides":{"k":6,"dropout":0.18,"lr":0.00055,"epochs":28,"rank_epochs":48,"dual_step":0.28,"dp_cost":0.031,"soften":0.58,"min_conf":0.30,"retrieval_weight":0.32,"dominant_price":0.8,"fp_price":0.18,"shift_weight":0.35,"shift_margin":0.026,"loss_weights":{"anchor":0.016,"reliability":0.12,"route":0.12}}},
+    {"id":"D_CLEAN_RET","round":4,"purpose":"正常误报、方向保持与检索优先","overrides":{"width":64,"layers":3,"k":8,"dropout":0.18,"lr":0.00045,"epochs":30,"rank_epochs":54,"dual_step":0.32,"dp_cost":0.035,"soften":0.65,"min_conf":0.30,"clean_weight":0.54,"retrieval_weight":0.46,"dominant_price":0.90,"fp_price":0.20,"shift_weight":0.35,"shift_margin":0.028,"loss_weights":{"anchor":0.016,"reliability":0.13,"route":0.15}}},
+    {"id":"D_MASK_STRESS","round":4,"purpose":"低频盲区新生、噪声可靠性与位移收益优先","overrides":{"width":64,"layers":3,"k":8,"dropout":0.20,"lr":0.00045,"epochs":32,"rank_epochs":48,"dual_step":0.24,"dp_cost":0.016,"soften":0.45,"min_conf":0.24,"clean_weight":0.30,"low_band_weight":1.60,"retrieval_weight":0.20,"dominant_price":0.75,"fp_price":0.16,"shift_weight":0.48,"shift_margin":0.035,"loss_weights":{"anchor":0.008,"localize":0.32,"shape":0.21,"reliability":0.20,"route":0.24}}},
+    {"id":"E_SCALE_UP","round":5,"purpose":"加宽序列场与精细供体覆盖，联合调整假峰价格和对偶步长","overrides":{"width":80,"layers":3,"k":10,"dropout":0.22,"lr":0.00035,"epochs":36,"rank_epochs":60,"rank_lr":0.0015,"dual_step":0.30,"dp_cost":0.028,"soften":0.55,"min_conf":0.28,"clean_weight":0.42,"low_band_weight":1.20,"retrieval_weight":0.32,"dominant_price":0.85,"fp_price":0.17,"shift_weight":0.38,"shift_margin":0.025,"loss_weights":{"anchor":0.012,"localize":0.27,"shape":0.18,"reliability":0.16,"route":0.18}}}
+  ],
+  "search":{
+    "required":["A","B","C"],"max_rounds":5,
+    "clean_branch":"D_CLEAN_RET","degraded_branch":"D_MASK_STRESS","final_branch":"E_SCALE_UP",
+    "controls":["S","L","W","R2","Delta","IDPlus"],
+    "floors":{"clean":0.236,"deg":0.186,"top1":0.515,"m25":0.150,"n10":0.180},
+    "missing_control_action":"run_both_extra_rounds_without_claiming_dominance",
+    "deployment_tie":["votes","mean_utility_on_won_folds","earlier_recipe"]
+  },
+  "modes":["full","no_birth","no_warp","pointwise"],
+  "limits":[1.171,0.960,550],
+  "strict_uq_recipe":"A",
+  "ranking":["budget_feasible","worst_normalized_budget_excess","all_inner_targets_met","joint_utility","degraded","top1","earlier_recipe"],
+  "noise_heldout":[3,7],
+  "noise_train":[0,1,2,4,5]
+}

@@ -6,6 +6,23 @@ IR 和 Raman 都观察晶格或分子的振动响应，峰的可见性和强度�
 
 研究参照为 Zhu 与 Tadesse 的 SpectroGen。原工作提供 IR–Raman 数据和生成模型。本项目先重建同标本配对与物种隔离协议，完成本机对照，再从真实共同漏峰出发检验检索、逐峰编辑与新生。原论文的图像指标与本项目的数值谱指标各有评估条件。[SpectroGen 论文](https://doi.org/10.1016/j.matt.2025.102434) · [基线复核](../reports/spectrogen-v32.md)
 
+## SpectroFlow-V5 如何检验全频生成与整谱选择
+
+[问题、方法与结果](../reports/spectroflow-v5.md) · [源码导读](../evidence/spectroflow-v5-20261223/src/README.md) · [同面板指标](../evidence/spectroflow-v5-20261223/tables/T1.csv)
+
+V5 希望摆脱上一轮固定候选动作对新峰位置的限制。用同一条退化 IR，先构造训练供体给出的起始谱 S，再估计各波数的可靠性、峰事件概率与线形参数。解码器允许可变峰数，最小峰距为 8 cm⁻¹。仲裁器在同一次输入的五条完整谱中硬选一条。只有最终谱重检出的峰参与正式评分。对各候选单独匹配实测峰，可追溯候选、得分、选择与实收之间的差距。
+
+| 表中记号 | 方法与所用信息 |
+|---|---|
+| B、B_G、CNN1D | 前两项为同协议下本地重建 SpectroGen 的两种训练安排，原论文的图像指标另有定义。CNN1D 为直接卷积预测。 |
+| D、R1、R2 | D 从训练库选择并配准供体，R1 改变检索策略，R2 加入幅度处理。 |
+| S、W | S 随 IR 覆盖、粗糙度和检索风险平滑组合规则路由、共识修复和幅度处理。W 用离散选择及弱线处理。 |
+| Δ、ID+ | 早期神经编辑方法，主表保留各自已冻结的外折输出。ID+ 六个动作是本轮对照候选覆盖的起点。 |
+| L | 用逐位置逻辑回归和固定 IR 质量判据在位移 S 与重新合成之间选路。与 ID+ 使用同一候选集的简单线性排序器另有定义。V5 使用训练内拟合的线性锚，路由由网络学习。 |
+| V5 | LG-RelRouter 估计可靠性，DonorField-Conformer 预测全频事件场，WarpDP-Synth 产生保留、微移、柔抑、新生和融合，SpecArbiter-V5 结合观测质量及候选比较结果选谱。 |
+
+固定已选路径后将位移归零的 NoShift 用于隔离一次操作对峰位和命中的影响。去微移、去新生和融合、逐点网络三组对照均重新训练，候选及其排序都可变化。比较完整系统时应同时报告假峰成本、独立峰覆盖和配对区间。[位移审计](../evidence/spectroflow-v5-20261223/tables/motion_effects.csv) · [重训消融](../evidence/spectroflow-v5-20261223/tables/T4.csv)
+
 ## ID+ 如何检验“有候选，却没有恢复”的原因
 
 [完整流程图](../evidence/spectroflow-id-20261221/figures/F1.svg) · [终局实测](../reports/spectroflow-id.md) · [代码和数据入口](../evidence/spectroflow-id-20261221/README.md)
